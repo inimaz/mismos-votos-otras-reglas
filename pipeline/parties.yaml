@@ -1,0 +1,105 @@
+# Party families: groups official lists (as they ran in each province) into national "families".
+#
+# Matching: rules are tried in order and the first one that matches wins.
+#   name:   regex on the list's full name (uppercased, accents stripped, dots removed)
+#   siglas: regex on the list's acronym (same normalisation, spaces removed)
+#   years:  optional [from, to] range (inclusive) by election year
+# A rule with family: null leaves the list ungrouped (a guard for false positives).
+# Unmatched lists are their own family ("other:<SIGLAS>").
+#
+# Judgement calls are marked NOTE.
+
+families:
+  psoe:    {name: PSOE, color: "#E30613"}
+  pp:      {name: "PP (AP/CD/CP)", color: "#1D84CE"}
+  ucd:     {name: UCD, color: "#3F9A3C"}
+  pce_iu:  {name: "PCE / IU", color: "#A3201D"}
+  podemos: {name: Podemos, color: "#6C2E7E"}
+  up:      {name: Unidas Podemos, color: "#7B3F96"}
+  sumar:   {name: Sumar, color: "#E51C55"}
+  cs:      {name: Ciudadanos, color: "#EB6109"}
+  vox:     {name: VOX, color: "#5AC035"}
+  upyd:    {name: UPyD, color: "#E5007E"}
+  cds:     {name: CDS, color: "#9ACD32"}
+  ciu:     {name: "CiU / Junts", color: "#00C3B2"}
+  erc:     {name: ERC, color: "#FFB232"}
+  pnv:     {name: PNV, color: "#4A7D2E"}
+  bildu:   {name: "HB / EH Bildu", color: "#B5CF18"}
+  bng:     {name: BNG, color: "#76B3DD"}
+  cc:      {name: Coalición Canaria, color: "#FFD700"}
+  pa:      {name: Partido Andalucista, color: "#00A651"}
+  par:     {name: PAR, color: "#F5C400"}
+  cha:     {name: CHA, color: "#008E4F"}
+  uv:      {name: Unió Valenciana, color: "#1F6FB5"}
+  prc:     {name: PRC, color: "#C2CE0C"}
+  ea:      {name: Eusko Alkartasuna, color: "#77AC3B"}
+  ee:      {name: Euskadiko Ezkerra, color: "#D04D4D"}
+  compromis: {name: Compromís, color: "#E8853C"}
+  mas_pais:  {name: Más País, color: "#0FDEC4"}
+  cup:     {name: CUP, color: "#FFED00"}
+  pacma:   {name: PACMA, color: "#ADBE18"}
+  nabai:   {name: "Na-Bai / Geroa Bai", color: "#F4B6C2"}
+
+rules:
+  # --- guards (false positives) ---
+  - {name: "SECTOR HISTORICO", family: null}            # PSOE (histórico) 1979, a split
+  - {name: "PARTIDO POPULAR CANARIO", family: null}     # PPCan 1977, unrelated to PP
+  - {name: "FORO DE CIUDADANOS", family: null}          # FAC 2011 alone (PP-FORO coalitions caught below)
+
+  # --- Podemos space, by era (checked before PSOE/IU because UP lists include IU) ---
+  # NOTE: 2015 Compromís-Podemos, En Comú and En Marea go to podemos; 2016-19 confluences to up;
+  #       2023 Compromís-Sumar and Més-Sumar to sumar.
+  - {name: "^UNIDAD POPULAR", years: [2015, 2015], family: pce_iu}  # IU's 2015 brand; some names contain "EN COMUN"
+  - {name: "PODEMOS|PODEM|EN MAREA|EN COMU|ELKARREKIN|UNITS PODEM", years: [2014, 2015], family: podemos}
+  - {name: "PODEMOS|PODEM|EN MAREA|EN COMU|ELKARREKIN|UNITS PODEM|A LA VALENCIANA", years: [2016, 2019], family: up}
+  - {name: "SUMAR", years: [2023, 2099], family: sumar}
+  - {name: "MAS PAIS", family: mas_pais}
+
+  # --- PSOE and its federations (PSC, PSE, PSdeG, PSIB, PSN, PSOE-A...) ---
+  # NOTE: PSOE-NCa (2015-16 Canarias coalition with Nueva Canarias) counted as PSOE.
+  - {siglas: "PSOE", family: psoe}
+  - {name: "SOCIALISTES DE CATALUNYA|SOCIALISTA DE EUSKADI|SOCIALISTAS? DE GALICIA|SOCIALISTA OBRER[O]? ESPAN", family: psoe}
+
+  # --- PP and predecessors (AP 1977, CD 1979, AP-PDP 1982, CP 1986) and PP coalitions ---
+  # NOTE: UPN-PP coalitions, PP-PAR, PP-FORO, PP-EU and Navarra Suma (UPN+PP+Cs, 2019) count as PP.
+  #       UPN running alone (1979, 2023) is its own family.
+  - {siglas: "^CD$", years: [1979, 1979], family: pp}
+  - {siglas: "^(AP|PP|CC-AP|UPN-AP|UPN-PP|NA\\+)\\b", family: pp}
+  - {name: "ALIANZA POPULAR|COALICION POPULAR|PARTIDO POPULAR|PARTIT POPULAR|NAVARRA SUMA", family: pp}
+
+  - {name: "UNION DE CENTRO DEMOCRATICO|CENTRISTES DE CATALUNYA", family: ucd}
+
+  # --- Catalan centre-right: Pacte Democràtic 1977 -> CiU -> DL (2015) -> CDC (2016) -> JxCat/Junts ---
+  - {siglas: "^(PDPC|CIU|DL|CDC)$|JXCAT|^JUNTS$", family: ciu}
+  - {name: "CONVERGENCIA|JUNTS PER CATALUNYA|PACTE DEMOCRATIC PER CATALUNYA", family: ciu}
+
+  # NOTE: 1977 "Esquerra de Catalunya" (EC-FED) was ERC's coalition.
+  - {name: "ESQUERRA REPUBLICANA|COALICION ELECTORAL ESQUERRA DE CATALUNA", family: erc}
+  - {name: "NACIONALISTA VASCO", family: pnv}
+  - {siglas: "^EAJ-PN", family: pnv}
+  - {name: "HERRI BATASUNA|AMAIUR|EUSKAL HERRIA BILDU|EUSKAL HERRITARROK", family: bildu}
+  - {name: "BLOQUE NACIONALISTA GALEGO|BLOQUE NACIONAL POPULAR GALLEGO|NOS-? ?CANDIDATURA GALEGA", family: bng}
+  # NOTE: CC-NC and NC-CCa coalitions counted as CC.
+  - {name: "COALICION CANARIA|AGRUPACIONES INDEPENDIENTES DE CANARIAS", family: cc}
+  - {siglas: "^(CCA|NC-CCA)", family: cc}
+
+  # --- PCE / IU and their regional brands ---
+  # NOTE: CHA-IU 2011 (Aragón) counted as IU. 2015 "Unidad Popular" (IU) stays separate from Podemos.
+  - {name: "COMUNISTA DE ESPANA|SOCIALISTA? UNIFICAT DE CATALUNYA|COMUNISTA (DE )?(ANDALUCIA|CANARIAS|EUSKADI)|IZQUIERDA UNIDA|ESQUERRA UNIDA|ESQUERDA UNIDA|EZKER BATUA|INICIATIVA PER CATALUNYA|UNIO DE L'ESQUERRA CATALANA|ENTESA", family: pce_iu}
+  - {siglas: "^(PSUC|IU)\\b", family: pce_iu}
+
+  - {name: "^CIUDADANOS|^CIUTADANS", family: cs}
+  - {siglas: "^VOX$", family: vox}
+  - {name: "UNION PROGRESO Y DEMOCRACIA", family: upyd}
+  - {name: "CENTRO DEMOCRATICO Y SOCIAL|CENTRE DEMOCRATIC I SOCIAL", family: cds}
+  - {name: "ANDALUCISTA|PARTIDO SOCIALISTA DE ANDALUCIA", family: pa}
+  - {name: "ARAGONES REGIONALISTA|^PARTIDO ARAGONES$", family: par}
+  - {name: "CHUNTA ARAGONESISTA", family: cha}
+  - {name: "UNIO VALENCIANA", family: uv}
+  - {name: "REGIONALISTA DE CANTABRIA", family: prc}
+  - {name: "EUSKO ALKARTASUNA", family: ea}
+  - {name: "EUSKADIKO EZKERRA", family: ee}
+  - {name: "COMPROMIS", family: compromis}
+  - {name: "CANDIDATURA D'UNITAT POPULAR", family: cup}
+  - {name: "ANIMALISTA", family: pacma}
+  - {name: "NAFARROA BAI|GEROA BAI", family: nabai}

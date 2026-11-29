@@ -1,0 +1,53 @@
+"""Party family classification: one case per rule and per bug found while building parties.yaml."""
+import pytest
+
+from apply_parties import classify
+
+CASES = [
+    # (year, name, siglas, expected family)
+    (2023, "PARTIDO SOCIALISTA OBRERO ESPAÑOL", "PSOE", "psoe"),
+    (2023, "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)", "PSC", "psoe"),
+    (1989, "PARTIDO SOCIALISTA DE EUSKADI", "PSOE.", "psoe"),
+    (2015, "PARTIDO SOCIALISTA OBRERO ESPAÑOL-NUEVA CANARIAS", "PSOE-NCa", "psoe"),
+    (1979, "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)", "PSOE-H", None),  # split, not PSOE
+    (1977, "FEDERACION DE PARTIDOS DE ALIANZA POPULAR", "AP", "pp"),
+    (1979, "COALICION DEMOCRATICA", "CD", "pp"),
+    (1986, "COALICION POPULAR", "AP-PDP-PL", "pp"),
+    (2008, "PARTIDO POPULAR", "P.P.", "pp"),
+    (2019, "NAVARRA SUMA", "NA+", "pp"),
+    (2015, "PARTIDO POPULAR-FORO", "PP-FORO", "pp"),
+    (1977, "PARTIDO POPULAR CANARIO", "PPCAN", None),  # unrelated to PP
+    (2011, "FORO DE CIUDADANOS", "FAC", None),  # not Cs, not PP when alone
+    (2023, "UNION DEL PUEBLO NAVARRO", "U.P.N.", None),  # UPN alone
+    (1979, "CENTRISTES DE CATALUNYA", "CC-UCD", "ucd"),
+    (2015, "PODEMOS", "PODEMOS", "podemos"),
+    (2015, "COMPROMÍS-PODEMOS-ÉS EL MOMENT", "PODEMOS-COM", "podemos"),
+    (2015, "UNIDAD POPULAR: UNIDAD POPULAR EN COMÚN, IZQUIERDA", "UPeC-IU", "pce_iu"),  # bug found: 'EN COMUN'
+    (2016, "UNIDOS PODEMOS", "PODEMOS-IU-EQUO", "up"),
+    (2016, "COMPROMÍS-PODEMOS-EUPV: A LA VALENCIANA", "PODEMOS-COM", "up"),
+    (2023, "COMPROMÍS - SUMAR: SUMEM PER GUANYAR", "COMPROMÍS", "sumar"),
+    (2019, "MÉS COMPROMÍS", "MÉS COMPROMÍS", "compromis"),
+    (2019, "MÁS PAÍS-EQUO", "MÁS PAÍS-EQUO", "mas_pais"),
+    (1977, "PARTIDO COMUNISTA DE ESPAÑA", "PCE", "pce_iu"),
+    (1982, "P.COMUNISTA DE EUSKADI-EUSKADIKO PARTIDO KOMUNIS", "PCE-EPK", "pce_iu"),
+    (1986, "PARTIDO COMUNISTA EUSKADI-EUSKADIKO PARTIDU KOMUNI", "PCE-EPK", "pce_iu"),
+    (2011, "IU - LOS VERDES: LA IZQUIERDA PLURAL / EZKER ANITZ", "IU-LV", "pce_iu"),
+    (2023, "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA", "PCTE", None),  # not PCE
+    (1977, "COALICION ELECT.PACTE DEMOCRATIC PER CATALUNYA", "PDPC", "ciu"),
+    (2015, "DEMOCRÀCIA I LLIBERTAT. CONVERGÈNCIA. DEMÒCRATES.", "DL", "ciu"),
+    (2023, "JUNTS PER CATALUNYA - JUNTS", "JUNTS", "ciu"),
+    (2023, "PARTIT DEMÒCRATA EUROPEU CATALÀ-ESPAI CIU", "PDeCAT-E-CiU", None),  # ran against Junts
+    (1977, "COALICION ELECTORAL ESQUERRA DE CATALUÑA", "EC-FED", "erc"),
+    (2011, "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO", "E.A.J.-P.N.", "pnv"),
+    (2011, "AMAIUR", "AMAIUR", "bildu"),
+    (2016, "BNG-NÓS CANDIDATURA GALEGA", "BNG-NÓS", "bng"),
+    (2019, "NUEVA CANARIAS-COALICIÓN CANARIA", "NC-CCa-PNC", "cc"),
+    (2015, "CIUDADANOS PARTIDO DE LA CIUDADANÍA", "C´s", "cs"),
+    (1982, "PARTIDO SOCIALISTA DE ANDALUCIA - PARTIDO ANDALUZ", "PSA-PA", "pa"),
+    (1993, "PARTIDO ANDALUZ DE PROGRESO", "PAP", None),
+]
+
+
+@pytest.mark.parametrize("year,name,siglas,expected", CASES, ids=[f"{c[0]}-{c[2]}" for c in CASES])
+def test_classify(year, name, siglas, expected):
+    assert classify(name, siglas, year) == expected

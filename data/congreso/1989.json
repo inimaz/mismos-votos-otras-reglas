@@ -1,0 +1,6400 @@
+{
+ "id": "1989",
+ "date": "1989-10-29",
+ "chamber": "congreso",
+ "source": "Ministerio del Interior, datos.gob.es E00003801 (CC BY 4.0)",
+ "parties": {
+  "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE": {
+   "name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+   "siglas": "PSOE",
+   "national_seats_official": 95,
+   "family": "psoe"
+  },
+  "PARTIDO POPULAR - PP": {
+   "name": "PARTIDO POPULAR",
+   "siglas": "PP",
+   "national_seats_official": 101,
+   "family": "pp"
+  },
+  "CENTRO DEMOCRATICO Y SOCIAL - CDS": {
+   "name": "CENTRO DEMOCRATICO Y SOCIAL",
+   "siglas": "CDS",
+   "national_seats_official": 13,
+   "family": "cds"
+  },
+  "IZQUIERDA UNIDA - IU": {
+   "name": "IZQUIERDA UNIDA",
+   "siglas": "IU",
+   "national_seats_official": 7,
+   "family": "pce_iu"
+  },
+  "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC": {
+   "name": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA",
+   "siglas": "PTE-UC",
+   "national_seats_official": 0,
+   "family": "other:PTE-UC"
+  },
+  "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS": {
+   "name": "FALANGE ESPAÑOLA DE LAS J.O.N.S.",
+   "siglas": "FE-JONS",
+   "national_seats_official": 0,
+   "family": "other:FE-JONS"
+  },
+  "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE": {
+   "name": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA",
+   "siglas": "PCPE",
+   "national_seats_official": 0,
+   "family": "other:PCPE"
+  },
+  "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS": {
+   "name": "AGRUPACION RUIZ-MATEOS",
+   "siglas": "RUIZ-MATEOS",
+   "national_seats_official": 0,
+   "family": "other:RUIZ-MATEOS"
+  },
+  "COALICION SOCIALDEMOCRATA - CSD": {
+   "name": "COALICION SOCIALDEMOCRATA",
+   "siglas": "CSD",
+   "national_seats_official": 0,
+   "family": "other:CSD"
+  },
+  "ALIANZA POR LA REPUBLICA - AR": {
+   "name": "ALIANZA POR LA REPUBLICA",
+   "siglas": "AR",
+   "national_seats_official": 0,
+   "family": "other:AR"
+  },
+  "PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA - PORE": {
+   "name": "PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA",
+   "siglas": "PORE",
+   "national_seats_official": 0,
+   "family": "other:PORE"
+  },
+  "PARTIDO HUMANISTA - PH": {
+   "name": "PARTIDO HUMANISTA",
+   "siglas": "PH",
+   "national_seats_official": 0,
+   "family": "other:PH"
+  },
+  "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST": {
+   "name": "PARTIDO SOCIALISTA DE LOS TRABAJADORES",
+   "siglas": "PST",
+   "national_seats_official": 0,
+   "family": "other:PST"
+  },
+  "LOS VERDES-LISTA VERDE - LV-LV": {
+   "name": "LOS VERDES-LISTA VERDE",
+   "siglas": "LV-LV",
+   "national_seats_official": 0,
+   "family": "other:LV-LV"
+  },
+  "LOS VERDES ECOLOGISTAS - LVE": {
+   "name": "LOS VERDES ECOLOGISTAS",
+   "siglas": "LVE",
+   "national_seats_official": 0,
+   "family": "other:LVE"
+  },
+  "UNIDAD CENTRISTA-P.E.D. - PED": {
+   "name": "UNIDAD CENTRISTA-P.E.D.",
+   "siglas": "PED",
+   "national_seats_official": 0,
+   "family": "other:PED"
+  },
+  "VERTICE ESPAÑOL REIVINDICAC. DESARROLLO ECOLOGICO - VERDE": {
+   "name": "VERTICE ESPAÑOL REIVINDICAC. DESARROLLO ECOLOGICO",
+   "siglas": "VERDE",
+   "national_seats_official": 0,
+   "family": "other:VERDE"
+  },
+  "AGRUPACION CIUDADANA INDEPENDIENTE - ACI": {
+   "name": "AGRUPACION CIUDADANA INDEPENDIENTE",
+   "siglas": "ACI",
+   "national_seats_official": 0,
+   "family": "other:ACI"
+  },
+  "ACCION REPUBLICANA DEMOCRATICA ESPAÑOLA - ARDE": {
+   "name": "ACCION REPUBLICANA DEMOCRATICA ESPAÑOLA",
+   "siglas": "ARDE",
+   "national_seats_official": 0,
+   "family": "other:ARDE"
+  },
+  "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA": {
+   "name": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ",
+   "siglas": "PCPA",
+   "national_seats_official": 0,
+   "family": "other:PCPA"
+  },
+  "IZQUIERDA UNIDA-CONVOCATORIA POR ANDALUCIA - IU-CA": {
+   "name": "IZQUIERDA UNIDA-CONVOCATORIA POR ANDALUCIA",
+   "siglas": "IU-CA",
+   "national_seats_official": 5,
+   "family": "pce_iu"
+  },
+  "PART. SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA - PSOE-A": {
+   "name": "PART. SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA",
+   "siglas": "PSOE-A",
+   "national_seats_official": 42,
+   "family": "psoe"
+  },
+  "PARTIDO ANDALUCISTA - PA": {
+   "name": "PARTIDO ANDALUCISTA",
+   "siglas": "PA",
+   "national_seats_official": 2,
+   "family": "pa"
+  },
+  "COALICIO SOCIALDEMOCRATA - CSD.": {
+   "name": "COALICIO SOCIALDEMOCRATA",
+   "siglas": "CSD.",
+   "national_seats_official": 0,
+   "family": "other:CSD"
+  },
+  "PARTIDO PROVERISTA - P.PR.": {
+   "name": "PARTIDO PROVERISTA",
+   "siglas": "P.PR.",
+   "national_seats_official": 0,
+   "family": "other:PPR"
+  },
+  "UNION ARAGONESISTA-CHUNTA ARAGONESISTA - UA-CH.A": {
+   "name": "UNION ARAGONESISTA-CHUNTA ARAGONESISTA",
+   "siglas": "UA-CH.A",
+   "national_seats_official": 0,
+   "family": "cha"
+  },
+  "PARTIDO ARAGONES REGIONALISTA - PAR": {
+   "name": "PARTIDO ARAGONES REGIONALISTA",
+   "siglas": "PAR",
+   "national_seats_official": 1,
+   "family": "par"
+  },
+  "PARTIU ASTURIANISTA - PAS": {
+   "name": "PARTIU ASTURIANISTA",
+   "siglas": "PAS",
+   "national_seats_official": 0,
+   "family": "other:PAS"
+  },
+  "UNIDA NACIONALISTA ASTURIANA - UNA": {
+   "name": "UNIDA NACIONALISTA ASTURIANA",
+   "siglas": "UNA",
+   "national_seats_official": 0,
+   "family": "other:UNA"
+  },
+  "COALICION ELECTORAL ESQUERRA NACIONALISTA - PSM-ENE": {
+   "name": "COALICION ELECTORAL ESQUERRA NACIONALISTA",
+   "siglas": "PSM-ENE",
+   "national_seats_official": 0,
+   "family": "other:PSM-ENE"
+  },
+  "UNIO BALEAR - UB": {
+   "name": "UNIO BALEAR",
+   "siglas": "UB",
+   "national_seats_official": 0,
+   "family": "other:UB"
+  },
+  "PARTIDO RADICAL BALEAR - PRB": {
+   "name": "PARTIDO RADICAL BALEAR",
+   "siglas": "PRB",
+   "national_seats_official": 0,
+   "family": "other:PRB"
+  },
+  "ELS VERDS-LLISTA VERDA - EV-LV": {
+   "name": "ELS VERDS-LLISTA VERDA",
+   "siglas": "EV-LV",
+   "national_seats_official": 0,
+   "family": "other:EV-LV"
+  },
+  "IZQUIERDA UNIDA-ESQUERRA UNIDA - I.U.": {
+   "name": "IZQUIERDA UNIDA-ESQUERRA UNIDA",
+   "siglas": "I.U.",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "PARTIDO COMUNISTA DEL PUEBLO CANARIO - PCPC": {
+   "name": "PARTIDO COMUNISTA DEL PUEBLO CANARIO",
+   "siglas": "PCPC",
+   "national_seats_official": 0,
+   "family": "other:PCPC"
+  },
+  "IZQUIERDA UNIDA-IZQUIERDA CANARIA UNIDA - IU-ICU": {
+   "name": "IZQUIERDA UNIDA-IZQUIERDA CANARIA UNIDA",
+   "siglas": "IU-ICU",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "TAGOROR O ASAMBLEA CONEJERA DE LANZAROTE - TAGOROR": {
+   "name": "TAGOROR O ASAMBLEA CONEJERA DE LANZAROTE",
+   "siglas": "TAGOROR",
+   "national_seats_official": 0,
+   "family": "other:TAGOROR"
+  },
+  "AGRUPACIONES INDEPENDIENTES DE CANARIAS - AIC": {
+   "name": "AGRUPACIONES INDEPENDIENTES DE CANARIAS",
+   "siglas": "AIC",
+   "national_seats_official": 1,
+   "family": "cc"
+  },
+  "ASAMBLEA CANARIA NACIONALISTA - ACN": {
+   "name": "ASAMBLEA CANARIA NACIONALISTA",
+   "siglas": "ACN",
+   "national_seats_official": 0,
+   "family": "other:ACN"
+  },
+  "SIETE ESTRELLAS VERDES - SEV": {
+   "name": "SIETE ESTRELLAS VERDES",
+   "siglas": "SEV",
+   "national_seats_official": 0,
+   "family": "other:SEV"
+  },
+  "INDEPENDIENTES DE GRAN CANARIA - IGC": {
+   "name": "INDEPENDIENTES DE GRAN CANARIA",
+   "siglas": "IGC",
+   "national_seats_official": 0,
+   "family": "other:IGC"
+  },
+  "RADICALES POR CANTABRIA - R. X C.": {
+   "name": "RADICALES POR CANTABRIA",
+   "siglas": "R. X C.",
+   "national_seats_official": 0,
+   "family": "other:RXC"
+  },
+  "LOS VERDES - LV": {
+   "name": "LOS VERDES",
+   "siglas": "LV",
+   "national_seats_official": 0,
+   "family": "other:LV"
+  },
+  "PARTIDO REGIONALISTA DE GUADALAJARA - PRGU": {
+   "name": "PARTIDO REGIONALISTA DE GUADALAJARA",
+   "siglas": "PRGU",
+   "national_seats_official": 0,
+   "family": "other:PRGU"
+  },
+  "PARTIDO NACIONALISTA DE CASTILLA Y LEON - PANCAL": {
+   "name": "PARTIDO NACIONALISTA DE CASTILLA Y LEON",
+   "siglas": "PANCAL",
+   "national_seats_official": 0,
+   "family": "other:PANCAL"
+  },
+  "PARTIDO REGIONALISTA DEL PAIS LEONES - PREPAL": {
+   "name": "PARTIDO REGIONALISTA DEL PAIS LEONES",
+   "siglas": "PREPAL",
+   "national_seats_official": 0,
+   "family": "other:PREPAL"
+  },
+  "PARTIT HUMANISTA DE CATALUNYA - PHC": {
+   "name": "PARTIT HUMANISTA DE CATALUNYA",
+   "siglas": "PHC",
+   "national_seats_official": 0,
+   "family": "other:PHC"
+  },
+  "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE": {
+   "name": "PARTIT DELS SOCIALISTES DE CATALUNYA",
+   "siglas": "PSC-PSOE",
+   "national_seats_official": 20,
+   "family": "psoe"
+  },
+  "ELS VERDS ECOLOGISTES - EVE": {
+   "name": "ELS VERDS ECOLOGISTES",
+   "siglas": "EVE",
+   "national_seats_official": 0,
+   "family": "other:EVE"
+  },
+  "CONVERGENCIA I UNIO - CIU": {
+   "name": "CONVERGENCIA I UNIO",
+   "siglas": "CIU",
+   "national_seats_official": 18,
+   "family": "ciu"
+  },
+  "ESQUERRA NACIONALISTA VALENCIANA - URV - ENV-URV": {
+   "name": "ESQUERRA NACIONALISTA VALENCIANA - URV",
+   "siglas": "ENV-URV",
+   "national_seats_official": 0,
+   "family": "other:ENV-URV"
+  },
+  "PARTIT DELS COMUNISTES DE CATALUNYA - PCC": {
+   "name": "PARTIT DELS COMUNISTES DE CATALUNYA",
+   "siglas": "PCC",
+   "national_seats_official": 0,
+   "family": "other:PCC"
+  },
+  "ALTERNATIVA VERDA-MOVIMENT ECOLOG. DE CATALUNYA - AV-MEC": {
+   "name": "ALTERNATIVA VERDA-MOVIMENT ECOLOG. DE CATALUNYA",
+   "siglas": "AV-MEC",
+   "national_seats_official": 0,
+   "family": "other:AV-MEC"
+  },
+  "INICIATIVA PER CATALUNYA - IC": {
+   "name": "INICIATIVA PER CATALUNYA",
+   "siglas": "IC",
+   "national_seats_official": 3,
+   "family": "pce_iu"
+  },
+  "PARTIT DELS OBRERS REVOLUCIONARIS D'ESPANYA - PORE.": {
+   "name": "PARTIT DELS OBRERS REVOLUCIONARIS D'ESPANYA",
+   "siglas": "PORE.",
+   "national_seats_official": 0,
+   "family": "other:PORE"
+  },
+  "PARTIT ECOLOGISTA DE CATALUNYA-VERDE - PEC-VERDE": {
+   "name": "PARTIT ECOLOGISTA DE CATALUNYA-VERDE",
+   "siglas": "PEC-VERDE",
+   "national_seats_official": 0,
+   "family": "other:PEC-VERDE"
+  },
+  "ESQUERRA REPUBLICANA DE CATALUNYA - ERC": {
+   "name": "ESQUERRA REPUBLICANA DE CATALUNYA",
+   "siglas": "ERC",
+   "national_seats_official": 0,
+   "family": "erc"
+  },
+  "EXTREMADURA UNIDA - EX.U.": {
+   "name": "EXTREMADURA UNIDA",
+   "siglas": "EX.U.",
+   "national_seats_official": 0,
+   "family": "other:EXU"
+  },
+  "PARTIDO SOCIALISTA GALEGO-ESQUERDA GALEGA - PSG-EG": {
+   "name": "PARTIDO SOCIALISTA GALEGO-ESQUERDA GALEGA",
+   "siglas": "PSG-EG",
+   "national_seats_official": 0,
+   "family": "other:PSG-EG"
+  },
+  "COALICION GALEGA - CG": {
+   "name": "COALICION GALEGA",
+   "siglas": "CG",
+   "national_seats_official": 0,
+   "family": "other:CG"
+  },
+  "PARTIDO NACIONALISTA GALEGO-PARTIDO GALEGUISTA - PNG-PG": {
+   "name": "PARTIDO NACIONALISTA GALEGO-PARTIDO GALEGUISTA",
+   "siglas": "PNG-PG",
+   "national_seats_official": 0,
+   "family": "other:PNG-PG"
+  },
+  "BLOQUE NACIONALISTA GALEGO - BNG": {
+   "name": "BLOQUE NACIONALISTA GALEGO",
+   "siglas": "BNG",
+   "national_seats_official": 0,
+   "family": "bng"
+  },
+  "PARTIDO DOS SOCIALISTAS DE GALICIA-P.S.O.E. - PS G/PSOE": {
+   "name": "PARTIDO DOS SOCIALISTAS DE GALICIA-P.S.O.E.",
+   "siglas": "PS G/PSOE",
+   "national_seats_official": 12,
+   "family": "psoe"
+  },
+  "FRENTE POPULAR GALEGA - FPG": {
+   "name": "FRENTE POPULAR GALEGA",
+   "siglas": "FPG",
+   "national_seats_official": 0,
+   "family": "other:FPG"
+  },
+  "GRUPO DE RADICALES EN MADRID - GRM": {
+   "name": "GRUPO DE RADICALES EN MADRID",
+   "siglas": "GRM",
+   "national_seats_official": 0,
+   "family": "other:GRM"
+  },
+  "PARTIDO REGIONAL DE MADRID - PAM": {
+   "name": "PARTIDO REGIONAL DE MADRID",
+   "siglas": "PAM",
+   "national_seats_official": 0,
+   "family": "other:PAM"
+  },
+  "COALICION SOCIALDEMOCRATA Y LIBERAL - CSD Y L": {
+   "name": "COALICION SOCIALDEMOCRATA Y LIBERAL",
+   "siglas": "CSD Y L",
+   "national_seats_official": 0,
+   "family": "other:CSDYL"
+  },
+  "FALANGE ESPAÑOLA INDEPENDIENTE - FE (I)": {
+   "name": "FALANGE ESPAÑOLA INDEPENDIENTE",
+   "siglas": "FE (I)",
+   "national_seats_official": 0,
+   "family": "other:FE(I)"
+  },
+  "EUSKO ALKARTASUNA - EA": {
+   "name": "EUSKO ALKARTASUNA",
+   "siglas": "EA",
+   "national_seats_official": 2,
+   "family": "ea"
+  },
+  "EUSKADIKO EZKERRA - EE": {
+   "name": "EUSKADIKO EZKERRA",
+   "siglas": "EE",
+   "national_seats_official": 2,
+   "family": "ee"
+  },
+  "NACIONALISTAS DE NAVARRA-NAFARROAKO ABERTZALEAK - PNV-NV": {
+   "name": "NACIONALISTAS DE NAVARRA-NAFARROAKO ABERTZALEAK",
+   "siglas": "PNV-NV",
+   "national_seats_official": 0,
+   "family": "other:PNV-NV"
+  },
+  "HERRI BATASUNA - HB": {
+   "name": "HERRI BATASUNA",
+   "siglas": "HB",
+   "national_seats_official": 4,
+   "family": "bildu"
+  },
+  "UNION DEL PUEBLO NAVARRO CON PARTIDO POPULAR - UPN-PP": {
+   "name": "UNION DEL PUEBLO NAVARRO CON PARTIDO POPULAR",
+   "siglas": "UPN-PP",
+   "national_seats_official": 3,
+   "family": "pp"
+  },
+  "PARTIDO TRABAJADORES DE EUSKADI-EUSKADIKO LANGILEE - PTE/UC": {
+   "name": "PARTIDO TRABAJADORES DE EUSKADI-EUSKADIKO LANGILEE",
+   "siglas": "PTE/UC",
+   "national_seats_official": 0,
+   "family": "other:PTE/UC"
+  },
+  "IZQUIERDA UNIDA-EZKER BATUA - IU-EB": {
+   "name": "IZQUIERDA UNIDA-EZKER BATUA",
+   "siglas": "IU-EB",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "PARTIDO SOCIALISTA DE EUSKADI - PSOE.": {
+   "name": "PARTIDO SOCIALISTA DE EUSKADI",
+   "siglas": "PSOE.",
+   "national_seats_official": 6,
+   "family": "psoe"
+  },
+  "PARTIDO ECOLOGISTA DE EUSKADI (LISTA VERDE) - PEE-(LV)": {
+   "name": "PARTIDO ECOLOGISTA DE EUSKADI (LISTA VERDE)",
+   "siglas": "PEE-(LV)",
+   "national_seats_official": 0,
+   "family": "other:PEE-(LV)"
+  },
+  "COALICION ALICANTINISTA ALICANTON - COA": {
+   "name": "COALICION ALICANTINISTA ALICANTON",
+   "siglas": "COA",
+   "national_seats_official": 0,
+   "family": "other:COA"
+  },
+  "UNIO VALENCIANA - UV": {
+   "name": "UNIO VALENCIANA",
+   "siglas": "UV",
+   "national_seats_official": 2,
+   "family": "uv"
+  },
+  "IZQU. UNIDA-ESQUERRA UNIDA DEL PAIS VALENCIA - IU/EU": {
+   "name": "IZQU. UNIDA-ESQUERRA UNIDA DEL PAIS VALENCIA",
+   "siglas": "IU/EU",
+   "national_seats_official": 2,
+   "family": "pce_iu"
+  },
+  "UNITAT DEL POBLE VALENCIA - UPV": {
+   "name": "UNITAT DEL POBLE VALENCIA",
+   "siglas": "UPV",
+   "national_seats_official": 0,
+   "family": "other:UPV"
+  },
+  "MOVIMIENTO VERDE - MV": {
+   "name": "MOVIMIENTO VERDE",
+   "siglas": "MV",
+   "national_seats_official": 0,
+   "family": "other:MV"
+  },
+  "PARTIDO CEUTA UNIDA - CEU": {
+   "name": "PARTIDO CEUTA UNIDA",
+   "siglas": "CEU",
+   "national_seats_official": 0,
+   "family": "other:CEU"
+  },
+  "PARTIDO NACIONALISTA ESPAÑOL DE MELILLA - PNEM": {
+   "name": "PARTIDO NACIONALISTA ESPAÑOL DE MELILLA",
+   "siglas": "PNEM",
+   "national_seats_official": 0,
+   "family": "other:PNEM"
+  },
+  "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - EAJ-PNV": {
+   "name": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
+   "siglas": "EAJ-PNV",
+   "national_seats_official": 5,
+   "family": "pnv"
+  },
+  "PARTIDO COMUNISTA DO POVO GALEGO - PCPG": {
+   "name": "PARTIDO COMUNISTA DO POVO GALEGO",
+   "siglas": "PCPG",
+   "national_seats_official": 0,
+   "family": "other:PCPG"
+  },
+  "ESQUERDA UNIDA - EU": {
+   "name": "ESQUERDA UNIDA",
+   "siglas": "EU",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "PARTIDO SOCIALISTA DOS TRABALLADORES - PST.": {
+   "name": "PARTIDO SOCIALISTA DOS TRABALLADORES",
+   "siglas": "PST.",
+   "national_seats_official": 0,
+   "family": "other:PST"
+  },
+  "PARTIDO POPULAR CENTRISTAS DE GALICIA - PP-C DE G": {
+   "name": "PARTIDO POPULAR CENTRISTAS DE GALICIA",
+   "siglas": "PP-C DE G",
+   "national_seats_official": 3,
+   "family": "pp"
+  },
+  "CENTRE DEMOCRATIC I SOCIAL - CDS.": {
+   "name": "CENTRE DEMOCRATIC I SOCIAL",
+   "siglas": "CDS.",
+   "national_seats_official": 1,
+   "family": "cds"
+  },
+  "PARTIDO COMUNISTA DEL PUEBLO DE EUSKADI - PCPE.": {
+   "name": "PARTIDO COMUNISTA DEL PUEBLO DE EUSKADI",
+   "siglas": "PCPE.",
+   "national_seats_official": 0,
+   "family": "other:PCPE"
+  },
+  "PARTIDO HUMANISTA DE ANDALUCIA - PHA": {
+   "name": "PARTIDO HUMANISTA DE ANDALUCIA",
+   "siglas": "PHA",
+   "national_seats_official": 0,
+   "family": "other:PHA"
+  },
+  "LOS VERDES-LISTA VERDE. - LV.": {
+   "name": "LOS VERDES-LISTA VERDE.",
+   "siglas": "LV.",
+   "national_seats_official": 0,
+   "family": "other:LV"
+  },
+  "LOS VERDES ECOLOGISTAS. - EVE.": {
+   "name": "LOS VERDES ECOLOGISTAS.",
+   "siglas": "EVE.",
+   "national_seats_official": 0,
+   "family": "other:EVE"
+  },
+  "PARTIDO VERDE - VERDE.": {
+   "name": "PARTIDO VERDE",
+   "siglas": "VERDE.",
+   "national_seats_official": 0,
+   "family": "other:VERDE"
+  },
+  "CENTRO DEMOCRATICO Y SOCIAL. - C.D.S.": {
+   "name": "CENTRO DEMOCRATICO Y SOCIAL.",
+   "siglas": "C.D.S.",
+   "national_seats_official": 0,
+   "family": "cds"
+  }
+ },
+ "provinces": [
+  {
+   "code": 1,
+   "name": "Araba/Álava",
+   "seats": 4,
+   "electors": 208774,
+   "electors_cer": 208247,
+   "voters": 139246,
+   "valid": 137846,
+   "null": 1400,
+   "blank": 1059,
+   "to_lists": 136787,
+   "seats_official": 4,
+   "electors_cera": 527,
+   "voters_cera": 189,
+   "valid_cera": 187,
+   "null_cera": 2,
+   "blank_cera": 0,
+   "to_lists_cera": 187,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI - PSOE.",
+     "votes": 35723,
+     "cera": 54,
+     "seats": 2
+    },
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - EAJ-PNV",
+     "votes": 23247,
+     "cera": 33,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 19427,
+     "cera": 41,
+     "seats": 1
+    },
+    {
+     "id": "HERRI BATASUNA - HB",
+     "votes": 16015,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "EUSKADIKO EZKERRA - EE",
+     "votes": 11873,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "EUSKO ALKARTASUNA - EA",
+     "votes": 11689,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 9228,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA-EZKER BATUA - IU-EB",
+     "votes": 4219,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 1838,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 953,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ECOLOGISTA DE EUSKADI (LISTA VERDE) - PEE-(LV)",
+     "votes": 931,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 589,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE EUSKADI-EUSKADIKO LANGILEE - PTE/UC",
+     "votes": 397,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO DE EUSKADI - PCPE.",
+     "votes": 186,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA - PORE",
+     "votes": 136,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 120,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 120,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 96,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 2,
+   "name": "Albacete",
+   "seats": 4,
+   "electors": 258855,
+   "electors_cer": 257931,
+   "voters": 198409,
+   "valid": 197173,
+   "null": 1236,
+   "blank": 1322,
+   "to_lists": 195851,
+   "seats_official": 4,
+   "electors_cera": 924,
+   "voters_cera": 351,
+   "valid_cera": 351,
+   "null_cera": 0,
+   "blank_cera": 3,
+   "to_lists_cera": 348,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 97904,
+     "cera": 211,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 60664,
+     "cera": 25,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 16580,
+     "cera": 56,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 14651,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 1336,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 1242,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 891,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 830,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 729,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 557,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 270,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 197,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 3,
+   "name": "Alicante/Alacant",
+   "seats": 10,
+   "electors": 902237,
+   "electors_cer": 899578,
+   "voters": 668432,
+   "valid": 664060,
+   "null": 4372,
+   "blank": 3331,
+   "to_lists": 660729,
+   "seats_official": 10,
+   "electors_cera": 2659,
+   "voters_cera": 996,
+   "valid_cera": 988,
+   "null_cera": 8,
+   "blank_cera": 0,
+   "to_lists_cera": 988,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 290886,
+     "cera": 576,
+     "seats": 5
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 195031,
+     "cera": 97,
+     "seats": 3
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 66230,
+     "cera": 55,
+     "seats": 1
+    },
+    {
+     "id": "IZQU. UNIDA-ESQUERRA UNIDA DEL PAIS VALENCIA - IU/EU",
+     "votes": 59491,
+     "cera": 123,
+     "seats": 1
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 10312,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 7784,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "UNITAT DEL POBLE VALENCIA - UPV",
+     "votes": 6985,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 6348,
+     "cera": 35,
+     "seats": 0
+    },
+    {
+     "id": "UNIO VALENCIANA - UV",
+     "votes": 3960,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 3162,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 2420,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "COALICIO SOCIALDEMOCRATA - CSD.",
+     "votes": 1871,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 1632,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 1359,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ALICANTINISTA ALICANTON - COA",
+     "votes": 1041,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "VERTICE ESPAÑOL REIVINDICAC. DESARROLLO ECOLOGICO - VERDE",
+     "votes": 889,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 570,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 398,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA NACIONALISTA VALENCIANA - URV - ENV-URV",
+     "votes": 360,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 4,
+   "name": "Almería",
+   "seats": 5,
+   "electors": 324986,
+   "electors_cer": 322410,
+   "voters": 221081,
+   "valid": 219435,
+   "null": 1646,
+   "blank": 791,
+   "to_lists": 218644,
+   "seats_official": 5,
+   "electors_cera": 2576,
+   "voters_cera": 966,
+   "valid_cera": 966,
+   "null_cera": 0,
+   "blank_cera": 0,
+   "to_lists_cera": 966,
+   "lists": [
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA - PSOE-A",
+     "votes": 115587,
+     "cera": 709,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 51421,
+     "cera": 40,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 19523,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA-CONVOCATORIA POR ANDALUCIA - IU-CA",
+     "votes": 18697,
+     "cera": 92,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PA",
+     "votes": 5116,
+     "cera": 25,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 4176,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 2062,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 701,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 650,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 274,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 184,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 142,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 111,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 5,
+   "name": "Ávila",
+   "seats": 3,
+   "electors": 144247,
+   "electors_cer": 143404,
+   "voters": 111022,
+   "valid": 109087,
+   "null": 1935,
+   "blank": 676,
+   "to_lists": 108411,
+   "seats_official": 3,
+   "electors_cera": 843,
+   "voters_cera": 310,
+   "valid_cera": 309,
+   "null_cera": 1,
+   "blank_cera": 0,
+   "to_lists_cera": 309,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 35757,
+     "cera": 22,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 34402,
+     "cera": 63,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 30282,
+     "cera": 131,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 4815,
+     "cera": 54,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 1139,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 682,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 487,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 216,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 156,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 149,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 146,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 110,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 70,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 6,
+   "name": "Badajoz",
+   "seats": 6,
+   "electors": 493404,
+   "electors_cer": 491771,
+   "voters": 375639,
+   "valid": 373292,
+   "null": 2347,
+   "blank": 1799,
+   "to_lists": 371493,
+   "seats_official": 6,
+   "electors_cera": 1633,
+   "voters_cera": 614,
+   "valid_cera": 614,
+   "null_cera": 0,
+   "blank_cera": 2,
+   "to_lists_cera": 612,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 204473,
+     "cera": 360,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 87831,
+     "cera": 55,
+     "seats": 2
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 37215,
+     "cera": 29,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 29940,
+     "cera": 91,
+     "seats": 0
+    },
+    {
+     "id": "EXTREMADURA UNIDA - EX.U.",
+     "votes": 3406,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 2501,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 1220,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO VERDE - VERDE.",
+     "votes": 1211,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 1162,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 906,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 744,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 541,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 188,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 155,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 7,
+   "name": "Balears, Illes",
+   "seats": 6,
+   "electors": 548939,
+   "electors_cer": 547795,
+   "voters": 348779,
+   "valid": 344681,
+   "null": 4098,
+   "blank": 2976,
+   "to_lists": 341705,
+   "seats_official": 6,
+   "electors_cera": 1144,
+   "voters_cera": 438,
+   "valid_cera": 433,
+   "null_cera": 5,
+   "blank_cera": 5,
+   "to_lists_cera": 428,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 140163,
+     "cera": 72,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 118833,
+     "cera": 209,
+     "seats": 3
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 31671,
+     "cera": 41,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ESQUERRA UNIDA - I.U.",
+     "votes": 17555,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "ELS VERDS-LLISTA VERDA - EV-LV",
+     "votes": 8762,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 8709,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECTORAL ESQUERRA NACIONALISTA - PSM-ENE",
+     "votes": 7989,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "UNIO BALEAR - UB",
+     "votes": 2883,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1621,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 1050,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 772,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 541,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA - PORE",
+     "votes": 431,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO RADICAL BALEAR - PRB",
+     "votes": 398,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 327,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 8,
+   "name": "Barcelona",
+   "seats": 32,
+   "electors": 3617948,
+   "electors_cer": 3604807,
+   "voters": 2456966,
+   "valid": 2443643,
+   "null": 13323,
+   "blank": 14241,
+   "to_lists": 2429402,
+   "seats_official": 32,
+   "electors_cera": 13141,
+   "voters_cera": 5439,
+   "valid_cera": 5413,
+   "null_cera": 26,
+   "blank_cera": 41,
+   "to_lists_cera": 5372,
+   "lists": [
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 903546,
+     "cera": 2155,
+     "seats": 14
+    },
+    {
+     "id": "CONVERGENCIA I UNIO - CIU",
+     "votes": 741682,
+     "cera": 1260,
+     "seats": 11
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 257021,
+     "cera": 333,
+     "seats": 3
+    },
+    {
+     "id": "INICIATIVA PER CATALUNYA - IC",
+     "votes": 200050,
+     "cera": 361,
+     "seats": 3
+    },
+    {
+     "id": "CENTRE DEMOCRATIC I SOCIAL - CDS.",
+     "votes": 110681,
+     "cera": 204,
+     "seats": 1
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA - ERC",
+     "votes": 60642,
+     "cera": 255,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 29187,
+     "cera": 54,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT DELS COMUNISTES DE CATALUNYA - PCC",
+     "votes": 27746,
+     "cera": 127,
+     "seats": 0
+    },
+    {
+     "id": "ELS VERDS ECOLOGISTES - EVE",
+     "votes": 19573,
+     "cera": 111,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA VERDA-MOVIMENT ECOLOG. DE CATALUNYA - AV-MEC",
+     "votes": 18518,
+     "cera": 83,
+     "seats": 0
+    },
+    {
+     "id": "ELS VERDS-LLISTA VERDA - EV-LV",
+     "votes": 18089,
+     "cera": 36,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 10782,
+     "cera": 49,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 9270,
+     "cera": 151,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT ECOLOGISTA DE CATALUNYA-VERDE - PEC-VERDE",
+     "votes": 8110,
+     "cera": 81,
+     "seats": 0
+    },
+    {
+     "id": "COALICIO SOCIALDEMOCRATA - CSD.",
+     "votes": 4996,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT DELS OBRERS REVOLUCIONARIS D'ESPANYA - PORE.",
+     "votes": 2276,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT HUMANISTA DE CATALUNYA - PHC",
+     "votes": 2223,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 2087,
+     "cera": 24,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 1200,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 1127,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA NACIONALISTA VALENCIANA - URV - ENV-URV",
+     "votes": 596,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 9,
+   "name": "Burgos",
+   "seats": 4,
+   "electors": 284903,
+   "electors_cer": 283402,
+   "voters": 205903,
+   "valid": 203508,
+   "null": 2395,
+   "blank": 2398,
+   "to_lists": 201110,
+   "seats_official": 4,
+   "electors_cera": 1501,
+   "voters_cera": 512,
+   "valid_cera": 509,
+   "null_cera": 3,
+   "blank_cera": 1,
+   "to_lists_cera": 508,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 88446,
+     "cera": 150,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 65811,
+     "cera": 201,
+     "seats": 2
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 21973,
+     "cera": 58,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 16010,
+     "cera": 36,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 3544,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 2202,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1244,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 613,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 487,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 391,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 389,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 10,
+   "name": "Cáceres",
+   "seats": 5,
+   "electors": 324739,
+   "electors_cer": 323042,
+   "voters": 242626,
+   "valid": 240509,
+   "null": 2117,
+   "blank": 1086,
+   "to_lists": 239423,
+   "seats_official": 5,
+   "electors_cera": 1697,
+   "voters_cera": 671,
+   "valid_cera": 663,
+   "null_cera": 8,
+   "blank_cera": 4,
+   "to_lists_cera": 659,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 126396,
+     "cera": 448,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 65430,
+     "cera": 43,
+     "seats": 2
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 21228,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 12226,
+     "cera": 63,
+     "seats": 0
+    },
+    {
+     "id": "EXTREMADURA UNIDA - EX.U.",
+     "votes": 7578,
+     "cera": 48,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 1652,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1200,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 1117,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 976,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 744,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 380,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 255,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 130,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 111,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 11,
+   "name": "Cádiz",
+   "seats": 9,
+   "electors": 749181,
+   "electors_cer": 746275,
+   "voters": 473084,
+   "valid": 469188,
+   "null": 3896,
+   "blank": 2464,
+   "to_lists": 466724,
+   "seats_official": 9,
+   "electors_cera": 2906,
+   "voters_cera": 1016,
+   "valid_cera": 989,
+   "null_cera": 27,
+   "blank_cera": 2,
+   "to_lists_cera": 987,
+   "lists": [
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA - PSOE-A",
+     "votes": 243410,
+     "cera": 666,
+     "seats": 6
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 76688,
+     "cera": 54,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PA",
+     "votes": 53173,
+     "cera": 46,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA-CONVOCATORIA POR ANDALUCIA - IU-CA",
+     "votes": 44871,
+     "cera": 100,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 19905,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 16225,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 3928,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 2791,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1789,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 1501,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 861,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 515,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 408,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 383,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 276,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 12,
+   "name": "Castellón/Castelló",
+   "seats": 5,
+   "electors": 341504,
+   "electors_cer": 340804,
+   "voters": 257236,
+   "valid": 254870,
+   "null": 2366,
+   "blank": 1673,
+   "to_lists": 253197,
+   "seats_official": 5,
+   "electors_cera": 700,
+   "voters_cera": 289,
+   "valid_cera": 286,
+   "null_cera": 3,
+   "blank_cera": 4,
+   "to_lists_cera": 282,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 106223,
+     "cera": 143,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 86359,
+     "cera": 33,
+     "seats": 2
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 22428,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "IZQU. UNIDA-ESQUERRA UNIDA DEL PAIS VALENCIA - IU/EU",
+     "votes": 14004,
+     "cera": 59,
+     "seats": 0
+    },
+    {
+     "id": "UNITAT DEL POBLE VALENCIA - UPV",
+     "votes": 6267,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 3753,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "UNIO VALENCIANA - UV",
+     "votes": 3254,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 3042,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 1999,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 1877,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1238,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "COALICIO SOCIALDEMOCRATA - CSD.",
+     "votes": 979,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 525,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 476,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 319,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA NACIONALISTA VALENCIANA - URV - ENV-URV",
+     "votes": 278,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 176,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 13,
+   "name": "Ciudad Real",
+   "seats": 5,
+   "electors": 368044,
+   "electors_cer": 367402,
+   "voters": 276389,
+   "valid": 273884,
+   "null": 2505,
+   "blank": 1480,
+   "to_lists": 272404,
+   "seats_official": 5,
+   "electors_cera": 642,
+   "voters_cera": 262,
+   "valid_cera": 262,
+   "null_cera": 0,
+   "blank_cera": 0,
+   "to_lists_cera": 262,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 143416,
+     "cera": 139,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 82074,
+     "cera": 20,
+     "seats": 2
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 21717,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 17285,
+     "cera": 60,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 2193,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 2063,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS. - EVE.",
+     "votes": 1351,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 948,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 501,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 388,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 195,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 168,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 105,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 14,
+   "name": "Córdoba",
+   "seats": 7,
+   "electors": 562348,
+   "electors_cer": 559785,
+   "voters": 422777,
+   "valid": 420386,
+   "null": 2391,
+   "blank": 1565,
+   "to_lists": 418821,
+   "seats_official": 7,
+   "electors_cera": 2563,
+   "voters_cera": 1057,
+   "valid_cera": 1050,
+   "null_cera": 7,
+   "blank_cera": 5,
+   "to_lists_cera": 1045,
+   "lists": [
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA - PSOE-A",
+     "votes": 207503,
+     "cera": 606,
+     "seats": 5
+    },
+    {
+     "id": "IZQUIERDA UNIDA-CONVOCATORIA POR ANDALUCIA - IU-CA",
+     "votes": 77106,
+     "cera": 274,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 76561,
+     "cera": 36,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PA",
+     "votes": 24714,
+     "cera": 31,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 21110,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 4893,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 1504,
+     "cera": 25,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE. - LV.",
+     "votes": 1343,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1271,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS. - EVE.",
+     "votes": 1153,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 705,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 368,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 216,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA DE ANDALUCIA - PHA",
+     "votes": 214,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 160,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 15,
+   "name": "A Coruña",
+   "seats": 9,
+   "electors": 879762,
+   "electors_cer": 861540,
+   "voters": 526278,
+   "valid": 518266,
+   "null": 8012,
+   "blank": 4775,
+   "to_lists": 513491,
+   "seats_official": 9,
+   "electors_cera": 18222,
+   "voters_cera": 3650,
+   "valid_cera": 3170,
+   "null_cera": 480,
+   "blank_cera": 14,
+   "to_lists_cera": 3156,
+   "lists": [
+    {
+     "id": "PARTIDO DOS SOCIALISTAS DE GALICIA-P.S.O.E. - PS G/PSOE",
+     "votes": 190844,
+     "cera": 1916,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 185709,
+     "cera": 468,
+     "seats": 4
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 46675,
+     "cera": 185,
+     "seats": 1
+    },
+    {
+     "id": "BLOQUE NACIONALISTA GALEGO - BNG",
+     "votes": 21202,
+     "cera": 85,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERDA UNIDA - EU",
+     "votes": 20397,
+     "cera": 125,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA GALEGO-ESQUERDA GALEGA - PSG-EG",
+     "votes": 15670,
+     "cera": 47,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO NACIONALISTA GALEGO-PARTIDO GALEGUISTA - PNG-PG",
+     "votes": 5539,
+     "cera": 54,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 5255,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "COALICION GALEGA - CG",
+     "votes": 5173,
+     "cera": 40,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 3258,
+     "cera": 67,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 3029,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 2713,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 2008,
+     "cera": 47,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO VERDE - VERDE.",
+     "votes": 1539,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE POPULAR GALEGA - FPG",
+     "votes": 1346,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA - PORE",
+     "votes": 646,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DO POVO GALEGO - PCPG",
+     "votes": 633,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 570,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIU ASTURIANISTA - PAS",
+     "votes": 434,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 430,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 421,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 16,
+   "name": "Cuenca",
+   "seats": 3,
+   "electors": 168835,
+   "electors_cer": 168480,
+   "voters": 128291,
+   "valid": 127446,
+   "null": 845,
+   "blank": 785,
+   "to_lists": 126661,
+   "seats_official": 3,
+   "electors_cera": 355,
+   "voters_cera": 163,
+   "valid_cera": 137,
+   "null_cera": 26,
+   "blank_cera": 2,
+   "to_lists_cera": 135,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 58465,
+     "cera": 64,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 49748,
+     "cera": 24,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 9149,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 5529,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 750,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 649,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 615,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 562,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 520,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 256,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 159,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 150,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 63,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 46,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 17,
+   "name": "Girona",
+   "seats": 5,
+   "electors": 385682,
+   "electors_cer": 384432,
+   "voters": 259411,
+   "valid": 257757,
+   "null": 1654,
+   "blank": 1986,
+   "to_lists": 255771,
+   "seats_official": 5,
+   "electors_cera": 1250,
+   "voters_cera": 544,
+   "valid_cera": 544,
+   "null_cera": 0,
+   "blank_cera": 1,
+   "to_lists_cera": 543,
+   "lists": [
+    {
+     "id": "CONVERGENCIA I UNIO - CIU",
+     "votes": 120849,
+     "cera": 131,
+     "seats": 3
+    },
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 74469,
+     "cera": 209,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 20468,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "INICIATIVA PER CATALUNYA - IC",
+     "votes": 10089,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA - ERC",
+     "votes": 8806,
+     "cera": 38,
+     "seats": 0
+    },
+    {
+     "id": "CENTRE DEMOCRATIC I SOCIAL - CDS.",
+     "votes": 7726,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 3197,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA VERDA-MOVIMENT ECOLOG. DE CATALUNYA - AV-MEC",
+     "votes": 3188,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "ELS VERDS ECOLOGISTES - EVE",
+     "votes": 2097,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1401,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT DELS COMUNISTES DE CATALUNYA - PCC",
+     "votes": 1261,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 740,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "COALICIO SOCIALDEMOCRATA - CSD.",
+     "votes": 418,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT DELS OBRERS REVOLUCIONARIS D'ESPANYA - PORE.",
+     "votes": 258,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 227,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 197,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 154,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT HUMANISTA DE CATALUNYA - PHC",
+     "votes": 140,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA NACIONALISTA VALENCIANA - URV - ENV-URV",
+     "votes": 86,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 18,
+   "name": "Granada",
+   "seats": 7,
+   "electors": 594812,
+   "electors_cer": 591023,
+   "voters": 411161,
+   "valid": 408799,
+   "null": 2362,
+   "blank": 2253,
+   "to_lists": 406546,
+   "seats_official": 7,
+   "electors_cera": 3789,
+   "voters_cera": 1373,
+   "valid_cera": 1370,
+   "null_cera": 3,
+   "blank_cera": 0,
+   "to_lists_cera": 1370,
+   "lists": [
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA - PSOE-A",
+     "votes": 204596,
+     "cera": 908,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 100619,
+     "cera": 96,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-CONVOCATORIA POR ANDALUCIA - IU-CA",
+     "votes": 47067,
+     "cera": 193,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 24619,
+     "cera": 44,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PA",
+     "votes": 10824,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 5613,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 4310,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE. - LV.",
+     "votes": 3833,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 2179,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1042,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 800,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 460,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 219,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 191,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 174,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 19,
+   "name": "Guadalajara",
+   "seats": 3,
+   "electors": 115657,
+   "electors_cer": 115296,
+   "voters": 87440,
+   "valid": 86690,
+   "null": 750,
+   "blank": 796,
+   "to_lists": 85894,
+   "seats_official": 3,
+   "electors_cera": 361,
+   "voters_cera": 139,
+   "valid_cera": 139,
+   "null_cera": 0,
+   "blank_cera": 0,
+   "to_lists_cera": 139,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 37061,
+     "cera": 20,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 31653,
+     "cera": 68,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 7280,
+     "cera": 29,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 6622,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 620,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 601,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 492,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 467,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REGIONALISTA DE GUADALAJARA - PRGU",
+     "votes": 426,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 201,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 182,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 79,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 78,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 74,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 58,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 20,
+   "name": "Gipuzkoa",
+   "seats": 7,
+   "electors": 537041,
+   "electors_cer": 534827,
+   "voters": 356174,
+   "valid": 354371,
+   "null": 1803,
+   "blank": 2229,
+   "to_lists": 352142,
+   "seats_official": 7,
+   "electors_cera": 2214,
+   "voters_cera": 911,
+   "valid_cera": 908,
+   "null_cera": 3,
+   "blank_cera": 9,
+   "to_lists_cera": 899,
+   "lists": [
+    {
+     "id": "HERRI BATASUNA - HB",
+     "votes": 78138,
+     "cera": 83,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI - PSOE.",
+     "votes": 70183,
+     "cera": 275,
+     "seats": 2
+    },
+    {
+     "id": "EUSKO ALKARTASUNA - EA",
+     "votes": 63569,
+     "cera": 84,
+     "seats": 1
+    },
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - EAJ-PNV",
+     "votes": 57290,
+     "cera": 172,
+     "seats": 1
+    },
+    {
+     "id": "EUSKADIKO EZKERRA - EE",
+     "votes": 36857,
+     "cera": 39,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 24638,
+     "cera": 92,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 7941,
+     "cera": 36,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA-EZKER BATUA - IU-EB",
+     "votes": 6935,
+     "cera": 57,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 2278,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 1245,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE EUSKADI-EUSKADIKO LANGILEE - PTE/UC",
+     "votes": 1192,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 700,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO DE EUSKADI - PCPE.",
+     "votes": 315,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 257,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 241,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA - PORE",
+     "votes": 217,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 146,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 21,
+   "name": "Huelva",
+   "seats": 5,
+   "electors": 319864,
+   "electors_cer": 318957,
+   "voters": 211351,
+   "valid": 210319,
+   "null": 1032,
+   "blank": 940,
+   "to_lists": 209379,
+   "seats_official": 5,
+   "electors_cera": 907,
+   "voters_cera": 314,
+   "valid_cera": 314,
+   "null_cera": 0,
+   "blank_cera": 1,
+   "to_lists_cera": 313,
+   "lists": [
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA - PSOE-A",
+     "votes": 123126,
+     "cera": 170,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 41173,
+     "cera": 20,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA-CONVOCATORIA POR ANDALUCIA - IU-CA",
+     "votes": 16278,
+     "cera": 67,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PA",
+     "votes": 10618,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 9846,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 3223,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 1157,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1148,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 1096,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 998,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 262,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 205,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 151,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 98,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 22,
+   "name": "Huesca",
+   "seats": 3,
+   "electors": 169228,
+   "electors_cer": 168244,
+   "voters": 118680,
+   "valid": 117395,
+   "null": 1285,
+   "blank": 1051,
+   "to_lists": 116344,
+   "seats_official": 3,
+   "electors_cera": 984,
+   "voters_cera": 473,
+   "valid_cera": 473,
+   "null_cera": 0,
+   "blank_cera": 0,
+   "to_lists_cera": 473,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 47491,
+     "cera": 290,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 29938,
+     "cera": 37,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ARAGONES REGIONALISTA - PAR",
+     "votes": 14260,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 10015,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 9074,
+     "cera": 67,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 1405,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 1058,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "UNION ARAGONESISTA-CHUNTA ARAGONESISTA - UA-CH.A",
+     "votes": 875,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 870,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "COALICION SOCIALDEMOCRATA - CSD",
+     "votes": 412,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 368,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 237,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 120,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 118,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 103,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 23,
+   "name": "Jaén",
+   "seats": 6,
+   "electors": 481845,
+   "electors_cer": 480628,
+   "voters": 368225,
+   "valid": 365367,
+   "null": 2858,
+   "blank": 1171,
+   "to_lists": 364196,
+   "seats_official": 6,
+   "electors_cera": 1217,
+   "voters_cera": 453,
+   "valid_cera": 452,
+   "null_cera": 1,
+   "blank_cera": 0,
+   "to_lists_cera": 452,
+   "lists": [
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA - PSOE-A",
+     "votes": 197733,
+     "cera": 288,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 88906,
+     "cera": 28,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-CONVOCATORIA POR ANDALUCIA - IU-CA",
+     "votes": 42112,
+     "cera": 70,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 17576,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PA",
+     "votes": 9010,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 2540,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 1369,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 1231,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1139,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 1089,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 777,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 345,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 203,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 166,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 24,
+   "name": "León",
+   "seats": 5,
+   "electors": 418851,
+   "electors_cer": 414623,
+   "voters": 289541,
+   "valid": 285943,
+   "null": 3598,
+   "blank": 2786,
+   "to_lists": 283157,
+   "seats_official": 5,
+   "electors_cera": 4228,
+   "voters_cera": 1602,
+   "valid_cera": 1591,
+   "null_cera": 11,
+   "blank_cera": 7,
+   "to_lists_cera": 1584,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 114046,
+     "cera": 880,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 109792,
+     "cera": 252,
+     "seats": 2
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 28898,
+     "cera": 108,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 17910,
+     "cera": 138,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 2913,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 2385,
+     "cera": 24,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REGIONALISTA DEL PAIS LEONES - PREPAL",
+     "votes": 1825,
+     "cera": 75,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1819,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 1454,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 713,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 514,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 372,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 325,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 191,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 25,
+   "name": "Lleida",
+   "seats": 4,
+   "electors": 282868,
+   "electors_cer": 280820,
+   "voters": 184557,
+   "valid": 183444,
+   "null": 1113,
+   "blank": 1341,
+   "to_lists": 182103,
+   "seats_official": 4,
+   "electors_cera": 2048,
+   "voters_cera": 1137,
+   "valid_cera": 1008,
+   "null_cera": 129,
+   "blank_cera": 4,
+   "to_lists_cera": 1004,
+   "lists": [
+    {
+     "id": "CONVERGENCIA I UNIO - CIU",
+     "votes": 76602,
+     "cera": 335,
+     "seats": 2
+    },
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 52504,
+     "cera": 395,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 22713,
+     "cera": 65,
+     "seats": 0
+    },
+    {
+     "id": "CENTRE DEMOCRATIC I SOCIAL - CDS.",
+     "votes": 7282,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "INICIATIVA PER CATALUNYA - IC",
+     "votes": 6835,
+     "cera": 37,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA - ERC",
+     "votes": 6715,
+     "cera": 48,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA VERDA-MOVIMENT ECOLOG. DE CATALUNYA - AV-MEC",
+     "votes": 2216,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 2154,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "ELS VERDS ECOLOGISTES - EVE",
+     "votes": 1186,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT DELS COMUNISTES DE CATALUNYA - PCC",
+     "votes": 919,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT ECOLOGISTA DE CATALUNYA-VERDE - PEC-VERDE",
+     "votes": 723,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 674,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 480,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "COALICIO SOCIALDEMOCRATA - CSD.",
+     "votes": 418,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT DELS OBRERS REVOLUCIONARIS D'ESPANYA - PORE.",
+     "votes": 170,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT HUMANISTA DE CATALUNYA - PHC",
+     "votes": 158,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 153,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 120,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA NACIONALISTA VALENCIANA - URV - ENV-URV",
+     "votes": 81,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 26,
+   "name": "La Rioja",
+   "seats": 4,
+   "electors": 207009,
+   "electors_cer": 205929,
+   "voters": 149134,
+   "valid": 147808,
+   "null": 1326,
+   "blank": 1775,
+   "to_lists": 146033,
+   "seats_official": 4,
+   "electors_cera": 1080,
+   "voters_cera": 424,
+   "valid_cera": 423,
+   "null_cera": 1,
+   "blank_cera": 0,
+   "to_lists_cera": 423,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 60737,
+     "cera": 117,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 58678,
+     "cera": 203,
+     "seats": 2
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 10620,
+     "cera": 35,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 9495,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 1893,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 1823,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 848,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "COALICION SOCIALDEMOCRATA - CSD",
+     "votes": 769,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 679,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 271,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 220,
+     "cera": 12,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 27,
+   "name": "Lugo",
+   "seats": 5,
+   "electors": 334434,
+   "electors_cer": 329834,
+   "voters": 203253,
+   "valid": 201857,
+   "null": 1396,
+   "blank": 1382,
+   "to_lists": 200475,
+   "seats_official": 5,
+   "electors_cera": 4600,
+   "voters_cera": 1469,
+   "valid_cera": 1461,
+   "null_cera": 8,
+   "blank_cera": 13,
+   "to_lists_cera": 1448,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 92374,
+     "cera": 297,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO DOS SOCIALISTAS DE GALICIA-P.S.O.E. - PS G/PSOE",
+     "votes": 63404,
+     "cera": 806,
+     "seats": 2
+    },
+    {
+     "id": "COALICION GALEGA - CG",
+     "votes": 14040,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 12371,
+     "cera": 54,
+     "seats": 0
+    },
+    {
+     "id": "BLOQUE NACIONALISTA GALEGO - BNG",
+     "votes": 5650,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERDA UNIDA - EU",
+     "votes": 3999,
+     "cera": 45,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA GALEGO-ESQUERDA GALEGA - PSG-EG",
+     "votes": 2582,
+     "cera": 29,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 1790,
+     "cera": 61,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO NACIONALISTA GALEGO-PARTIDO GALEGUISTA - PNG-PG",
+     "votes": 1223,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 1017,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 509,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 372,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 210,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA - PORE",
+     "votes": 198,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE POPULAR GALEGA - FPG",
+     "votes": 195,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 160,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DO POVO GALEGO - PCPG",
+     "votes": 157,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 138,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIU ASTURIANISTA - PAS",
+     "votes": 86,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 28,
+   "name": "Madrid",
+   "seats": 33,
+   "electors": 3713941,
+   "electors_cer": 3695129,
+   "voters": 2700942,
+   "valid": 2686715,
+   "null": 14227,
+   "blank": 27303,
+   "to_lists": 2659412,
+   "seats_official": 33,
+   "electors_cera": 18812,
+   "voters_cera": 7768,
+   "valid_cera": 6937,
+   "null_cera": 831,
+   "blank_cera": 23,
+   "to_lists_cera": 6914,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 919357,
+     "cera": 1461,
+     "seats": 12
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 899723,
+     "cera": 3139,
+     "seats": 12
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 414392,
+     "cera": 1070,
+     "seats": 5
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 295189,
+     "cera": 541,
+     "seats": 4
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE. - LV.",
+     "votes": 30495,
+     "cera": 61,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 25539,
+     "cera": 127,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 23996,
+     "cera": 144,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 11621,
+     "cera": 46,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 8427,
+     "cera": 38,
+     "seats": 0
+    },
+    {
+     "id": "VERTICE ESPAÑOL REIVINDICAC. DESARROLLO ECOLOGICO - VERDE",
+     "votes": 4963,
+     "cera": 42,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 3657,
+     "cera": 39,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REGIONAL DE MADRID - PAM",
+     "votes": 3396,
+     "cera": 35,
+     "seats": 0
+    },
+    {
+     "id": "GRUPO DE RADICALES EN MADRID - GRM",
+     "votes": 3330,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 3002,
+     "cera": 53,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 1973,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "COALICION SOCIALDEMOCRATA Y LIBERAL - CSD Y L",
+     "votes": 1888,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA - PORE",
+     "votes": 1847,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 1632,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION CIUDADANA INDEPENDIENTE - ACI",
+     "votes": 1359,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 1057,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "ACCION REPUBLICANA DEMOCRATICA ESPAÑOLA - ARDE",
+     "votes": 975,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA INDEPENDIENTE - FE (I)",
+     "votes": 827,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIU ASTURIANISTA - PAS",
+     "votes": 767,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 29,
+   "name": "Málaga",
+   "seats": 10,
+   "electors": 783469,
+   "electors_cer": 779421,
+   "voters": 513557,
+   "valid": 510152,
+   "null": 3405,
+   "blank": 2107,
+   "to_lists": 508045,
+   "seats_official": 10,
+   "electors_cera": 4048,
+   "voters_cera": 1926,
+   "valid_cera": 1590,
+   "null_cera": 336,
+   "blank_cera": 4,
+   "to_lists_cera": 1586,
+   "lists": [
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA - PSOE-A",
+     "votes": 263147,
+     "cera": 992,
+     "seats": 7
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 99352,
+     "cera": 99,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-CONVOCATORIA POR ANDALUCIA - IU-CA",
+     "votes": 69522,
+     "cera": 224,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 28434,
+     "cera": 59,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PA",
+     "votes": 26201,
+     "cera": 46,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 6783,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 4739,
+     "cera": 43,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 3790,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1987,
+     "cera": 25,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 1652,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 827,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 722,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 351,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 285,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 253,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 30,
+   "name": "Murcia",
+   "seats": 9,
+   "electors": 753980,
+   "electors_cer": 751065,
+   "voters": 559824,
+   "valid": 556083,
+   "null": 3741,
+   "blank": 2640,
+   "to_lists": 553443,
+   "seats_official": 9,
+   "electors_cera": 2915,
+   "voters_cera": 947,
+   "valid_cera": 939,
+   "null_cera": 8,
+   "blank_cera": 3,
+   "to_lists_cera": 936,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 256107,
+     "cera": 611,
+     "seats": 5
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 166712,
+     "cera": 57,
+     "seats": 3
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 57634,
+     "cera": 63,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 51105,
+     "cera": 102,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 6253,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 3905,
+     "cera": 24,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 3589,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 2963,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 1602,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 1557,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 836,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 633,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 547,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 31,
+   "name": "Navarra",
+   "seats": 5,
+   "electors": 408718,
+   "electors_cer": 406481,
+   "voters": 280150,
+   "valid": 277937,
+   "null": 2213,
+   "blank": 2960,
+   "to_lists": 274977,
+   "seats_official": 5,
+   "electors_cera": 2237,
+   "voters_cera": 820,
+   "valid_cera": 816,
+   "null_cera": 4,
+   "blank_cera": 1,
+   "to_lists_cera": 815,
+   "lists": [
+    {
+     "id": "UNION DEL PUEBLO NAVARRO CON PARTIDO POPULAR - UPN-PP",
+     "votes": 92216,
+     "cera": 309,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 86677,
+     "cera": 257,
+     "seats": 2
+    },
+    {
+     "id": "HERRI BATASUNA - HB",
+     "votes": 30632,
+     "cera": 36,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 19538,
+     "cera": 84,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 15979,
+     "cera": 35,
+     "seats": 0
+    },
+    {
+     "id": "EUSKO ALKARTASUNA - EA",
+     "votes": 13342,
+     "cera": 34,
+     "seats": 0
+    },
+    {
+     "id": "EUSKADIKO EZKERRA - EE",
+     "votes": 7949,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "NACIONALISTAS DE NAVARRA-NAFARROAKO ABERTZALEAK - PNV-NV",
+     "votes": 2562,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 1867,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "COALICION SOCIALDEMOCRATA - CSD",
+     "votes": 1541,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1105,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 510,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 333,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 275,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA - PORE",
+     "votes": 240,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 211,
+     "cera": 7,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 32,
+   "name": "Ourense",
+   "seats": 5,
+   "electors": 342152,
+   "electors_cer": 333774,
+   "voters": 190415,
+   "valid": 188316,
+   "null": 2099,
+   "blank": 1276,
+   "to_lists": 187040,
+   "seats_official": 5,
+   "electors_cera": 8378,
+   "voters_cera": 2677,
+   "valid_cera": 2260,
+   "null_cera": 417,
+   "blank_cera": 7,
+   "to_lists_cera": 2253,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR CENTRISTAS DE GALICIA - PP-C DE G",
+     "votes": 76707,
+     "cera": 682,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO DOS SOCIALISTAS DE GALICIA-P.S.O.E. - PS G/PSOE",
+     "votes": 66592,
+     "cera": 1109,
+     "seats": 2
+    },
+    {
+     "id": "COALICION GALEGA - CG",
+     "votes": 14578,
+     "cera": 56,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 10486,
+     "cera": 121,
+     "seats": 0
+    },
+    {
+     "id": "BLOQUE NACIONALISTA GALEGO - BNG",
+     "votes": 4921,
+     "cera": 29,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO NACIONALISTA GALEGO-PARTIDO GALEGUISTA - PNG-PG",
+     "votes": 3764,
+     "cera": 24,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERDA UNIDA - EU",
+     "votes": 3691,
+     "cera": 42,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA GALEGO-ESQUERDA GALEGA - PSG-EG",
+     "votes": 2455,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 974,
+     "cera": 41,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 805,
+     "cera": 25,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE POPULAR GALEGA - FPG",
+     "votes": 577,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 551,
+     "cera": 39,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 238,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DO POVO GALEGO - PCPG",
+     "votes": 166,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 155,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA - PORE",
+     "votes": 136,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 129,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "PARTIU ASTURIANISTA - PAS",
+     "votes": 115,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 33,
+   "name": "Asturias",
+   "seats": 9,
+   "electors": 896485,
+   "electors_cer": 887426,
+   "voters": 617697,
+   "valid": 612844,
+   "null": 4853,
+   "blank": 3728,
+   "to_lists": 609116,
+   "seats_official": 9,
+   "electors_cera": 9059,
+   "voters_cera": 4187,
+   "valid_cera": 3646,
+   "null_cera": 541,
+   "blank_cera": 2,
+   "to_lists_cera": 3644,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 248584,
+     "cera": 2259,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 162590,
+     "cera": 329,
+     "seats": 3
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 95494,
+     "cera": 485,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 76643,
+     "cera": 171,
+     "seats": 1
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 4352,
+     "cera": 34,
+     "seats": 0
+    },
+    {
+     "id": "PARTIU ASTURIANISTA - PAS",
+     "votes": 3526,
+     "cera": 43,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 3424,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 3340,
+     "cera": 79,
+     "seats": 0
+    },
+    {
+     "id": "UNIDA NACIONALISTA ASTURIANA - UNA",
+     "votes": 3218,
+     "cera": 47,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 2861,
+     "cera": 48,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 1854,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 1604,
+     "cera": 38,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 751,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 469,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 406,
+     "cera": 12,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 34,
+   "name": "Palencia",
+   "seats": 3,
+   "electors": 148731,
+   "electors_cer": 147719,
+   "voters": 113840,
+   "valid": 112752,
+   "null": 1088,
+   "blank": 1041,
+   "to_lists": 111711,
+   "seats_official": 3,
+   "electors_cera": 1012,
+   "voters_cera": 350,
+   "valid_cera": 347,
+   "null_cera": 3,
+   "blank_cera": 0,
+   "to_lists_cera": 347,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 50186,
+     "cera": 92,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 41313,
+     "cera": 164,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 9696,
+     "cera": 40,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 6533,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 1307,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 768,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 735,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 398,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 226,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 222,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 182,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 145,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 35,
+   "name": "Las Palmas",
+   "seats": 7,
+   "electors": 562805,
+   "electors_cer": 561845,
+   "voters": 357617,
+   "valid": 354733,
+   "null": 2884,
+   "blank": 1782,
+   "to_lists": 352951,
+   "seats_official": 7,
+   "electors_cera": 960,
+   "voters_cera": 218,
+   "valid_cera": 215,
+   "null_cera": 3,
+   "blank_cera": 19,
+   "to_lists_cera": 196,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 113675,
+     "cera": 94,
+     "seats": 3
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 86121,
+     "cera": 20,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 73443,
+     "cera": 37,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-IZQUIERDA CANARIA UNIDA - IU-ICU",
+     "votes": 35818,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "ASAMBLEA CANARIA NACIONALISTA - ACN",
+     "votes": 13244,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "INDEPENDIENTES DE GRAN CANARIA - IGC",
+     "votes": 6371,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACIONES INDEPENDIENTES DE CANARIAS - AIC",
+     "votes": 6333,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 6211,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 2999,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 2576,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1523,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "SIETE ESTRELLAS VERDES - SEV",
+     "votes": 1411,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CANARIO - PCPC",
+     "votes": 979,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 810,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 574,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "TAGOROR O ASAMBLEA CONEJERA DE LANZAROTE - TAGOROR",
+     "votes": 472,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 391,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 36,
+   "name": "Pontevedra",
+   "seats": 8,
+   "electors": 681625,
+   "electors_cer": 667385,
+   "voters": 425707,
+   "valid": 421949,
+   "null": 3758,
+   "blank": 3906,
+   "to_lists": 418043,
+   "seats_official": 8,
+   "electors_cera": 14240,
+   "voters_cera": 4882,
+   "valid_cera": 4817,
+   "null_cera": 65,
+   "blank_cera": 13,
+   "to_lists_cera": 4804,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 164378,
+     "cera": 816,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO DOS SOCIALISTAS DE GALICIA-P.S.O.E. - PS G/PSOE",
+     "votes": 138910,
+     "cera": 2696,
+     "seats": 4
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 34230,
+     "cera": 301,
+     "seats": 0
+    },
+    {
+     "id": "BLOQUE NACIONALISTA GALEGO - BNG",
+     "votes": 15990,
+     "cera": 42,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERDA UNIDA - EU",
+     "votes": 15558,
+     "cera": 111,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA GALEGO-ESQUERDA GALEGA - PSG-EG",
+     "votes": 13424,
+     "cera": 95,
+     "seats": 0
+    },
+    {
+     "id": "COALICION GALEGA - CG",
+     "votes": 12030,
+     "cera": 120,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 5983,
+     "cera": 45,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 4541,
+     "cera": 174,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO NACIONALISTA GALEGO-PARTIDO GALEGUISTA - PNG-PG",
+     "votes": 3885,
+     "cera": 85,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DOS TRABALLADORES - PST.",
+     "votes": 2662,
+     "cera": 193,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 1957,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE POPULAR GALEGA - FPG",
+     "votes": 1539,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DO POVO GALEGO - PCPG",
+     "votes": 845,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 696,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 592,
+     "cera": 51,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA - PORE",
+     "votes": 523,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIU ASTURIANISTA - PAS",
+     "votes": 300,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 37,
+   "name": "Salamanca",
+   "seats": 4,
+   "electors": 289322,
+   "electors_cer": 286965,
+   "voters": 217999,
+   "valid": 216198,
+   "null": 1801,
+   "blank": 1877,
+   "to_lists": 214321,
+   "seats_official": 4,
+   "electors_cera": 2357,
+   "voters_cera": 957,
+   "valid_cera": 823,
+   "null_cera": 134,
+   "blank_cera": 1,
+   "to_lists_cera": 822,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 88048,
+     "cera": 137,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 79966,
+     "cera": 412,
+     "seats": 2
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 27068,
+     "cera": 86,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 12308,
+     "cera": 92,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 2331,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 1291,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1052,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REGIONALISTA DEL PAIS LEONES - PREPAL",
+     "votes": 584,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 476,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 384,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 329,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 278,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 206,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 38,
+   "name": "Santa Cruz de Tenerife",
+   "seats": 7,
+   "electors": 526128,
+   "electors_cer": 523627,
+   "voters": 319129,
+   "valid": 315806,
+   "null": 3323,
+   "blank": 1566,
+   "to_lists": 314240,
+   "seats_official": 7,
+   "electors_cera": 2501,
+   "voters_cera": 203,
+   "valid_cera": 203,
+   "null_cera": 0,
+   "blank_cera": 0,
+   "to_lists_cera": 203,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 128360,
+     "cera": 109,
+     "seats": 4
+    },
+    {
+     "id": "AGRUPACIONES INDEPENDIENTES DE CANARIAS - AIC",
+     "votes": 58434,
+     "cera": 21,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 56600,
+     "cera": 19,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 31776,
+     "cera": 15,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA-IZQUIERDA CANARIA UNIDA - IU-ICU",
+     "votes": 17546,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "ASAMBLEA CANARIA NACIONALISTA - ACN",
+     "votes": 8295,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 3906,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 3139,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 2117,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1990,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 844,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CANARIO - PCPC",
+     "votes": 521,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 376,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 336,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 39,
+   "name": "Cantabria",
+   "seats": 5,
+   "electors": 405381,
+   "electors_cer": 402855,
+   "voters": 301118,
+   "valid": 297873,
+   "null": 3245,
+   "blank": 2824,
+   "to_lists": 295049,
+   "seats_official": 5,
+   "electors_cera": 2526,
+   "voters_cera": 963,
+   "valid_cera": 959,
+   "null_cera": 4,
+   "blank_cera": 1,
+   "to_lists_cera": 958,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 119352,
+     "cera": 544,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 114403,
+     "cera": 150,
+     "seats": 2
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 28976,
+     "cera": 66,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 19058,
+     "cera": 83,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 2481,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 2208,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - LV",
+     "votes": 1860,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1727,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 1291,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 1132,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "RADICALES POR CANTABRIA - R. X C.",
+     "votes": 904,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 868,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 347,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 256,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIU ASTURIANISTA - PAS",
+     "votes": 186,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 40,
+   "name": "Segovia",
+   "seats": 3,
+   "electors": 119868,
+   "electors_cer": 119505,
+   "voters": 90798,
+   "valid": 89537,
+   "null": 1261,
+   "blank": 1230,
+   "to_lists": 88307,
+   "seats_official": 3,
+   "electors_cera": 363,
+   "voters_cera": 125,
+   "valid_cera": 125,
+   "null_cera": 0,
+   "blank_cera": 0,
+   "to_lists_cera": 125,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 35705,
+     "cera": 26,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 27468,
+     "cera": 55,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 14764,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 6387,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 967,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 802,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 616,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 518,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 283,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 278,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 163,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 137,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 110,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 109,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 41,
+   "name": "Sevilla",
+   "seats": 12,
+   "electors": 1142290,
+   "electors_cer": 1138913,
+   "voters": 816518,
+   "valid": 810000,
+   "null": 6518,
+   "blank": 4083,
+   "to_lists": 805917,
+   "seats_official": 12,
+   "electors_cera": 3377,
+   "voters_cera": 1324,
+   "valid_cera": 1316,
+   "null_cera": 8,
+   "blank_cera": 4,
+   "to_lists_cera": 1312,
+   "lists": [
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA - PSOE-A",
+     "votes": 438615,
+     "cera": 821,
+     "seats": 8
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 153905,
+     "cera": 113,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-CONVOCATORIA POR ANDALUCIA - IU-CA",
+     "votes": 93080,
+     "cera": 186,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PA",
+     "votes": 73031,
+     "cera": 45,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 18420,
+     "cera": 42,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 8163,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 6277,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 4823,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 2474,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1830,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 1760,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "VERTICE ESPAÑOL REIVINDICAC. DESARROLLO ECOLOGICO - VERDE",
+     "votes": 1436,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 798,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 484,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 391,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO PROVERISTA - P.PR.",
+     "votes": 245,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 185,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 42,
+   "name": "Soria",
+   "seats": 3,
+   "electors": 79520,
+   "electors_cer": 79136,
+   "voters": 56658,
+   "valid": 55844,
+   "null": 814,
+   "blank": 677,
+   "to_lists": 55167,
+   "seats_official": 3,
+   "electors_cera": 384,
+   "voters_cera": 159,
+   "valid_cera": 137,
+   "null_cera": 22,
+   "blank_cera": 0,
+   "to_lists_cera": 137,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 26756,
+     "cera": 31,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 18421,
+     "cera": 76,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 5260,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 2872,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 539,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 466,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO NACIONALISTA DE CASTILLA Y LEON - PANCAL",
+     "votes": 252,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 164,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 137,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 117,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 106,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 77,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 43,
+   "name": "Tarragona",
+   "seats": 5,
+   "electors": 410514,
+   "electors_cer": 409149,
+   "voters": 274973,
+   "valid": 273403,
+   "null": 1570,
+   "blank": 1684,
+   "to_lists": 271719,
+   "seats_official": 5,
+   "electors_cera": 1365,
+   "voters_cera": 569,
+   "valid_cera": 565,
+   "null_cera": 4,
+   "blank_cera": 0,
+   "to_lists_cera": 565,
+   "lists": [
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 93456,
+     "cera": 256,
+     "seats": 2
+    },
+    {
+     "id": "CONVERGENCIA I UNIO - CIU",
+     "votes": 93110,
+     "cera": 109,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 35813,
+     "cera": 29,
+     "seats": 1
+    },
+    {
+     "id": "INICIATIVA PER CATALUNYA - IC",
+     "votes": 14478,
+     "cera": 37,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL. - C.D.S.",
+     "votes": 10829,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA - ERC",
+     "votes": 8593,
+     "cera": 40,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 3404,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA VERDA-MOVIMENT ECOLOG. DE CATALUNYA - AV-MEC",
+     "votes": 2056,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT DELS COMUNISTES DE CATALUNYA - PCC",
+     "votes": 2040,
+     "cera": 24,
+     "seats": 0
+    },
+    {
+     "id": "ELS VERDS ECOLOGISTES - EVE",
+     "votes": 1550,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ELS VERDS-LLISTA VERDA - EV-LV",
+     "votes": 1355,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT ECOLOGISTA DE CATALUNYA-VERDE - PEC-VERDE",
+     "votes": 1221,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 1135,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 977,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "COALICIO SOCIALDEMOCRATA - CSD.",
+     "votes": 603,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT DELS OBRERS REVOLUCIONARIS D'ESPANYA - PORE.",
+     "votes": 318,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 222,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 155,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 145,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT HUMANISTA DE CATALUNYA - PHC",
+     "votes": 132,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA NACIONALISTA VALENCIANA - URV - ENV-URV",
+     "votes": 127,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 44,
+   "name": "Teruel",
+   "seats": 3,
+   "electors": 119726,
+   "electors_cer": 119158,
+   "voters": 84927,
+   "valid": 84196,
+   "null": 731,
+   "blank": 585,
+   "to_lists": 83611,
+   "seats_official": 3,
+   "electors_cera": 568,
+   "voters_cera": 223,
+   "valid_cera": 223,
+   "null_cera": 0,
+   "blank_cera": 0,
+   "to_lists_cera": 223,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 33744,
+     "cera": 131,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 27695,
+     "cera": 26,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ARAGONES REGIONALISTA - PAR",
+     "votes": 8894,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 7319,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 3580,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 497,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 410,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 365,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 354,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 291,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION ARAGONESISTA-CHUNTA ARAGONESISTA - UA-CH.A",
+     "votes": 203,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 97,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 88,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 74,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 45,
+   "name": "Toledo",
+   "seats": 5,
+   "electors": 373119,
+   "electors_cer": 371919,
+   "voters": 291339,
+   "valid": 288466,
+   "null": 2873,
+   "blank": 1722,
+   "to_lists": 286744,
+   "seats_official": 5,
+   "electors_cera": 1200,
+   "voters_cera": 480,
+   "valid_cera": 479,
+   "null_cera": 1,
+   "blank_cera": 0,
+   "to_lists_cera": 479,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 135526,
+     "cera": 271,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 99167,
+     "cera": 37,
+     "seats": 2
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 23159,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 21053,
+     "cera": 110,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 2070,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 1520,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO VERDE - VERDE.",
+     "votes": 1143,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 884,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 589,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 500,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 452,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 331,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 202,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 148,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 46,
+   "name": "Valencia/València",
+   "seats": 16,
+   "electors": 1604915,
+   "electors_cer": 1599236,
+   "voters": 1205245,
+   "valid": 1199875,
+   "null": 5370,
+   "blank": 6020,
+   "to_lists": 1193855,
+   "seats_official": 16,
+   "electors_cera": 5679,
+   "voters_cera": 1984,
+   "valid_cera": 1976,
+   "null_cera": 8,
+   "blank_cera": 13,
+   "to_lists_cera": 1963,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 481268,
+     "cera": 1067,
+     "seats": 8
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 290711,
+     "cera": 194,
+     "seats": 4
+    },
+    {
+     "id": "UNIO VALENCIANA - UV",
+     "votes": 137710,
+     "cera": 64,
+     "seats": 2
+    },
+    {
+     "id": "IZQU. UNIDA-ESQUERRA UNIDA DEL PAIS VALENCIA - IU/EU",
+     "votes": 118706,
+     "cera": 247,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 77573,
+     "cera": 101,
+     "seats": 1
+    },
+    {
+     "id": "UNITAT DEL POBLE VALENCIA - UPV",
+     "votes": 27515,
+     "cera": 53,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 21748,
+     "cera": 31,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 11099,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 7787,
+     "cera": 43,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 7233,
+     "cera": 59,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 3128,
+     "cera": 38,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 1869,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "COALICIO SOCIALDEMOCRATA - CSD.",
+     "votes": 1763,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA NACIONALISTA VALENCIANA - URV - ENV-URV",
+     "votes": 1460,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 1420,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO VERDE - MV",
+     "votes": 1368,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 874,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 623,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 47,
+   "name": "Valladolid",
+   "seats": 5,
+   "electors": 380395,
+   "electors_cer": 379184,
+   "voters": 284953,
+   "valid": 282555,
+   "null": 2398,
+   "blank": 2967,
+   "to_lists": 279588,
+   "seats_official": 5,
+   "electors_cera": 1211,
+   "voters_cera": 426,
+   "valid_cera": 422,
+   "null_cera": 4,
+   "blank_cera": 2,
+   "to_lists_cera": 420,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 107695,
+     "cera": 94,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 101532,
+     "cera": 201,
+     "seats": 2
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 32342,
+     "cera": 37,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 26753,
+     "cera": 39,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 3311,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 2264,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 1802,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 1386,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO NACIONALISTA DE CASTILLA Y LEON - PANCAL",
+     "votes": 947,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 541,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 493,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 347,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CENTRISTA-P.E.D. - PED",
+     "votes": 175,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 48,
+   "name": "Bizkaia",
+   "seats": 10,
+   "electors": 922593,
+   "electors_cer": 919516,
+   "voters": 620768,
+   "valid": 614724,
+   "null": 6044,
+   "blank": 4176,
+   "to_lists": 610548,
+   "seats_official": 10,
+   "electors_cera": 3077,
+   "voters_cera": 1124,
+   "valid_cera": 1121,
+   "null_cera": 3,
+   "blank_cera": 5,
+   "to_lists_cera": 1116,
+   "lists": [
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - EAJ-PNV",
+     "votes": 171582,
+     "cera": 344,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI - PSOE.",
+     "votes": 127744,
+     "cera": 320,
+     "seats": 2
+    },
+    {
+     "id": "HERRI BATASUNA - HB",
+     "votes": 92493,
+     "cera": 86,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 59632,
+     "cera": 109,
+     "seats": 1
+    },
+    {
+     "id": "EUSKADIKO EZKERRA - EE",
+     "votes": 48559,
+     "cera": 28,
+     "seats": 1
+    },
+    {
+     "id": "EUSKO ALKARTASUNA - EA",
+     "votes": 48355,
+     "cera": 34,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA-EZKER BATUA - IU-EB",
+     "votes": 22169,
+     "cera": 78,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 21144,
+     "cera": 34,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 6589,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 4682,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE EUSKADI-EUSKADIKO LANGILEE - PTE/UC",
+     "votes": 3125,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 2099,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO DE EUSKADI - PCPE.",
+     "votes": 546,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 521,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LOS OBREROS REVOLUCIONARIOS DE ESPAÑA - PORE",
+     "votes": 510,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 400,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 398,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 49,
+   "name": "Zamora",
+   "seats": 3,
+   "electors": 179676,
+   "electors_cer": 178066,
+   "voters": 129582,
+   "valid": 128411,
+   "null": 1171,
+   "blank": 1131,
+   "to_lists": 127280,
+   "seats_official": 3,
+   "electors_cera": 1610,
+   "voters_cera": 537,
+   "valid_cera": 535,
+   "null_cera": 2,
+   "blank_cera": 0,
+   "to_lists_cera": 535,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 54821,
+     "cera": 110,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 48712,
+     "cera": 280,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 14791,
+     "cera": 40,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 5111,
+     "cera": 34,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 1003,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 633,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REGIONALISTA DEL PAIS LEONES - PREPAL",
+     "votes": 553,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 526,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 462,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 288,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 209,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 171,
+     "cera": 5,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 50,
+   "name": "Zaragoza",
+   "seats": 7,
+   "electors": 657367,
+   "electors_cer": 655156,
+   "voters": 460759,
+   "valid": 457862,
+   "null": 2897,
+   "blank": 3952,
+   "to_lists": 453910,
+   "seats_official": 7,
+   "electors_cera": 2211,
+   "voters_cera": 942,
+   "valid_cera": 941,
+   "null_cera": 1,
+   "blank_cera": 3,
+   "to_lists_cera": 938,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 174107,
+     "cera": 532,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 125728,
+     "cera": 130,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA - IU",
+     "votes": 51546,
+     "cera": 99,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ARAGONES REGIONALISTA - PAR",
+     "votes": 48579,
+     "cera": 60,
+     "seats": 1
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 32826,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 5317,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOLOGISTAS - LVE",
+     "votes": 2965,
+     "cera": 33,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 2773,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 2683,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO TRABAJADORES DE ESPAÑA-UNIDAD COMUNISTA - PTE-UC",
+     "votes": 2112,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "UNION ARAGONESISTA-CHUNTA ARAGONESISTA - UA-CH.A",
+     "votes": 2078,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "COALICION SOCIALDEMOCRATA - CSD",
+     "votes": 1437,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 573,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 510,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 361,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR LA REPUBLICA - AR",
+     "votes": 315,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 51,
+   "name": "Ceuta",
+   "seats": 1,
+   "electors": 41353,
+   "electors_cer": 40933,
+   "voters": 23131,
+   "valid": 22919,
+   "null": 212,
+   "blank": 270,
+   "to_lists": 22649,
+   "seats_official": 1,
+   "electors_cera": 420,
+   "voters_cera": 152,
+   "valid_cera": 152,
+   "null_cera": 0,
+   "blank_cera": 0,
+   "to_lists_cera": 152,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 8643,
+     "cera": 100,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 7855,
+     "cera": 33,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CEUTA UNIDA - CEU",
+     "votes": 2760,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 1880,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-LISTA VERDE - LV-LV",
+     "votes": 756,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RUIZ-MATEOS - RUIZ-MATEOS",
+     "votes": 605,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 150,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 52,
+   "name": "Melilla",
+   "seats": 1,
+   "electors": 33985,
+   "electors_cer": 33630,
+   "voters": 17634,
+   "valid": 17508,
+   "null": 126,
+   "blank": 157,
+   "to_lists": 17351,
+   "seats_official": 1,
+   "electors_cera": 355,
+   "voters_cera": 157,
+   "valid_cera": 156,
+   "null_cera": 1,
+   "blank_cera": 0,
+   "to_lists_cera": 156,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 9748,
+     "cera": 43,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 6741,
+     "cera": 99,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 316,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO NACIONALISTA ESPAÑOL DE MELILLA - PNEM",
+     "votes": 301,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE LOS TRABAJADORES - PST",
+     "votes": 130,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 115,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  }
+ ]
+}

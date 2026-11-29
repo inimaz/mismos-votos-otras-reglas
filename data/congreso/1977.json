@@ -1,0 +1,4768 @@
+{
+ "id": "1977",
+ "date": "1977-06-15",
+ "chamber": "congreso",
+ "source": "Ministerio del Interior, datos.gob.es E00003801 (CC BY 4.0)",
+ "parties": {
+  "AGRUPACION DE ELECTORES CARLISTAS - ADC": {
+   "name": "AGRUPACION DE ELECTORES CARLISTAS",
+   "siglas": "ADC",
+   "national_seats_official": 0,
+   "family": "other:ADC"
+  },
+  "ASOCIACION DE ELECTORES DE CEUTA - ADEC": {
+   "name": "ASOCIACION DE ELECTORES DE CEUTA",
+   "siglas": "ADEC",
+   "national_seats_official": 0,
+   "family": "other:ADEC"
+  },
+  "AGRUPACION ELECTORAL INDEP. DEL CAMPO Y LA CIUDAD - AEICYU": {
+   "name": "AGRUPACION ELECTORAL INDEP. DEL CAMPO Y LA CIUDAD",
+   "siglas": "AEICYU",
+   "national_seats_official": 0,
+   "family": "other:AEICYU"
+  },
+  "AGRUPACION ELECTORAL DE TRABAJADORES - AET": {
+   "name": "AGRUPACION ELECTORAL DE TRABAJADORES",
+   "siglas": "AET",
+   "national_seats_official": 0,
+   "family": "other:AET"
+  },
+  "ALIANZA FORAL NAVARRA - AFN": {
+   "name": "ALIANZA FORAL NAVARRA",
+   "siglas": "AFN",
+   "national_seats_official": 0,
+   "family": "other:AFN"
+  },
+  "ASOC.NAL. PARA EL ESTUDIO DE PROBLEMAS ACTUALES - ANEPA-CP": {
+   "name": "ASOC.NAL. PARA EL ESTUDIO DE PROBLEMAS ACTUALES",
+   "siglas": "ANEPA-CP",
+   "national_seats_official": 0,
+   "family": "other:ANEPA-CP"
+  },
+  "ACCION NACIONALISTA VASCA - ANV": {
+   "name": "ACCION NACIONALISTA VASCA",
+   "siglas": "ANV",
+   "national_seats_official": 0,
+   "family": "other:ANV"
+  },
+  "ALIANZA NACIONAL 18 DE JULIO - AN18": {
+   "name": "ALIANZA NACIONAL 18 DE JULIO",
+   "siglas": "AN18",
+   "national_seats_official": 0,
+   "family": "other:AN18"
+  },
+  "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP": {
+   "name": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR",
+   "siglas": "AP",
+   "national_seats_official": 15,
+   "family": "pp"
+  },
+  "ACCION POR CEUTA - APC": {
+   "name": "ACCION POR CEUTA",
+   "siglas": "APC",
+   "national_seats_official": 0,
+   "family": "other:APC"
+  },
+  "AGRUP.ELEC. Y PART.INDEP. ACCION SOCIAL AGRARIA - ASA": {
+   "name": "AGRUP.ELEC. Y PART.INDEP. ACCION SOCIAL AGRARIA",
+   "siglas": "ASA",
+   "national_seats_official": 0,
+   "family": "other:ASA"
+  },
+  "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI": {
+   "name": "ALIANZA SOCIALISTA DEMOCRATICA",
+   "siglas": "ASDCI",
+   "national_seats_official": 0,
+   "family": "other:ASDCI"
+  },
+  "BLOQUE ANDALUZ DE IZQUIERDA - BAI": {
+   "name": "BLOQUE ANDALUZ DE IZQUIERDA",
+   "siglas": "BAI",
+   "national_seats_official": 0,
+   "family": "other:BAI"
+  },
+  "BLOQUE NACIONAL POPULAR GALLEGO - BNPG": {
+   "name": "BLOQUE NACIONAL POPULAR GALLEGO",
+   "siglas": "BNPG",
+   "national_seats_official": 0,
+   "family": "bng"
+  },
+  "CANDIDATURA ARAGONESA INDEPENDIENTE DE CENTRO - CAIC": {
+   "name": "CANDIDATURA ARAGONESA INDEPENDIENTE DE CENTRO",
+   "siglas": "CAIC",
+   "national_seats_official": 1,
+   "family": "other:CAIC"
+  },
+  "COALICION ELECTORAL CONVIVENCIA CATALANA - CC-AP": {
+   "name": "COALICION ELECTORAL CONVIVENCIA CATALANA",
+   "siglas": "CC-AP",
+   "national_seats_official": 1,
+   "family": "pp"
+  },
+  "CENTRO IZQUIERDA DE ALBACETE - CCIA": {
+   "name": "CENTRO IZQUIERDA DE ALBACETE",
+   "siglas": "CCIA",
+   "national_seats_official": 0,
+   "family": "other:CCIA"
+  },
+  "CANDIDATOS INDEP. DE LA PEQUEÑA Y MEDIANA EMPRESA - CIPYE": {
+   "name": "CANDIDATOS INDEP. DE LA PEQUEÑA Y MEDIANA EMPRESA",
+   "siglas": "CIPYE",
+   "national_seats_official": 0,
+   "family": "other:CIPYE"
+  },
+  "ASOCIACION CIRCULOS JOSE ANTONIO - CJA": {
+   "name": "ASOCIACION CIRCULOS JOSE ANTONIO",
+   "siglas": "CJA",
+   "national_seats_official": 0,
+   "family": "other:CJA"
+  },
+  "CANDIDATURA UNITARIA DE LA IZQUIERDA REGIONALISTA - CUIR": {
+   "name": "CANDIDATURA UNITARIA DE LA IZQUIERDA REGIONALISTA",
+   "siglas": "CUIR",
+   "national_seats_official": 0,
+   "family": "other:CUIR"
+  },
+  "UNIDAD POPULAR - CUP": {
+   "name": "UNIDAD POPULAR",
+   "siglas": "CUP",
+   "national_seats_official": 0,
+   "family": "other:CUP"
+  },
+  "UNITAT POPULAR PER SOCIALISME - CUPS": {
+   "name": "UNITAT POPULAR PER SOCIALISME",
+   "siglas": "CUPS",
+   "national_seats_official": 0,
+   "family": "other:CUPS"
+  },
+  "DEMOCRACIA CRISTIANA ARAGONESA - DCAR": {
+   "name": "DEMOCRACIA CRISTIANA ARAGONESA",
+   "siglas": "DCAR",
+   "national_seats_official": 0,
+   "family": "other:DCAR"
+  },
+  "DEMOCRACIA CRISTIANA VASCA - DCV": {
+   "name": "DEMOCRACIA CRISTIANA VASCA",
+   "siglas": "DCV",
+   "national_seats_official": 0,
+   "family": "other:DCV"
+  },
+  "DEMOCRATAS INDEPENDIENTES VASCOS - DIV": {
+   "name": "DEMOCRATAS INDEPENDIENTES VASCOS",
+   "siglas": "DIV",
+   "national_seats_official": 0,
+   "family": "other:DIV"
+  },
+  "DEMOCRACIA SOCIAL CRISTIANA DE CATALUÑA - DSCC": {
+   "name": "DEMOCRACIA SOCIAL CRISTIANA DE CATALUÑA",
+   "siglas": "DSCC",
+   "national_seats_official": 0,
+   "family": "other:DSCC"
+  },
+  "COALICION ELECTORAL ESQUERRA DE CATALUÑA - EC-FED": {
+   "name": "COALICION ELECTORAL ESQUERRA DE CATALUÑA",
+   "siglas": "EC-FED",
+   "national_seats_official": 1,
+   "family": "erc"
+  },
+  "EUSKADIKO EZKERRA - EE": {
+   "name": "EUSKADIKO EZKERRA",
+   "siglas": "EE",
+   "national_seats_official": 1,
+   "family": "ee"
+  },
+  "PARTIDO SOCIALISTA VASCO - ESB": {
+   "name": "PARTIDO SOCIALISTA VASCO",
+   "siglas": "ESB",
+   "national_seats_official": 0,
+   "family": "other:ESB"
+  },
+  "FRENTE AUTONOMISTA ARAGONES - FAA": {
+   "name": "FRENTE AUTONOMISTA ARAGONES",
+   "siglas": "FAA",
+   "national_seats_official": 0,
+   "family": "other:FAA"
+  },
+  "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC": {
+   "name": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA",
+   "siglas": "FDC-EDC",
+   "national_seats_official": 0,
+   "family": "other:FDC-EDC"
+  },
+  "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI": {
+   "name": "FRENTE DEMOCRATICO DE IZQUIERDAS",
+   "siglas": "FDI",
+   "national_seats_official": 0,
+   "family": "other:FDI"
+  },
+  "FALANGE ESPAÑOLA INDEPENDIENTE - FEI": {
+   "name": "FALANGE ESPAÑOLA INDEPENDIENTE",
+   "siglas": "FEI",
+   "national_seats_official": 0,
+   "family": "other:FEI"
+  },
+  "FALANGE ESPAÑOLA DE LAS JONS - FJONS": {
+   "name": "FALANGE ESPAÑOLA DE LAS JONS",
+   "siglas": "FJONS",
+   "national_seats_official": 0,
+   "family": "other:FJONS"
+  },
+  "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA": {
+   "name": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA",
+   "siglas": "FJONSA",
+   "national_seats_official": 0,
+   "family": "other:FJONSA"
+  },
+  "FEDERACION LABORISTA - FL": {
+   "name": "FEDERACION LABORISTA",
+   "siglas": "FL",
+   "national_seats_official": 0,
+   "family": "other:FL"
+  },
+  "ASOCIACION POLITICA FUERZA NUEVA - FN": {
+   "name": "ASOCIACION POLITICA FUERZA NUEVA",
+   "siglas": "FN",
+   "national_seats_official": 0,
+   "family": "other:FN"
+  },
+  "FRENTE NAVARRO INDEPENDIENTE - FNI": {
+   "name": "FRENTE NAVARRO INDEPENDIENTE",
+   "siglas": "FNI",
+   "national_seats_official": 0,
+   "family": "other:FNI"
+  },
+  "FRENTE UNIDAD DE LOS TRABAJADORES - FUT": {
+   "name": "FRENTE UNIDAD DE LOS TRABAJADORES",
+   "siglas": "FUT",
+   "national_seats_official": 0,
+   "family": "other:FUT"
+  },
+  "GUIPUZCOA UNIDA - GU": {
+   "name": "GUIPUZCOA UNIDA",
+   "siglas": "GU",
+   "national_seats_official": 0,
+   "family": "other:GU"
+  },
+  "IZQUIERDA CANARIA UNIDA - ICU": {
+   "name": "IZQUIERDA CANARIA UNIDA",
+   "siglas": "ICU",
+   "national_seats_official": 0,
+   "family": "other:ICU"
+  },
+  "AGRUPACION RIOJANA INDEPENDIENTE - INDEP": {
+   "name": "AGRUPACION RIOJANA INDEPENDIENTE",
+   "siglas": "INDEP",
+   "national_seats_official": 0,
+   "family": "other:INDEP"
+  },
+  "CANDIDATURA INDEPENDIENTE - INDEP": {
+   "name": "CANDIDATURA INDEPENDIENTE",
+   "siglas": "INDEP",
+   "national_seats_official": 0,
+   "family": "other:INDEP"
+  },
+  "INDEPENDIENTE - INDEP": {
+   "name": "INDEPENDIENTE",
+   "siglas": "INDEP",
+   "national_seats_official": 0,
+   "family": "other:INDEP"
+  },
+  "CANDIDATURA INDEP. AL CONGRESO PER PROV. GIRONA - INDEP": {
+   "name": "CANDIDATURA INDEP. AL CONGRESO PER PROV. GIRONA",
+   "siglas": "INDEP",
+   "national_seats_official": 0,
+   "family": "other:INDEP"
+  },
+  "ELECTORS CARLINS DEL PAIS VALENCIA - INDEP": {
+   "name": "ELECTORS CARLINS DEL PAIS VALENCIA",
+   "siglas": "INDEP",
+   "national_seats_official": 0,
+   "family": "other:INDEP"
+  },
+  "CANDIDATURA INDEPENDIENTE DE CENTRO - INDEP": {
+   "name": "CANDIDATURA INDEPENDIENTE DE CENTRO",
+   "siglas": "INDEP",
+   "national_seats_official": 1,
+   "family": "other:INDEP"
+  },
+  "CANDIDATURA RIOJANA INDEPENDIENTE - INDEP": {
+   "name": "CANDIDATURA RIOJANA INDEPENDIENTE",
+   "siglas": "INDEP",
+   "national_seats_official": 0,
+   "family": "other:INDEP"
+  },
+  "LLIGA DE CATALUNYA PARTIT LIBERAL CATALA - LLIGA": {
+   "name": "LLIGA DE CATALUNYA PARTIT LIBERAL CATALA",
+   "siglas": "LLIGA",
+   "national_seats_official": 0,
+   "family": "other:LLIGA"
+  },
+  "MONTEJURRA-FEDERALISMO-AUTOGESTION - MFA": {
+   "name": "MONTEJURRA-FEDERALISMO-AUTOGESTION",
+   "siglas": "MFA",
+   "national_seats_official": 0,
+   "family": "other:MFA"
+  },
+  "MOVIMIENTO SOCIALISTA - MS": {
+   "name": "MOVIMIENTO SOCIALISTA",
+   "siglas": "MS",
+   "national_seats_official": 0,
+   "family": "other:MS"
+  },
+  "MOVIMIENTO SOCIALISTA ANDALUZ - MSA": {
+   "name": "MOVIMIENTO SOCIALISTA ANDALUZ",
+   "siglas": "MSA",
+   "national_seats_official": 0,
+   "family": "other:MSA"
+  },
+  "PARTIDO AGRARIO ESPAÑOL - PAE": {
+   "name": "PARTIDO AGRARIO ESPAÑOL",
+   "siglas": "PAE",
+   "national_seats_official": 0,
+   "family": "other:PAE"
+  },
+  "PARTIDO COMUNISTA DE CANARIAS-P.C.E. - PCC-PCE": {
+   "name": "PARTIDO COMUNISTA DE CANARIAS-P.C.E.",
+   "siglas": "PCC-PCE",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "PARTIDO COMUNISTA DE ESPAÑA - PCE": {
+   "name": "PARTIDO COMUNISTA DE ESPAÑA",
+   "siglas": "PCE",
+   "national_seats_official": 12,
+   "family": "pce_iu"
+  },
+  "PARTIDO COMUNISTA DE EUSKADI-EUSKADIKO P. KOMUNI. - PCE-EPK": {
+   "name": "PARTIDO COMUNISTA DE EUSKADI-EUSKADIKO P. KOMUNI.",
+   "siglas": "PCE-EPK",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "PUEBLO CANARIO UNIDO - PCU": {
+   "name": "PUEBLO CANARIO UNIDO",
+   "siglas": "PCU",
+   "national_seats_official": 0,
+   "family": "other:PCU"
+  },
+  "PARTIDO DEMOCRATA GALLEGO - PDG": {
+   "name": "PARTIDO DEMOCRATA GALLEGO",
+   "siglas": "PDG",
+   "national_seats_official": 0,
+   "family": "other:PDG"
+  },
+  "COALICION ELECT.PACTE DEMOCRATIC PER CATALUNYA - PDPC": {
+   "name": "COALICION ELECT.PACTE DEMOCRATIC PER CATALUNYA",
+   "siglas": "PDPC",
+   "national_seats_official": 11,
+   "family": "ciu"
+  },
+  "PARTIDO INDEPENDIENTE DE MADRID - PIM": {
+   "name": "PARTIDO INDEPENDIENTE DE MADRID",
+   "siglas": "PIM",
+   "national_seats_official": 0,
+   "family": "other:PIM"
+  },
+  "PARTIDO LIBERAL INDEPENDIENTE - PLI": {
+   "name": "PARTIDO LIBERAL INDEPENDIENTE",
+   "siglas": "PLI",
+   "national_seats_official": 0,
+   "family": "other:PLI"
+  },
+  "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - PNV": {
+   "name": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
+   "siglas": "PNV",
+   "national_seats_official": 8,
+   "family": "pnv"
+  },
+  "PARTIDO POPULAR CANARIO - PPCAN": {
+   "name": "PARTIDO POPULAR CANARIO",
+   "siglas": "PPCAN",
+   "national_seats_official": 0,
+   "family": "other:PPCAN"
+  },
+  "PARTIDO PROVERISTA - PPROV": {
+   "name": "PARTIDO PROVERISTA",
+   "siglas": "PPROV",
+   "national_seats_official": 0,
+   "family": "other:PPROV"
+  },
+  "PARTIDO RADICAL SOCIALISTA DE VALENCIA - PRSV": {
+   "name": "PARTIDO RADICAL SOCIALISTA DE VALENCIA",
+   "siglas": "PRSV",
+   "national_seats_official": 0,
+   "family": "other:PRSV"
+  },
+  "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE": {
+   "name": "PARTIT DELS SOCIALISTES DE CATALUNYA",
+   "siglas": "PSC-PSOE",
+   "national_seats_official": 15,
+   "family": "psoe"
+  },
+  "PARTIDO SOCIALISTA DE CANARIAS - PSCAN": {
+   "name": "PARTIDO SOCIALISTA DE CANARIAS",
+   "siglas": "PSCAN",
+   "national_seats_official": 0,
+   "family": "other:PSCAN"
+  },
+  "PARTIDO SOCIALISTA DEMOCRATICO ESPAÑOL - PSDE": {
+   "name": "PARTIDO SOCIALISTA DEMOCRATICO ESPAÑOL",
+   "siglas": "PSDE",
+   "national_seats_official": 0,
+   "family": "other:PSDE"
+  },
+  "PARTIDO SOCIALISTA DE EUSKADI - PSE-PSOE": {
+   "name": "PARTIDO SOCIALISTA DE EUSKADI",
+   "siglas": "PSE-PSOE",
+   "national_seats_official": 7,
+   "family": "psoe"
+  },
+  "PARTIDO SOCIALISTA GALEGO - PSG": {
+   "name": "PARTIDO SOCIALISTA GALEGO",
+   "siglas": "PSG",
+   "national_seats_official": 0,
+   "family": "other:PSG"
+  },
+  "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE": {
+   "name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+   "siglas": "PSOE",
+   "national_seats_official": 96,
+   "family": "psoe"
+  },
+  "P. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H": {
+   "name": "P. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)",
+   "siglas": "PSOE-H",
+   "national_seats_official": 0,
+   "family": "other:PSOE-H"
+  },
+  "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US": {
+   "name": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA",
+   "siglas": "PSP-US",
+   "national_seats_official": 6,
+   "family": "other:PSP-US"
+  },
+  "PARTIDO SOCIALISTA DEL PAIS VALENCIA - PSPV": {
+   "name": "PARTIDO SOCIALISTA DEL PAIS VALENCIA",
+   "siglas": "PSPV",
+   "national_seats_official": 0,
+   "family": "other:PSPV"
+  },
+  "PARTIT SOCIALIST UNIFICAT DE CATALUNYA - PSUC-PCE": {
+   "name": "PARTIT SOCIALIST UNIFICAT DE CATALUNYA",
+   "siglas": "PSUC-PCE",
+   "national_seats_official": 8,
+   "family": "pce_iu"
+  },
+  "REFORMA SOCIAL CATALANA - RSC": {
+   "name": "REFORMA SOCIAL CATALANA",
+   "siglas": "RSC",
+   "national_seats_official": 0,
+   "family": "other:RSC"
+  },
+  "REFORMA SOCIAL ESPAÑOLA - RSE": {
+   "name": "REFORMA SOCIAL ESPAÑOLA",
+   "siglas": "RSE",
+   "national_seats_official": 0,
+   "family": "other:RSE"
+  },
+  "UNIO AUTONOMISTA - UAB": {
+   "name": "UNIO AUTONOMISTA",
+   "siglas": "UAB",
+   "national_seats_official": 0,
+   "family": "other:UAB"
+  },
+  "UNION AUTONOMISTA DE NAVARRA - UAN": {
+   "name": "UNION AUTONOMISTA DE NAVARRA",
+   "siglas": "UAN",
+   "national_seats_official": 0,
+   "family": "other:UAN"
+  },
+  "UNION DE CENTRO DEMOCRATICO - UCD": {
+   "name": "UNION DE CENTRO DEMOCRATICO",
+   "siglas": "UCD",
+   "national_seats_official": 165,
+   "family": "ucd"
+  },
+  "UNIO DEL CENTRE I LA DEM. CRISTIANA DE CATALUNYA - UDC-IDCC": {
+   "name": "UNIO DEL CENTRE I LA DEM. CRISTIANA DE CATALUNYA",
+   "siglas": "UDC-IDCC",
+   "national_seats_official": 2,
+   "family": "other:UDC-IDCC"
+  },
+  "UNION DEMOCRATA DE LAS ISLAS BALEARES - UDIB": {
+   "name": "UNION DEMOCRATA DE LAS ISLAS BALEARES",
+   "siglas": "UDIB",
+   "national_seats_official": 0,
+   "family": "other:UDIB"
+  },
+  "UNION NAVARRA DE IZQUIERDA - UNAI": {
+   "name": "UNION NAVARRA DE IZQUIERDA",
+   "siglas": "UNAI",
+   "national_seats_official": 0,
+   "family": "other:UNAI"
+  },
+  "UNIDAD REGIONAL ANDALUZA - URA": {
+   "name": "UNIDAD REGIONAL ANDALUZA",
+   "siglas": "URA",
+   "national_seats_official": 0,
+   "family": "other:URA"
+  },
+  "UNIDAD REGIONALISTA - URAS": {
+   "name": "UNIDAD REGIONALISTA",
+   "siglas": "URAS",
+   "national_seats_official": 0,
+   "family": "other:URAS"
+  }
+ },
+ "provinces": [
+  {
+   "code": 1,
+   "name": "Araba/Álava",
+   "seats": 4,
+   "electors": 153080,
+   "electors_cer": 153080,
+   "voters": 126968,
+   "valid": 124212,
+   "null": 2756,
+   "blank": 245,
+   "to_lists": 123967,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 38338,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI - PSE-PSOE",
+     "votes": 34244,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - PNV",
+     "votes": 21708,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 7927,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE EUSKADI-EUSKADIKO P. KOMUNI. - PCE-EPK",
+     "votes": 3906,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA CRISTIANA VASCA - DCV",
+     "votes": 3439,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 3324,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA VASCO - ESB",
+     "votes": 2756,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 1677,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 791,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "INDEPENDIENTE - INDEP",
+     "votes": 492,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 216,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO PROVERISTA - PPROV",
+     "votes": 180,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 2,
+   "name": "Albacete",
+   "seats": 4,
+   "electors": 211249,
+   "electors_cer": 211249,
+   "voters": 171690,
+   "valid": 169553,
+   "null": 2137,
+   "blank": 474,
+   "to_lists": 169079,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 64603,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 56332,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 16005,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 13623,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO IZQUIERDA DE ALBACETE - CCIA",
+     "votes": 11879,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FJONS",
+     "votes": 4939,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 1698,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 3,
+   "name": "Alicante/Alacant",
+   "seats": 9,
+   "electors": 677156,
+   "electors_cer": 677156,
+   "voters": 556525,
+   "valid": 549184,
+   "null": 7341,
+   "blank": 1071,
+   "to_lists": 548113,
+   "seats_official": 9,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 213242,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 197100,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 50444,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 35755,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 21621,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 8160,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 5240,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 4479,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 4028,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 2726,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1760,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 1101,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOCIACION CIRCULOS JOSE ANTONIO - CJA",
+     "votes": 943,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FEDERACION LABORISTA - FL",
+     "votes": 788,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA INDEPENDIENTE - FEI",
+     "votes": 726,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 4,
+   "name": "Almería",
+   "seats": 5,
+   "electors": 239935,
+   "electors_cer": 239935,
+   "voters": 186342,
+   "valid": 185182,
+   "null": 1160,
+   "blank": 360,
+   "to_lists": 184822,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 92019,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 50723,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 14886,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 11926,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 5789,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 5553,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 892,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 775,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 771,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 770,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 718,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 5,
+   "name": "Ávila",
+   "seats": 3,
+   "electors": 130998,
+   "electors_cer": 130998,
+   "voters": 106097,
+   "valid": 105134,
+   "null": 963,
+   "blank": 240,
+   "to_lists": 104894,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 71650,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 14984,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 7123,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 4872,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 2406,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 1777,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOCIACION POLITICA FUERZA NUEVA - FN",
+     "votes": 1132,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO SOCIALISTA - MS",
+     "votes": 584,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 366,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 6,
+   "name": "Badajoz",
+   "seats": 7,
+   "electors": 413193,
+   "electors_cer": 413193,
+   "voters": 322276,
+   "valid": 319026,
+   "null": 3250,
+   "blank": 632,
+   "to_lists": 318394,
+   "seats_official": 7,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 148697,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 107797,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 21932,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 21880,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 5578,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 3512,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 3272,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 3141,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 1835,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 750,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 7,
+   "name": "Balears, Illes",
+   "seats": 6,
+   "electors": 407899,
+   "electors_cer": 407899,
+   "voters": 321552,
+   "valid": 315147,
+   "null": 6405,
+   "blank": 1311,
+   "to_lists": 313836,
+   "seats_official": 6,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 163536,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 73554,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 28472,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 16244,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 14046,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIO AUTONOMISTA - UAB",
+     "votes": 11914,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION DEMOCRATA DE LAS ISLAS BALEARES - UDIB",
+     "votes": 2946,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 1067,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 775,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 669,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOCIACION CIRCULOS JOSE ANTONIO - CJA",
+     "votes": 613,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 8,
+   "name": "Barcelona",
+   "seats": 33,
+   "electors": 3004988,
+   "electors_cer": 3004988,
+   "voters": 2392774,
+   "valid": 2363117,
+   "null": 29657,
+   "blank": 4279,
+   "to_lists": 2358838,
+   "seats_official": 33,
+   "lists": [
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 721880,
+     "cera": 0,
+     "seats": 11
+    },
+    {
+     "id": "PARTIT SOCIALIST UNIFICAT DE CATALUNYA - PSUC-PCE",
+     "votes": 469361,
+     "cera": 0,
+     "seats": 7
+    },
+    {
+     "id": "COALICION ELECT.PACTE DEMOCRATIC PER CATALUNYA - PDPC",
+     "votes": 364798,
+     "cera": 0,
+     "seats": 6
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 355857,
+     "cera": 0,
+     "seats": 5
+    },
+    {
+     "id": "UNIO DEL CENTRE I LA DEM. CRISTIANA DE CATALUNYA - UDC-IDCC",
+     "votes": 127679,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "COALICION ELECTORAL ESQUERRA DE CATALUÑA - EC-FED",
+     "votes": 112794,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION ELECTORAL CONVIVENCIA CATALANA - CC-AP",
+     "votes": 75097,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 41356,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 13559,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNITAT POPULAR PER SOCIALISME - CUPS",
+     "votes": 12040,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 10017,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LLIGA DE CATALUNYA PARTIT LIBERAL CATALA - LLIGA",
+     "votes": 9203,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA SOCIAL CRISTIANA DE CATALUÑA - DSCC",
+     "votes": 9157,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 8895,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 8738,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL CATALANA - RSC",
+     "votes": 7900,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 6395,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO PROVERISTA - PPROV",
+     "votes": 4112,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 9,
+   "name": "Burgos",
+   "seats": 4,
+   "electors": 238885,
+   "electors_cer": 238885,
+   "voters": 189485,
+   "valid": 186301,
+   "null": 3184,
+   "blank": 743,
+   "to_lists": 185558,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 89363,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 44388,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 28707,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 5870,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 4765,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 3172,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 3012,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 1881,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 1552,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 1366,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 866,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOC.NAL. PARA EL ESTUDIO DE PROBLEMAS ACTUALES - ANEPA-CP",
+     "votes": 616,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 10,
+   "name": "Cáceres",
+   "seats": 5,
+   "electors": 279372,
+   "electors_cer": 279372,
+   "voters": 212461,
+   "valid": 209363,
+   "null": 3098,
+   "blank": 362,
+   "to_lists": 209001,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 115729,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 54827,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 19516,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 6797,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 4481,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 4229,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 2229,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1193,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 11,
+   "name": "Cádiz",
+   "seats": 8,
+   "electors": 559590,
+   "electors_cer": 559590,
+   "voters": 421330,
+   "valid": 413337,
+   "null": 7993,
+   "blank": 1387,
+   "to_lists": 411950,
+   "seats_official": 8,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 150896,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 112927,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 41809,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 40232,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 20424,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD REGIONAL ANDALUZA - URA",
+     "votes": 13396,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 10808,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CANDIDATURA INDEPENDIENTE - INDEP",
+     "votes": 6472,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 5216,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOC.NAL. PARA EL ESTUDIO DE PROBLEMAS ACTUALES - ANEPA-CP",
+     "votes": 3635,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 2404,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FJONS",
+     "votes": 1979,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO SOCIALISTA ANDALUZ - MSA",
+     "votes": 1498,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 254,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 12,
+   "name": "Castellón/Castelló",
+   "seats": 5,
+   "electors": 283161,
+   "electors_cer": 283161,
+   "voters": 242186,
+   "valid": 238154,
+   "null": 4032,
+   "blank": 750,
+   "to_lists": 237404,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 84115,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 69976,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "CANDIDATURA INDEPENDIENTE DE CENTRO - INDEP",
+     "votes": 29834,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 14596,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 14029,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 6430,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 5515,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DEL PAIS VALENCIA - PSPV",
+     "votes": 3727,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 2600,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ELECTORS CARLINS DEL PAIS VALENCIA - INDEP",
+     "votes": 2252,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FJONS",
+     "votes": 1389,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 1040,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 1024,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOCIACION POLITICA FUERZA NUEVA - FN",
+     "votes": 877,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 13,
+   "name": "Ciudad Real",
+   "seats": 5,
+   "electors": 310547,
+   "electors_cer": 310547,
+   "voters": 251115,
+   "valid": 248142,
+   "null": 2973,
+   "blank": 512,
+   "to_lists": 247630,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 102362,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 79715,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 31310,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 15562,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 13582,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 3085,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 1203,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 811,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 14,
+   "name": "Córdoba",
+   "seats": 7,
+   "electors": 451021,
+   "electors_cer": 451021,
+   "voters": 365308,
+   "valid": 361661,
+   "null": 3647,
+   "blank": 405,
+   "to_lists": 361256,
+   "seats_official": 7,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 122361,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 117482,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 59668,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 33616,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 13195,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 4056,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 2984,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 1718,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CANDIDATURA INDEPENDIENTE - INDEP",
+     "votes": 1684,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 1463,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 1413,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 923,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 693,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 15,
+   "name": "A Coruña",
+   "seats": 9,
+   "electors": 731499,
+   "electors_cer": 731499,
+   "voters": 461870,
+   "valid": 450884,
+   "null": 10986,
+   "blank": 2458,
+   "to_lists": 448426,
+   "seats_official": 9,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 221996,
+     "cera": 0,
+     "seats": 6
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 78598,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 50256,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 23978,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 16777,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA GALEGO - PSG",
+     "votes": 16660,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 12674,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "BLOQUE NACIONAL POPULAR GALLEGO - BNPG",
+     "votes": 8027,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 4728,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEMOCRATA GALLEGO - PDG",
+     "votes": 3196,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 2705,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 2116,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 2000,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 1833,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 1738,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1144,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 16,
+   "name": "Cuenca",
+   "seats": 4,
+   "electors": 151099,
+   "electors_cer": 151099,
+   "voters": 128304,
+   "valid": 126227,
+   "null": 2077,
+   "blank": 314,
+   "to_lists": 125913,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 70550,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 28350,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 10277,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 7927,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 2024,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 1947,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 1646,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOCIACION POLITICA FUERZA NUEVA - FN",
+     "votes": 1219,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 674,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 509,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOCIACION CIRCULOS JOSE ANTONIO - CJA",
+     "votes": 419,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 242,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA INDEPENDIENTE - FEI",
+     "votes": 129,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 17,
+   "name": "Girona",
+   "seats": 5,
+   "electors": 304448,
+   "electors_cer": 304448,
+   "voters": 249960,
+   "valid": 246345,
+   "null": 3615,
+   "blank": 505,
+   "to_lists": 245840,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "COALICION ELECT.PACTE DEMOCRATIC PER CATALUNYA - PDPC",
+     "votes": 67275,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 60747,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 45231,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIT SOCIALIST UNIFICAT DE CATALUNYA - PSUC-PCE",
+     "votes": 24746,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIO DEL CENTRE I LA DEM. CRISTIANA DE CATALUNYA - UDC-IDCC",
+     "votes": 13331,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LLIGA DE CATALUNYA PARTIT LIBERAL CATALA - LLIGA",
+     "votes": 10906,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECTORAL CONVIVENCIA CATALANA - CC-AP",
+     "votes": 7953,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CANDIDATURA INDEP. AL CONGRESO PER PROV. GIRONA - INDEP",
+     "votes": 6411,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECTORAL ESQUERRA DE CATALUÑA - EC-FED",
+     "votes": 6178,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 1673,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 1389,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 18,
+   "name": "Granada",
+   "seats": 7,
+   "electors": 456952,
+   "electors_cer": 456952,
+   "voters": 351595,
+   "valid": 348393,
+   "null": 3202,
+   "blank": 875,
+   "to_lists": 347518,
+   "seats_official": 7,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 152498,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 111746,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 33879,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 24573,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 12567,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 4235,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 3104,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 2146,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 1704,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO SOCIALISTA ANDALUZ - MSA",
+     "votes": 1066,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 19,
+   "name": "Guadalajara",
+   "seats": 3,
+   "electors": 95061,
+   "electors_cer": 95061,
+   "voters": 81562,
+   "valid": 80690,
+   "null": 872,
+   "blank": 203,
+   "to_lists": 80487,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 39321,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 17133,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 12815,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 5521,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FJONS",
+     "votes": 2989,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 2182,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 526,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 20,
+   "name": "Gipuzkoa",
+   "seats": 7,
+   "electors": 437592,
+   "electors_cer": 437592,
+   "voters": 335512,
+   "valid": 331292,
+   "null": 4220,
+   "blank": 1157,
+   "to_lists": 330135,
+   "seats_official": 7,
+   "lists": [
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - PNV",
+     "votes": 102494,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI - PSE-PSOE",
+     "votes": 93010,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "EUSKADIKO EZKERRA - EE",
+     "votes": 31208,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "GUIPUZCOA UNIDA - GU",
+     "votes": 27048,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA VASCO - ESB",
+     "votes": 18167,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA CRISTIANA VASCA - DCV",
+     "votes": 16627,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRATAS INDEPENDIENTES VASCOS - DIV",
+     "votes": 15505,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE EUSKADI-EUSKADIKO P. KOMUNI. - PCE-EPK",
+     "votes": 12042,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 4841,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 3830,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 2476,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ACCION NACIONALISTA VASCA - ANV",
+     "votes": 1818,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 1059,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MONTEJURRA-FEDERALISMO-AUTOGESTION - MFA",
+     "votes": 10,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 21,
+   "name": "Huelva",
+   "seats": 5,
+   "electors": 255557,
+   "electors_cer": 255557,
+   "voters": 189961,
+   "valid": 187251,
+   "null": 2710,
+   "blank": 295,
+   "to_lists": 186956,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 89494,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 63172,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 10217,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 9415,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 4819,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 2974,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 2604,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 2214,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 1059,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 988,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 22,
+   "name": "Huesca",
+   "seats": 3,
+   "electors": 153109,
+   "electors_cer": 153109,
+   "voters": 125015,
+   "valid": 122523,
+   "null": 2492,
+   "blank": 394,
+   "to_lists": 122129,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 55837,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 33693,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 13730,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 7398,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 7223,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 2895,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 955,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 398,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 23,
+   "name": "Jaén",
+   "seats": 7,
+   "electors": 403142,
+   "electors_cer": 403142,
+   "voters": 316613,
+   "valid": 314177,
+   "null": 2436,
+   "blank": 269,
+   "to_lists": 313908,
+   "seats_official": 7,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 123708,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 103697,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 29847,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 26422,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUP.ELEC. Y PART.INDEP. ACCION SOCIAL AGRARIA - ASA",
+     "votes": 8439,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 6476,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD REGIONAL ANDALUZA - URA",
+     "votes": 5291,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 3071,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 2135,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOCIACION CIRCULOS JOSE ANTONIO - CJA",
+     "votes": 1308,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 1278,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO AGRARIO ESPAÑOL - PAE",
+     "votes": 833,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 807,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO LIBERAL INDEPENDIENTE - PLI",
+     "votes": 596,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 24,
+   "name": "León",
+   "seats": 6,
+   "electors": 364127,
+   "electors_cer": 364127,
+   "voters": 273694,
+   "valid": 270228,
+   "null": 3466,
+   "blank": 1282,
+   "to_lists": 268946,
+   "seats_official": 6,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 137495,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 64766,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 33285,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 12460,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 9212,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 4645,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 4371,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 2712,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 25,
+   "name": "Lleida",
+   "seats": 4,
+   "electors": 242148,
+   "electors_cer": 242148,
+   "voters": 188715,
+   "valid": 185895,
+   "null": 2820,
+   "blank": 369,
+   "to_lists": 185526,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "COALICION ELECT.PACTE DEMOCRATIC PER CATALUNYA - PDPC",
+     "votes": 45428,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 45191,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 27809,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIT SOCIALIST UNIFICAT DE CATALUNYA - PSUC-PCE",
+     "votes": 22680,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIO DEL CENTRE I LA DEM. CRISTIANA DE CATALUNYA - UDC-IDCC",
+     "votes": 17582,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECTORAL ESQUERRA DE CATALUÑA - EC-FED",
+     "votes": 14118,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECTORAL CONVIVENCIA CATALANA - CC-AP",
+     "votes": 10067,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL CATALANA - RSC",
+     "votes": 1356,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 1295,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 26,
+   "name": "La Rioja",
+   "seats": 4,
+   "electors": 167030,
+   "electors_cer": 167030,
+   "voters": 140429,
+   "valid": 137659,
+   "null": 2770,
+   "blank": 356,
+   "to_lists": 137303,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 56917,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 36186,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 19925,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "CANDIDATURA RIOJANA INDEPENDIENTE - INDEP",
+     "votes": 5682,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 3846,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 3593,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 3188,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION RIOJANA INDEPENDIENTE - INDEP",
+     "votes": 2399,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 1986,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 1936,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 1006,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 639,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 27,
+   "name": "Lugo",
+   "seats": 5,
+   "electors": 302293,
+   "electors_cer": 302293,
+   "voters": 171681,
+   "valid": 167944,
+   "null": 3737,
+   "blank": 802,
+   "to_lists": 167142,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 87059,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 36377,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 20808,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 9466,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "BLOQUE NACIONAL POPULAR GALLEGO - BNPG",
+     "votes": 3909,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 2949,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 2852,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA GALEGO - PSG",
+     "votes": 2080,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 602,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 544,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 496,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 28,
+   "name": "Madrid",
+   "seats": 32,
+   "electors": 2744152,
+   "electors_cer": 2744152,
+   "voters": 2332660,
+   "valid": 2308916,
+   "null": 23744,
+   "blank": 6111,
+   "to_lists": 2302805,
+   "seats_official": 32,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 737699,
+     "cera": 0,
+     "seats": 11
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 731380,
+     "cera": 0,
+     "seats": 11
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 247038,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 242077,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 211440,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 34113,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 28363,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 16372,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FJONS",
+     "votes": 13721,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 13328,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 7345,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD POPULAR - CUP",
+     "votes": 5206,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO INDEPENDIENTE DE MADRID - PIM",
+     "votes": 4814,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 4344,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 3264,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOCIACION CIRCULOS JOSE ANTONIO - CJA",
+     "votes": 2301,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 29,
+   "name": "Málaga",
+   "seats": 8,
+   "electors": 569535,
+   "electors_cer": 569535,
+   "voters": 440574,
+   "valid": 434521,
+   "null": 6053,
+   "blank": 912,
+   "to_lists": 433609,
+   "seats_official": 8,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 185095,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 115390,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 50990,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 34838,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 22144,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 7049,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 5106,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 3942,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO SOCIALISTA ANDALUZ - MSA",
+     "votes": 3245,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 1536,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CANDIDATOS INDEP. DE LA PEQUEÑA Y MEDIANA EMPRESA - CIPYE",
+     "votes": 1480,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1444,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOC.NAL. PARA EL ESTUDIO DE PROBLEMAS ACTUALES - ANEPA-CP",
+     "votes": 1124,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "BLOQUE ANDALUZ DE IZQUIERDA - BAI",
+     "votes": 226,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 30,
+   "name": "Murcia",
+   "seats": 8,
+   "electors": 551021,
+   "electors_cer": 551021,
+   "voters": 450752,
+   "valid": 446272,
+   "null": 4480,
+   "blank": 660,
+   "to_lists": 445612,
+   "seats_official": 8,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 181633,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 155871,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 30167,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 29840,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 22627,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 9166,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 5886,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 2606,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOCIACION POLITICA FUERZA NUEVA - FN",
+     "votes": 2313,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 2291,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1668,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 1544,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 31,
+   "name": "Navarra",
+   "seats": 5,
+   "electors": 319222,
+   "electors_cer": 319222,
+   "voters": 262522,
+   "valid": 258464,
+   "null": 4058,
+   "blank": 598,
+   "to_lists": 257866,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 75036,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 54720,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "UNION NAVARRA DE IZQUIERDA - UNAI",
+     "votes": 24489,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA FORAL NAVARRA - AFN",
+     "votes": 21900,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION AUTONOMISTA DE NAVARRA - UAN",
+     "votes": 18079,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 13195,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE NAVARRO INDEPENDIENTE - FNI",
+     "votes": 10606,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 10450,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MONTEJURRA-FEDERALISMO-AUTOGESTION - MFA",
+     "votes": 8451,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 6631,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 6629,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 6319,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 1361,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 32,
+   "name": "Ourense",
+   "seats": 5,
+   "electors": 315033,
+   "electors_cer": 315033,
+   "voters": 163961,
+   "valid": 161081,
+   "null": 2880,
+   "blank": 590,
+   "to_lists": 160491,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 99440,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 21502,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 21079,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 3384,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 2884,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 2627,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA GALEGO - PSG",
+     "votes": 2458,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "BLOQUE NACIONAL POPULAR GALLEGO - BNPG",
+     "votes": 2412,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 2358,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 2347,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 33,
+   "name": "Asturias",
+   "seats": 10,
+   "electors": 783206,
+   "electors_cer": 783206,
+   "voters": 584061,
+   "valid": 576100,
+   "null": 7961,
+   "blank": 1012,
+   "to_lists": 575088,
+   "seats_official": 10,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 182850,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 177843,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 77932,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 60297,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 40807,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD REGIONALISTA - URAS",
+     "votes": 10821,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 8245,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 5947,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 3438,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 2781,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 2615,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 1512,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 34,
+   "name": "Palencia",
+   "seats": 3,
+   "electors": 125385,
+   "electors_cer": 125385,
+   "voters": 103778,
+   "valid": 102070,
+   "null": 1708,
+   "blank": 310,
+   "to_lists": 101760,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 51568,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 25878,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 14638,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 3744,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 3084,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL INDEP. DEL CAMPO Y LA CIUDAD - AEICYU",
+     "votes": 1623,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 829,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION DE ELECTORES CARLISTAS - ADC",
+     "votes": 396,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 35,
+   "name": "Las Palmas",
+   "seats": 6,
+   "electors": 365063,
+   "electors_cer": 365063,
+   "voters": 289260,
+   "valid": 283698,
+   "null": 5562,
+   "blank": 857,
+   "to_lists": 282841,
+   "seats_official": 6,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 187254,
+     "cera": 0,
+     "seats": 5
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 39616,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PUEBLO CANARIO UNIDO - PCU",
+     "votes": 17717,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 15944,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE CANARIAS-P.C.E. - PCC-PCE",
+     "votes": 7467,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 7130,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE CANARIAS - PSCAN",
+     "votes": 2384,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO POPULAR CANARIO - PPCAN",
+     "votes": 1882,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 1476,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 1154,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 817,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 36,
+   "name": "Pontevedra",
+   "seats": 8,
+   "electors": 548711,
+   "electors_cer": 548711,
+   "voters": 354864,
+   "valid": 348710,
+   "null": 6154,
+   "blank": 898,
+   "to_lists": 347812,
+   "seats_official": 8,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 198231,
+     "cera": 0,
+     "seats": 6
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 54642,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 40104,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 17265,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 11835,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "BLOQUE NACIONAL POPULAR GALLEGO - BNPG",
+     "votes": 8423,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 6956,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA GALEGO - PSG",
+     "votes": 5999,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 1777,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 1689,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 891,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 37,
+   "name": "Salamanca",
+   "seats": 4,
+   "electors": 241301,
+   "electors_cer": 241301,
+   "voters": 199259,
+   "valid": 194069,
+   "null": 5190,
+   "blank": 517,
+   "to_lists": 193552,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 108862,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 44168,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 15259,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 11930,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 5522,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 5302,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 929,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 872,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 708,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 38,
+   "name": "Santa Cruz de Tenerife",
+   "seats": 7,
+   "electors": 397732,
+   "electors_cer": 397732,
+   "voters": 268184,
+   "valid": 263445,
+   "null": 4739,
+   "blank": 860,
+   "to_lists": 262585,
+   "seats_official": 7,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 140237,
+     "cera": 0,
+     "seats": 5
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 50951,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 27828,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 14215,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE CANARIAS-P.C.E. - PCC-PCE",
+     "votes": 10643,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO POPULAR CANARIO - PPCAN",
+     "votes": 7768,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA CANARIA UNIDA - ICU",
+     "votes": 4118,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 4099,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE CANARIAS - PSCAN",
+     "votes": 2726,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 39,
+   "name": "Cantabria",
+   "seats": 5,
+   "electors": 327008,
+   "electors_cer": 327008,
+   "voters": 263997,
+   "valid": 256406,
+   "null": 7591,
+   "blank": 391,
+   "to_lists": 256015,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 102719,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 67611,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 36598,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 13971,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "P. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 8914,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 6923,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 5930,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DEMOCRATICO ESPAÑOL - PSDE",
+     "votes": 3786,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 3582,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 2551,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1797,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 1633,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 40,
+   "name": "Segovia",
+   "seats": 3,
+   "electors": 99408,
+   "electors_cer": 99408,
+   "voters": 87097,
+   "valid": 85555,
+   "null": 1542,
+   "blank": 364,
+   "to_lists": 85191,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 50270,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 18210,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 7407,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 5330,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 2101,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 913,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO SOCIALISTA - MS",
+     "votes": 599,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 361,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 41,
+   "name": "Sevilla",
+   "seats": 12,
+   "electors": 842042,
+   "electors_cer": 842042,
+   "voters": 692926,
+   "valid": 684399,
+   "null": 8527,
+   "blank": 2032,
+   "to_lists": 682367,
+   "seats_official": 12,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 251336,
+     "cera": 0,
+     "seats": 5
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 223252,
+     "cera": 0,
+     "seats": 5
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 91914,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 42860,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 33329,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 19008,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 6523,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 4064,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD REGIONAL ANDALUZA - URA",
+     "votes": 2663,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 2197,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO SOCIALISTA ANDALUZ - MSA",
+     "votes": 1749,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 1736,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 1736,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 42,
+   "name": "Soria",
+   "seats": 3,
+   "electors": 73992,
+   "electors_cer": 73992,
+   "voters": 61230,
+   "valid": 60279,
+   "null": 951,
+   "blank": 282,
+   "to_lists": 59997,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 35324,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 10757,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "INDEPENDIENTE - INDEP",
+     "votes": 4530,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 3792,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 2911,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 1331,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 1196,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 156,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 43,
+   "name": "Tarragona",
+   "seats": 5,
+   "electors": 331744,
+   "electors_cer": 331744,
+   "voters": 257480,
+   "valid": 252624,
+   "null": 4856,
+   "blank": 540,
+   "to_lists": 252084,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 69014,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 59926,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIT SOCIALIST UNIFICAT DE CATALUNYA - PSUC-PCE",
+     "votes": 41345,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION ELECT.PACTE DEMOCRATIC PER CATALUNYA - PDPC",
+     "votes": 37146,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION ELECTORAL CONVIVENCIA CATALANA - CC-AP",
+     "votes": 15216,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIO DEL CENTRE I LA DEM. CRISTIANA DE CATALUNYA - UDC-IDCC",
+     "votes": 14199,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECTORAL ESQUERRA DE CATALUÑA - EC-FED",
+     "votes": 10864,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 2219,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 1141,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 716,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO PROVERISTA - PPROV",
+     "votes": 298,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 44,
+   "name": "Teruel",
+   "seats": 3,
+   "electors": 112376,
+   "electors_cer": 112376,
+   "voters": 95055,
+   "valid": 93272,
+   "null": 1783,
+   "blank": 479,
+   "to_lists": 92793,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 46820,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 16423,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 15180,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "INDEPENDIENTE - INDEP",
+     "votes": 6158,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 3387,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 2442,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 1842,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 332,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO LIBERAL INDEPENDIENTE - PLI",
+     "votes": 209,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 45,
+   "name": "Toledo",
+   "seats": 5,
+   "electors": 309595,
+   "electors_cer": 309595,
+   "voters": 268225,
+   "valid": 265929,
+   "null": 2296,
+   "blank": 393,
+   "to_lists": 265536,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 101891,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 83956,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 44091,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 21942,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 6656,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 4253,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1427,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 1320,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 46,
+   "name": "Valencia/València",
+   "seats": 15,
+   "electors": 1287981,
+   "electors_cer": 1287981,
+   "voters": 1091199,
+   "valid": 1080031,
+   "null": 11168,
+   "blank": 1870,
+   "to_lists": 1078161,
+   "seats_official": 15,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 395211,
+     "cera": 0,
+     "seats": 7
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 334705,
+     "cera": 0,
+     "seats": 5
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 106133,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 60410,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 58654,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 34788,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DEL PAIS VALENCIA - PSPV",
+     "votes": 27411,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 14275,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOC.NAL. PARA EL ESTUDIO DE PROBLEMAS ACTUALES - ANEPA-CP",
+     "votes": 12738,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 6704,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 5434,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 3551,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 3419,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 2995,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 2937,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CANDIDATURA INDEPENDIENTE - INDEP",
+     "votes": 2737,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO RADICAL SOCIALISTA DE VALENCIA - PRSV",
+     "votes": 2345,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOCIACION CIRCULOS JOSE ANTONIO - CJA",
+     "votes": 1871,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FEDERACION LABORISTA - FL",
+     "votes": 1843,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 47,
+   "name": "Valladolid",
+   "seats": 5,
+   "electors": 295410,
+   "electors_cer": 295410,
+   "voters": 249223,
+   "valid": 245518,
+   "null": 3705,
+   "blank": 1004,
+   "to_lists": 244514,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 104145,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 76308,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 20521,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 15798,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 6792,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 6372,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 4952,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 2813,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 2575,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CANDIDATURA UNITARIA DE LA IZQUIERDA REGIONALISTA - CUIR",
+     "votes": 1504,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 1228,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 964,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION DE ELECTORES CARLISTAS - ADC",
+     "votes": 542,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 48,
+   "name": "Bizkaia",
+   "seats": 10,
+   "electors": 749572,
+   "electors_cer": 749572,
+   "voters": 572548,
+   "valid": 556235,
+   "null": 16313,
+   "blank": 1166,
+   "to_lists": 555069,
+   "seats_official": 10,
+   "lists": [
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - PNV",
+     "votes": 171991,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI - PSE-PSOE",
+     "votes": 140643,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 91262,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 36934,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "EUSKADIKO EZKERRA - EE",
+     "votes": 30209,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE EUSKADI-EUSKADIKO P. KOMUNI. - PCE-EPK",
+     "votes": 29968,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA VASCO - ESB",
+     "votes": 15079,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 12038,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 6224,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA CRISTIANA VASCA - DCV",
+     "votes": 6034,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ACCION NACIONALISTA VASCA - ANV",
+     "votes": 4617,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE UNIDAD DE LOS TRABAJADORES - FUT",
+     "votes": 4478,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 2825,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 2767,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 49,
+   "name": "Zamora",
+   "seats": 4,
+   "electors": 164706,
+   "electors_cer": 164706,
+   "voters": 133390,
+   "valid": 130134,
+   "null": 3256,
+   "blank": 600,
+   "to_lists": 129534,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 60626,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 30677,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 26225,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 5110,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 2783,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 2597,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA SOCIALISTA DEMOCRATICA - ASDCI",
+     "votes": 1516,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 50,
+   "name": "Zaragoza",
+   "seats": 8,
+   "electors": 547396,
+   "electors_cer": 547396,
+   "voters": 442996,
+   "valid": 436238,
+   "null": 6758,
+   "blank": 1578,
+   "to_lists": 434660,
+   "seats_official": 8,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 138575,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 111293,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 46737,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "CANDIDATURA ARAGONESA INDEPENDIENTE DE CENTRO - CAIC",
+     "votes": 37183,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 34857,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 22446,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "P. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 12328,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE DEMOCRATICO DE IZQUIERDAS - FDI",
+     "votes": 8656,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ELECT. EQUIPO DE LA DEMOCRACIA CRISTIANA - FDC-EDC",
+     "votes": 6205,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA CRISTIANA ARAGONESA - DCAR",
+     "votes": 6014,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE AUTONOMISTA ARAGONES - FAA",
+     "votes": 4791,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION ELECTORAL DE TRABAJADORES - AET",
+     "votes": 1713,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL 18 DE JULIO - AN18",
+     "votes": 1602,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1531,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOCIACION CIRCULOS JOSE ANTONIO - CJA",
+     "votes": 729,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 51,
+   "name": "Ceuta",
+   "seats": 1,
+   "electors": 31672,
+   "electors_cer": 31672,
+   "voters": 24578,
+   "valid": 24290,
+   "null": 288,
+   "blank": 67,
+   "to_lists": 24223,
+   "seats_official": 1,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 8808,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 7886,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ACCION POR CEUTA - APC",
+     "votes": 2915,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA - PSP-US",
+     "votes": 2763,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ASOCIACION DE ELECTORES DE CEUTA - ADEC",
+     "votes": 1099,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "REFORMA SOCIAL ESPAÑOLA - RSE",
+     "votes": 752,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 52,
+   "name": "Melilla",
+   "seats": 1,
+   "electors": 25368,
+   "electors_cer": 25368,
+   "voters": 19291,
+   "valid": 19056,
+   "null": 235,
+   "blank": 107,
+   "to_lists": 18949,
+   "seats_official": 1,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 10723,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 5186,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FEDERACION DE PARTIDOS DE ALIANZA POPULAR - AP",
+     "votes": 2074,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 966,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  }
+ ]
+}

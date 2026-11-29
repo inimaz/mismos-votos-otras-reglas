@@ -1,0 +1,5164 @@
+{
+ "id": "2019-04",
+ "date": "2019-04-28",
+ "chamber": "congreso",
+ "source": "Ministerio del Interior, datos.gob.es E00003801 (CC BY 4.0)",
+ "parties": {
+  "AHORA CANARIAS: Alternativa Nacionalista Canaria ANC y Unidad del Pueblo - AHORA CANARIAS": {
+   "name": "AHORA CANARIAS: Alternativa Nacionalista Canaria ANC y Unidad del Pueblo",
+   "siglas": "AHORA CANARIAS",
+   "national_seats_official": 0,
+   "family": "other:AHORACANARIAS"
+  },
+  "ANDECHA ASTUR - ANDECHA ASTUR": {
+   "name": "ANDECHA ASTUR",
+   "siglas": "ANDECHA ASTUR",
+   "national_seats_official": 0,
+   "family": "other:ANDECHAASTUR"
+  },
+  "Veus PROGRESSISTES - ARA-MES-ESQUERRA": {
+   "name": "Veus PROGRESSISTES",
+   "siglas": "ARA-MES-ESQUERRA",
+   "national_seats_official": 0,
+   "family": "other:ARA-MES-ESQUERRA"
+  },
+  "AVANT ADELANTE LOS VERDES - AVANT ADELANTE LOS VERDES": {
+   "name": "AVANT ADELANTE LOS VERDES",
+   "siglas": "AVANT ADELANTE LOS VERDES",
+   "national_seats_official": 0,
+   "family": "other:AVANTADELANTELOSVERDES"
+  },
+  "LOS VERDES ECOPACIFISTAS ADELANTE - AVANT-LOS VERDES": {
+   "name": "LOS VERDES ECOPACIFISTAS ADELANTE",
+   "siglas": "AVANT-LOS VERDES",
+   "national_seats_official": 0,
+   "family": "other:AVANT-LOSVERDES"
+  },
+  "ANDALUCÍA POR SÍ - AxSI": {
+   "name": "ANDALUCÍA POR SÍ",
+   "siglas": "AxSI",
+   "national_seats_official": 0,
+   "family": "other:AXSI"
+  },
+  "BLOQUE NACIONALISTA GALEGO - BNG": {
+   "name": "BLOQUE NACIONALISTA GALEGO",
+   "siglas": "BNG",
+   "national_seats_official": 0,
+   "family": "bng"
+  },
+  "CONVERXENCIA 21 - C 21": {
+   "name": "CONVERXENCIA 21",
+   "siglas": "C 21",
+   "national_seats_official": 0,
+   "family": "other:C21"
+  },
+  "COALICION CANARIA-PARTIDO NACIONALISTA CANARIO - CCa-PNC": {
+   "name": "COALICION CANARIA-PARTIDO NACIONALISTA CANARIO",
+   "siglas": "CCa-PNC",
+   "national_seats_official": 2,
+   "family": "cc"
+  },
+  "CENTRADOS - centrados": {
+   "name": "CENTRADOS",
+   "siglas": "centrados",
+   "national_seats_official": 0,
+   "family": "other:CENTRADOS"
+  },
+  "EXTREMEÑOS PREX CREX - C.Ex-C.R.Ex": {
+   "name": "EXTREMEÑOS PREX CREX",
+   "siglas": "C.Ex-C.R.Ex",
+   "national_seats_official": 0,
+   "family": "other:CEX-CREX"
+  },
+  "CIUDADANOS INDEPENDIENTES DE LINARES UNIDOS - CILU-LINARES": {
+   "name": "CIUDADANOS INDEPENDIENTES DE LINARES UNIDOS",
+   "siglas": "CILU-LINARES",
+   "national_seats_official": 0,
+   "family": "cs"
+  },
+  "CONVERGENTS - CNV": {
+   "name": "CONVERGENTS",
+   "siglas": "CNV",
+   "national_seats_official": 0,
+   "family": "other:CNV"
+  },
+  "COMPROMÍS: BLOC-INICIATIVA-VERDSEQUO - COMPROMÍS 2": {
+   "name": "COMPROMÍS: BLOC-INICIATIVA-VERDSEQUO",
+   "siglas": "COMPROMÍS 2",
+   "national_seats_official": 1,
+   "family": "compromis"
+  },
+  "COALICION POR MELILLA - CpM": {
+   "name": "COALICION POR MELILLA",
+   "siglas": "CpM",
+   "national_seats_official": 0,
+   "family": "other:CPM"
+  },
+  "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs": {
+   "name": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+   "siglas": "Cs",
+   "national_seats_official": 56,
+   "family": "cs"
+  },
+  "CIUTADANS-PARTIDO DE LA CIUDADANÍA - Cs": {
+   "name": "CIUTADANS-PARTIDO DE LA CIUDADANÍA",
+   "siglas": "Cs",
+   "national_seats_official": 1,
+   "family": "cs"
+  },
+  "COMPROMISO POR GALICIA - CxG": {
+   "name": "COMPROMISO POR GALICIA",
+   "siglas": "CxG",
+   "national_seats_official": 0,
+   "family": "compromis"
+  },
+  "DEFENSA DE LO PÚBLICO - DP": {
+   "name": "DEFENSA DE LO PÚBLICO",
+   "siglas": "DP",
+   "national_seats_official": 0,
+   "family": "other:DP"
+  },
+  "DEMOCRACIA PLURAL - DPL": {
+   "name": "DEMOCRACIA PLURAL",
+   "siglas": "DPL",
+   "national_seats_official": 0,
+   "family": "other:DPL"
+  },
+  "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - EAJ-PNV": {
+   "name": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
+   "siglas": "EAJ-PNV",
+   "national_seats_official": 6,
+   "family": "pnv"
+  },
+  "ESCAÑOS EN BLANCO - EB": {
+   "name": "ESCAÑOS EN BLANCO",
+   "siglas": "EB",
+   "national_seats_official": 0,
+   "family": "other:EB"
+  },
+  "ESCAÑOS EN BLANCO-AULKI ZURIAK - EB": {
+   "name": "ESCAÑOS EN BLANCO-AULKI ZURIAK",
+   "siglas": "EB",
+   "national_seats_official": 0,
+   "family": "other:EB"
+  },
+  "ESCANOS EN BRANCO - EB": {
+   "name": "ESCANOS EN BRANCO",
+   "siglas": "EB",
+   "national_seats_official": 0,
+   "family": "other:EB"
+  },
+  "EN COMÚ PODEM - GUANYEM EL CANVI - ECP-GUANYEM": {
+   "name": "EN COMÚ PODEM - GUANYEM EL CANVI",
+   "siglas": "ECP-GUANYEM",
+   "national_seats_official": 7,
+   "family": "up"
+  },
+  "EUSKAL HERRIA BILDU - EH Bildu": {
+   "name": "EUSKAL HERRIA BILDU",
+   "siglas": "EH Bildu",
+   "national_seats_official": 4,
+   "family": "bildu"
+  },
+  "EUSKADIKO LANGILEEN ALDERDI KOMUNISTA/PARTIDO COMUNISTA DE LOS TRABAJADORES DE EUSKADI - ELAK/PCTE": {
+   "name": "EUSKADIKO LANGILEEN ALDERDI KOMUNISTA/PARTIDO COMUNISTA DE LOS TRABAJADORES DE EUSKADI",
+   "siglas": "ELAK/PCTE",
+   "national_seats_official": 0,
+   "family": "other:ELAK/PCTE"
+  },
+  "EL PI - PROPOSTA PER LES ILLES BALEARS - EL PI": {
+   "name": "EL PI - PROPOSTA PER LES ILLES BALEARS",
+   "siglas": "EL PI",
+   "national_seats_official": 0,
+   "family": "other:ELPI"
+  },
+  "EN MAREA - EN MAREA": {
+   "name": "EN MAREA",
+   "siglas": "EN MAREA",
+   "national_seats_official": 0,
+   "family": "up"
+  },
+  "ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES - ERC-SOBIRANISTES": {
+   "name": "ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES",
+   "siglas": "ERC-SOBIRANISTES",
+   "national_seats_official": 15,
+   "family": "erc"
+  },
+  "ESQUERRA REPUBLICANA DEL PAÍS VALENCIÀ - ERPV": {
+   "name": "ESQUERRA REPUBLICANA DEL PAÍS VALENCIÀ",
+   "siglas": "ERPV",
+   "national_seats_official": 0,
+   "family": "erc"
+  },
+  "FEMINISM8 - F8": {
+   "name": "FEMINISM8",
+   "siglas": "F8",
+   "national_seats_official": 0,
+   "family": "other:F8"
+  },
+  "FALANGE ESPAÑOLA DE LAS JONS - FE de las J": {
+   "name": "FALANGE ESPAÑOLA DE LAS JONS",
+   "siglas": "FE de las J",
+   "national_seats_official": 0,
+   "family": "other:FEDELASJ"
+  },
+  "FEDERACION DE LOS INDEPENDIENTES DE ARAGON - FIA": {
+   "name": "FEDERACION DE LOS INDEPENDIENTES DE ARAGON",
+   "siglas": "FIA",
+   "national_seats_official": 0,
+   "family": "other:FIA"
+  },
+  "POBLE LLIURE - SOM ALTERNATIVA - PIRATES DE CATALU - FRONT REPUB": {
+   "name": "POBLE LLIURE - SOM ALTERNATIVA - PIRATES DE CATALU",
+   "siglas": "FRONT REPUB",
+   "national_seats_official": 0,
+   "family": "other:FRONTREPUB"
+  },
+  "GEROA BAI - GBAI": {
+   "name": "GEROA BAI",
+   "siglas": "GBAI",
+   "national_seats_official": 0,
+   "family": "nabai"
+  },
+  "IZQUIERDA ANTICAPITALISTA REVOLUCIONARIA - IZAR": {
+   "name": "IZQUIERDA ANTICAPITALISTA REVOLUCIONARIA",
+   "siglas": "IZAR",
+   "national_seats_official": 0,
+   "family": "other:IZAR"
+  },
+  "IZQUIERDA EN POSITIVO - IZQP": {
+   "name": "IZQUIERDA EN POSITIVO",
+   "siglas": "IZQP",
+   "national_seats_official": 0,
+   "family": "other:IZQP"
+  },
+  "PARTIDO DE JUBILADOS POR EL FUTURO. DIGNIDAD Y DEMOCRACIA - \"JF\"": {
+   "name": "PARTIDO DE JUBILADOS POR EL FUTURO. DIGNIDAD Y DEMOCRACIA",
+   "siglas": "\"JF\"",
+   "national_seats_official": 0,
+   "family": "other:\"JF\""
+  },
+  "JUNTS PER CATALUNYA-JUNTS - JxCAT-JUNTS": {
+   "name": "JUNTS PER CATALUNYA-JUNTS",
+   "siglas": "JxCAT-JUNTS",
+   "national_seats_official": 7,
+   "family": "ciu"
+  },
+  "MUERTE AL SISTEMA - +MAS+": {
+   "name": "MUERTE AL SISTEMA",
+   "siglas": "+MAS+",
+   "national_seats_official": 0,
+   "family": "other:+MAS+"
+  },
+  "NAVARRA SUMA - NA+": {
+   "name": "NAVARRA SUMA",
+   "siglas": "NA+",
+   "national_seats_official": 2,
+   "family": "pp"
+  },
+  "NUEVA CANARIAS - NCa": {
+   "name": "NUEVA CANARIAS",
+   "siglas": "NCa",
+   "national_seats_official": 0,
+   "family": "other:NCA"
+  },
+  "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA": {
+   "name": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+   "siglas": "PACMA",
+   "national_seats_official": 0,
+   "family": "pacma"
+  },
+  "PARTIT ANIMALISTA CONTRA EL MALTRACTAMENT ANIMAL - PACMA": {
+   "name": "PARTIT ANIMALISTA CONTRA EL MALTRACTAMENT ANIMAL",
+   "siglas": "PACMA",
+   "national_seats_official": 0,
+   "family": "pacma"
+  },
+  "ACTÚA - PACT": {
+   "name": "ACTÚA",
+   "siglas": "PACT",
+   "national_seats_official": 0,
+   "family": "other:PACT"
+  },
+  "PARTIDO COMUNISTA OBRERO ESPAÑOL - PCOE": {
+   "name": "PARTIDO COMUNISTA OBRERO ESPAÑOL",
+   "siglas": "PCOE",
+   "national_seats_official": 0,
+   "family": "other:PCOE"
+  },
+  "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA": {
+   "name": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ",
+   "siglas": "PCPA",
+   "national_seats_official": 0,
+   "family": "other:PCPA"
+  },
+  "PARTIDO COMUNISTA DEL PUEBLO CANARIO - PCPC": {
+   "name": "PARTIDO COMUNISTA DEL PUEBLO CANARIO",
+   "siglas": "PCPC",
+   "national_seats_official": 0,
+   "family": "other:PCPC"
+  },
+  "PARTIT COMUNISTA DEL POBLE DE CATALUNYA - PCPC": {
+   "name": "PARTIT COMUNISTA DEL POBLE DE CATALUNYA",
+   "siglas": "PCPC",
+   "national_seats_official": 0,
+   "family": "other:PCPC"
+  },
+  "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE": {
+   "name": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA",
+   "siglas": "PCPE",
+   "national_seats_official": 0,
+   "family": "other:PCPE"
+  },
+  "PARTIT COMUNISTA DELS POBLES D'ESPANYA - PCPE": {
+   "name": "PARTIT COMUNISTA DELS POBLES D'ESPANYA",
+   "siglas": "PCPE",
+   "national_seats_official": 0,
+   "family": "other:PCPE"
+  },
+  "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA - PCTC": {
+   "name": "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA",
+   "siglas": "PCTC",
+   "national_seats_official": 0,
+   "family": "other:PCTC"
+  },
+  "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE": {
+   "name": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
+   "siglas": "PCTE",
+   "national_seats_official": 0,
+   "family": "other:PCTE"
+  },
+  "PARTIDO COMUNISTA DE LOS TRABAJADORES DE EUSKADI/EUSKADIKO LANGILEEN ALDERDI KOMUNISTA - PCTE/ELAK": {
+   "name": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE EUSKADI/EUSKADIKO LANGILEEN ALDERDI KOMUNISTA",
+   "siglas": "PCTE/ELAK",
+   "national_seats_official": 0,
+   "family": "other:PCTE/ELAK"
+  },
+  "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA - PCTG": {
+   "name": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+   "siglas": "PCTG",
+   "national_seats_official": 0,
+   "family": "other:PCTG"
+  },
+  "PARTIDO DEMÓCRATA SOCIAL JUBILADOS EUROPEOS - UNID - PDSJE-UDEC": {
+   "name": "PARTIDO DEMÓCRATA SOCIAL JUBILADOS EUROPEOS - UNID",
+   "siglas": "PDSJE-UDEC",
+   "national_seats_official": 0,
+   "family": "other:PDSJE-UDEC"
+  },
+  "PARTIDO HUMANISTA - PH": {
+   "name": "PARTIDO HUMANISTA",
+   "siglas": "PH",
+   "national_seats_official": 0,
+   "family": "other:PH"
+  },
+  "PARTIDO LIBERTARIO - P-LIB": {
+   "name": "PARTIDO LIBERTARIO",
+   "siglas": "P-LIB",
+   "national_seats_official": 0,
+   "family": "other:P-LIB"
+  },
+  "UNIDAS PODEMOS-UNIDES PODEM - PODEMOS-EUIB": {
+   "name": "UNIDAS PODEMOS-UNIDES PODEM",
+   "siglas": "PODEMOS-EUIB",
+   "national_seats_official": 2,
+   "family": "up"
+  },
+  "EN COMÚN-UNIDAS PODEMOS - PODEMOS-EU-": {
+   "name": "EN COMÚN-UNIDAS PODEMOS",
+   "siglas": "PODEMOS-EU-",
+   "national_seats_official": 2,
+   "family": "up"
+  },
+  "UNIDAS PODEMOS - PODEMOS-EUPV": {
+   "name": "UNIDAS PODEMOS",
+   "siglas": "PODEMOS-EUPV",
+   "national_seats_official": 5,
+   "family": "up"
+  },
+  "UNIDAS PODEMOS - PODEMOS-IU-EQUO": {
+   "name": "UNIDAS PODEMOS",
+   "siglas": "PODEMOS-IU-EQUO",
+   "national_seats_official": 11,
+   "family": "up"
+  },
+  "UNIDAS PODEMOS-ALTOARAGÓN EN COMÚN - PODEMOS-IU-": {
+   "name": "UNIDAS PODEMOS-ALTOARAGÓN EN COMÚN",
+   "siglas": "PODEMOS-IU-",
+   "national_seats_official": 0,
+   "family": "up"
+  },
+  "UNIDAS PODEMOS - PODEMOS-IU-EQUO-BATZARRE": {
+   "name": "UNIDAS PODEMOS",
+   "siglas": "PODEMOS-IU-EQUO-BATZARRE",
+   "national_seats_official": 1,
+   "family": "up"
+  },
+  "ELKARREKIN PODEMOS-UNIDAS PODEMOS - PODEMOS-IU-EQUO BERDEAK": {
+   "name": "ELKARREKIN PODEMOS-UNIDAS PODEMOS",
+   "siglas": "PODEMOS-IU-EQUO BERDEAK",
+   "national_seats_official": 4,
+   "family": "up"
+  },
+  "UNIDAS PODEMOS - PODEMOS-IU LV CA-EQUO": {
+   "name": "UNIDAS PODEMOS",
+   "siglas": "PODEMOS-IU LV CA-EQUO",
+   "national_seats_official": 9,
+   "family": "up"
+  },
+  "UNIDAS PODEMOS-XUNIES PODEMOS - PODEMOS-IX-EQUO": {
+   "name": "UNIDAS PODEMOS-XUNIES PODEMOS",
+   "siglas": "PODEMOS-IX-EQUO",
+   "national_seats_official": 1,
+   "family": "up"
+  },
+  "PARTIDO POPULAR - PP": {
+   "name": "PARTIDO POPULAR",
+   "siglas": "PP",
+   "national_seats_official": 64,
+   "family": "pp"
+  },
+  "PARTIDO POPULAR/PARTIT POPULAR - PP": {
+   "name": "PARTIDO POPULAR/PARTIT POPULAR",
+   "siglas": "PP",
+   "national_seats_official": 1,
+   "family": "pp"
+  },
+  "PARTIT POPULAR-PARTIDO POPULAR - PP": {
+   "name": "PARTIT POPULAR-PARTIDO POPULAR",
+   "siglas": "PP",
+   "national_seats_official": 0,
+   "family": "pp"
+  },
+  "PARTIDO POPULAR - FORO - PP-FORO": {
+   "name": "PARTIDO POPULAR - FORO",
+   "siglas": "PP-FORO",
+   "national_seats_official": 1,
+   "family": "pp"
+  },
+  "PLATAFORMA DEL PUEBLO SORIANO - PPSO": {
+   "name": "PLATAFORMA DEL PUEBLO SORIANO",
+   "siglas": "PPSO",
+   "national_seats_official": 0,
+   "family": "other:PPSO"
+  },
+  "PARTIDO RIOJANO - PR+": {
+   "name": "PARTIDO RIOJANO",
+   "siglas": "PR+",
+   "national_seats_official": 0,
+   "family": "other:PR+"
+  },
+  "PARTIDO REGIONALISTA DE CANTABRIA - PRC": {
+   "name": "PARTIDO REGIONALISTA DE CANTABRIA",
+   "siglas": "PRC",
+   "national_seats_official": 1,
+   "family": "prc"
+  },
+  "PARTIDO REGIONALISTA DEL PAIS LEONES - PREPAL": {
+   "name": "PARTIDO REGIONALISTA DEL PAIS LEONES",
+   "siglas": "PREPAL",
+   "national_seats_official": 0,
+   "family": "other:PREPAL"
+  },
+  "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE) - PSC": {
+   "name": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)",
+   "siglas": "PSC",
+   "national_seats_official": 12,
+   "family": "psoe"
+  },
+  "PARTIDO DOS SOCIALISTAS DE GALICIA-PARTIDO SOCIALI - PSdeG-PSOE": {
+   "name": "PARTIDO DOS SOCIALISTAS DE GALICIA-PARTIDO SOCIALI",
+   "siglas": "PSdeG-PSOE",
+   "national_seats_official": 10,
+   "family": "psoe"
+  },
+  "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) - PSE-EE (PSOE)": {
+   "name": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+   "siglas": "PSE-EE (PSOE)",
+   "national_seats_official": 4,
+   "family": "psoe"
+  },
+  "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE": {
+   "name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+   "siglas": "PSOE",
+   "national_seats_official": 94,
+   "family": "psoe"
+  },
+  "PARTIT SOCIALISTA OBRER ESPANYOL - PSOE": {
+   "name": "PARTIT SOCIALISTA OBRER ESPANYOL",
+   "siglas": "PSOE",
+   "national_seats_official": 3,
+   "family": "psoe"
+  },
+  "PER UN MÓN MÉS JUST - PUM+J": {
+   "name": "PER UN MÓN MÉS JUST",
+   "siglas": "PUM+J",
+   "national_seats_official": 0,
+   "family": "other:PUM+J"
+  },
+  "POR UN MUNDO MÁS JUSTO - PUM+J": {
+   "name": "POR UN MUNDO MÁS JUSTO",
+   "siglas": "PUM+J",
+   "national_seats_official": 0,
+   "family": "other:PUM+J"
+  },
+  "POR UN MUNDO MÁS JUSTO (BIDEZKO MUNDURANTZ) - PUM+J": {
+   "name": "POR UN MUNDO MÁS JUSTO (BIDEZKO MUNDURANTZ)",
+   "siglas": "PUM+J",
+   "national_seats_official": 0,
+   "family": "other:PUM+J"
+  },
+  "PUYALON - PYLN": {
+   "name": "PUYALON",
+   "siglas": "PYLN",
+   "national_seats_official": 0,
+   "family": "other:PYLN"
+  },
+  "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV": {
+   "name": "RECORTES CERO-GRUPO VERDE",
+   "siglas": "RECORTES CERO-GV",
+   "national_seats_official": 0,
+   "family": "other:RECORTESCERO-GV"
+  },
+  "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC": {
+   "name": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA",
+   "siglas": "RECORTES CERO-GV-PCAS-TC",
+   "national_seats_official": 0,
+   "family": "other:RECORTESCERO-GV-PCAS-TC"
+  },
+  "PARTIDO REPUBLICANO INDEPENDIENTE SOLIDARIO ANDALUZ - RISA": {
+   "name": "PARTIDO REPUBLICANO INDEPENDIENTE SOLIDARIO ANDALUZ",
+   "siglas": "RISA",
+   "national_seats_official": 0,
+   "family": "other:RISA"
+  },
+  "PARTIDO DE ACCIÓN SOLIDARIA EUROPEA - SOLIDARIA": {
+   "name": "PARTIDO DE ACCIÓN SOLIDARIA EUROPEA",
+   "siglas": "SOLIDARIA",
+   "national_seats_official": 0,
+   "family": "other:SOLIDARIA"
+  },
+  "SOMOS REGIÓN - SOMOS REGIÓ": {
+   "name": "SOMOS REGIÓN",
+   "siglas": "SOMOS REGIÓ",
+   "national_seats_official": 0,
+   "family": "other:SOMOSREGIO"
+  },
+  "UNIÓN DE TODOS - UDT": {
+   "name": "UNIÓN DE TODOS",
+   "siglas": "UDT",
+   "national_seats_official": 0,
+   "family": "other:UDT"
+  },
+  "SOM VALENCIANS EN MOVIMENT - UIG-SOM-CUIDES": {
+   "name": "SOM VALENCIANS EN MOVIMENT",
+   "siglas": "UIG-SOM-CUIDES",
+   "national_seats_official": 0,
+   "family": "other:UIG-SOM-CUIDES"
+  },
+  "UNIÓN REGIONALISTA DE CASTILLA Y LEÓN - UNIÓN REGIO": {
+   "name": "UNIÓN REGIONALISTA DE CASTILLA Y LEÓN",
+   "siglas": "UNIÓN REGIO",
+   "national_seats_official": 0,
+   "family": "other:UNIONREGIO"
+  },
+  "VIVIR OURENSE - VOU": {
+   "name": "VIVIR OURENSE",
+   "siglas": "VOU",
+   "national_seats_official": 0,
+   "family": "other:VOU"
+  },
+  "VOX - VOX": {
+   "name": "VOX",
+   "siglas": "VOX",
+   "national_seats_official": 24,
+   "family": "vox"
+  }
+ },
+ "provinces": [
+  {
+   "code": 1,
+   "name": "Araba/Álava",
+   "seats": 4,
+   "electors": 257797,
+   "electors_cer": 250904,
+   "voters": 179186,
+   "valid": 177366,
+   "null": 1820,
+   "blank": 1075,
+   "to_lists": 176291,
+   "seats_official": 4,
+   "electors_cera": 6893,
+   "voters_cera": 572,
+   "valid_cera": 569,
+   "null_cera": 3,
+   "blank_cera": 11,
+   "to_lists_cera": 558,
+   "lists": [
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - EAJ-PNV",
+     "votes": 40300,
+     "cera": 97,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) - PSE-EE (PSOE)",
+     "votes": 39722,
+     "cera": 123,
+     "seats": 1
+    },
+    {
+     "id": "ELKARREKIN PODEMOS-UNIDAS PODEMOS - PODEMOS-IU-EQUO BERDEAK",
+     "votes": 31469,
+     "cera": 123,
+     "seats": 1
+    },
+    {
+     "id": "EUSKAL HERRIA BILDU - EH Bildu",
+     "votes": 24747,
+     "cera": 59,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 24385,
+     "cera": 78,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 7082,
+     "cera": 43,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 5608,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1869,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 536,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO (BIDEZKO MUNDURANTZ) - PUM+J",
+     "votes": 338,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE EUSKADI/EUSKADIKO LANGILEEN ALDERDI KOMUNISTA - PCTE/ELAK",
+     "votes": 235,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 2,
+   "name": "Albacete",
+   "seats": 4,
+   "electors": 310207,
+   "electors_cer": 302742,
+   "voters": 237382,
+   "valid": 234404,
+   "null": 2978,
+   "blank": 1705,
+   "to_lists": 232699,
+   "seats_official": 4,
+   "electors_cera": 7465,
+   "voters_cera": 645,
+   "valid_cera": 630,
+   "null_cera": 15,
+   "blank_cera": 5,
+   "to_lists_cera": 625,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 75005,
+     "cera": 237,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 51817,
+     "cera": 77,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 43835,
+     "cera": 118,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 33948,
+     "cera": 56,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 24855,
+     "cera": 124,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 2205,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 324,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 304,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 224,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 182,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 3,
+   "name": "Alicante/Alacant",
+   "seats": 12,
+   "electors": 1272928,
+   "electors_cer": 1234714,
+   "voters": 927652,
+   "valid": 917498,
+   "null": 10154,
+   "blank": 6222,
+   "to_lists": 911276,
+   "seats_official": 12,
+   "electors_cera": 38214,
+   "voters_cera": 2738,
+   "valid_cera": 2660,
+   "null_cera": 78,
+   "blank_cera": 14,
+   "to_lists_cera": 2646,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 259404,
+     "cera": 808,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 179056,
+     "cera": 316,
+     "seats": 3
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 177691,
+     "cera": 460,
+     "seats": 2
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-EUPV",
+     "votes": 127615,
+     "cera": 524,
+     "seats": 2
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 115249,
+     "cera": 238,
+     "seats": 1
+    },
+    {
+     "id": "COMPROMÍS: BLOC-INICIATIVA-VERDSEQUO - COMPROMÍS 2",
+     "votes": 31030,
+     "cera": 146,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 12982,
+     "cera": 81,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES ECOPACIFISTAS ADELANTE - AVANT-LOS VERDES",
+     "votes": 3183,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1527,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 1345,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DEL PAÍS VALENCIÀ - ERPV",
+     "votes": 1221,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO LIBERTARIO - P-LIB",
+     "votes": 973,
+     "cera": 8,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 4,
+   "name": "Almería",
+   "seats": 6,
+   "electors": 500563,
+   "electors_cer": 458996,
+   "voters": 331015,
+   "valid": 328097,
+   "null": 2918,
+   "blank": 2283,
+   "to_lists": 325814,
+   "seats_official": 6,
+   "electors_cera": 41567,
+   "voters_cera": 1519,
+   "valid_cera": 1515,
+   "null_cera": 4,
+   "blank_cera": 10,
+   "to_lists_cera": 1505,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 98924,
+     "cera": 559,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 73952,
+     "cera": 240,
+     "seats": 2
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 62648,
+     "cera": 143,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 56268,
+     "cera": 221,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU LV CA-EQUO",
+     "votes": 28934,
+     "cera": 260,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 3452,
+     "cera": 41,
+     "seats": 0
+    },
+    {
+     "id": "ESCAÑOS EN BLANCO - EB",
+     "votes": 536,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 412,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 353,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 335,
+     "cera": 11,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 5,
+   "name": "Ávila",
+   "seats": 3,
+   "electors": 137119,
+   "electors_cer": 129134,
+   "voters": 103501,
+   "valid": 102079,
+   "null": 1422,
+   "blank": 722,
+   "to_lists": 101357,
+   "seats_official": 3,
+   "electors_cera": 7985,
+   "voters_cera": 483,
+   "valid_cera": 478,
+   "null_cera": 5,
+   "blank_cera": 2,
+   "to_lists_cera": 476,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 32001,
+     "cera": 97,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 26503,
+     "cera": 185,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 19102,
+     "cera": 74,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 14623,
+     "cera": 37,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 7730,
+     "cera": 64,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 673,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "ACTÚA - PACT",
+     "votes": 347,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 169,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 113,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las J",
+     "votes": 96,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 6,
+   "name": "Badajoz",
+   "seats": 6,
+   "electors": 555447,
+   "electors_cer": 543982,
+   "voters": 414940,
+   "valid": 408393,
+   "null": 6547,
+   "blank": 3424,
+   "to_lists": 404969,
+   "seats_official": 6,
+   "electors_cera": 11465,
+   "voters_cera": 838,
+   "valid_cera": 836,
+   "null_cera": 2,
+   "blank_cera": 6,
+   "to_lists_cera": 830,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 157164,
+     "cera": 288,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 83278,
+     "cera": 98,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 75583,
+     "cera": 158,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 44890,
+     "cera": 92,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 38252,
+     "cera": 158,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 2938,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "EXTREMEÑOS PREX CREX - C.Ex-C.R.Ex",
+     "votes": 920,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "ACTÚA - PACT",
+     "votes": 745,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 449,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 442,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "DEFENSA DE LO PÚBLICO - DP",
+     "votes": 308,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 7,
+   "name": "Balears, Illes",
+   "seats": 8,
+   "electors": 801721,
+   "electors_cer": 774116,
+   "voters": 524101,
+   "valid": 518507,
+   "null": 5594,
+   "blank": 4647,
+   "to_lists": 513860,
+   "seats_official": 8,
+   "electors_cera": 27605,
+   "voters_cera": 1108,
+   "valid_cera": 1107,
+   "null_cera": 1,
+   "blank_cera": 1,
+   "to_lists_cera": 1106,
+   "lists": [
+    {
+     "id": "PARTIT SOCIALISTA OBRER ESPANYOL - PSOE",
+     "votes": 136698,
+     "cera": 299,
+     "seats": 3
+    },
+    {
+     "id": "UNIDAS PODEMOS-UNIDES PODEM - PODEMOS-EUIB",
+     "votes": 92477,
+     "cera": 209,
+     "seats": 2
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 90340,
+     "cera": 138,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 87352,
+     "cera": 179,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 58567,
+     "cera": 128,
+     "seats": 1
+    },
+    {
+     "id": "Veus PROGRESSISTES - ARA-MES-ESQUERRA",
+     "votes": 25191,
+     "cera": 74,
+     "seats": 0
+    },
+    {
+     "id": "EL PI - PROPOSTA PER LES ILLES BALEARS - EL PI",
+     "votes": 11692,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 8864,
+     "cera": 40,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1197,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "ACTÚA - PACT",
+     "votes": 796,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 686,
+     "cera": 6,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 8,
+   "name": "Barcelona",
+   "seats": 32,
+   "electors": 4178927,
+   "electors_cer": 3993716,
+   "voters": 3134881,
+   "valid": 3120441,
+   "null": 14440,
+   "blank": 16747,
+   "to_lists": 3103694,
+   "seats_official": 32,
+   "electors_cera": 185211,
+   "voters_cera": 13814,
+   "valid_cera": 13784,
+   "null_cera": 30,
+   "blank_cera": 69,
+   "to_lists_cera": 13715,
+   "lists": [
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE) - PSC",
+     "votes": 769548,
+     "cera": 2732,
+     "seats": 9
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES - ERC-SOBIRANISTES",
+     "votes": 716714,
+     "cera": 3422,
+     "seats": 8
+    },
+    {
+     "id": "EN COMÚ PODEM - GUANYEM EL CANVI - ECP-GUANYEM",
+     "votes": 509016,
+     "cera": 1991,
+     "seats": 6
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 373820,
+     "cera": 1728,
+     "seats": 4
+    },
+    {
+     "id": "JUNTS PER CATALUNYA-JUNTS - JxCAT-JUNTS",
+     "votes": 316904,
+     "cera": 1816,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR/PARTIT POPULAR - PP",
+     "votes": 155935,
+     "cera": 557,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 112019,
+     "cera": 536,
+     "seats": 1
+    },
+    {
+     "id": "POBLE LLIURE - SOM ALTERNATIVA - PIRATES DE CATALU - FRONT REPUB",
+     "votes": 84945,
+     "cera": 583,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT ANIMALISTA CONTRA EL MALTRACTAMENT ANIMAL - PACMA",
+     "votes": 50505,
+     "cera": 216,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 5845,
+     "cera": 73,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT COMUNISTA DEL POBLE DE CATALUNYA - PCPC",
+     "votes": 2555,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA EN POSITIVO - IZQP",
+     "votes": 2213,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA - PCTC",
+     "votes": 1882,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "CONVERGENTS - CNV",
+     "votes": 1793,
+     "cera": 19,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 9,
+   "name": "Burgos",
+   "seats": 4,
+   "electors": 299337,
+   "electors_cer": 281627,
+   "voters": 222580,
+   "valid": 219553,
+   "null": 3027,
+   "blank": 2275,
+   "to_lists": 217278,
+   "seats_official": 4,
+   "electors_cera": 17710,
+   "voters_cera": 1122,
+   "valid_cera": 1118,
+   "null_cera": 4,
+   "blank_cera": 6,
+   "to_lists_cera": 1112,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 64287,
+     "cera": 332,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 53926,
+     "cera": 200,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 43533,
+     "cera": 217,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 27436,
+     "cera": 204,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 24382,
+     "cera": 115,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1981,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 715,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 597,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 421,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 10,
+   "name": "Cáceres",
+   "seats": 4,
+   "electors": 345155,
+   "electors_cer": 329074,
+   "voters": 253058,
+   "valid": 248732,
+   "null": 4326,
+   "blank": 1770,
+   "to_lists": 246962,
+   "seats_official": 4,
+   "electors_cera": 16081,
+   "voters_cera": 917,
+   "valid_cera": 909,
+   "null_cera": 8,
+   "blank_cera": 2,
+   "to_lists_cera": 907,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 93016,
+     "cera": 337,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 57195,
+     "cera": 126,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 42452,
+     "cera": 157,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 25903,
+     "cera": 90,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 24292,
+     "cera": 164,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1724,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "EXTREMEÑOS PREX CREX - C.Ex-C.R.Ex",
+     "votes": 1230,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "ACTÚA - PACT",
+     "votes": 743,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 407,
+     "cera": 5,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 11,
+   "name": "Cádiz",
+   "seats": 9,
+   "electors": 1000037,
+   "electors_cer": 971369,
+   "voters": 675912,
+   "valid": 667562,
+   "null": 8350,
+   "blank": 8206,
+   "to_lists": 659356,
+   "seats_official": 9,
+   "electors_cera": 28668,
+   "voters_cera": 1953,
+   "valid_cera": 1945,
+   "null_cera": 8,
+   "blank_cera": 19,
+   "to_lists_cera": 1926,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 210131,
+     "cera": 478,
+     "seats": 3
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 131567,
+     "cera": 360,
+     "seats": 2
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU LV CA-EQUO",
+     "votes": 110807,
+     "cera": 531,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 99394,
+     "cera": 221,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 87438,
+     "cera": 238,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 11079,
+     "cera": 48,
+     "seats": 0
+    },
+    {
+     "id": "ANDALUCÍA POR SÍ - AxSI",
+     "votes": 4284,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA OBRERO ESPAÑOL - PCOE",
+     "votes": 2224,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1620,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 812,
+     "cera": 5,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 12,
+   "name": "Castellón/Castelló",
+   "seats": 5,
+   "electors": 419714,
+   "electors_cer": 410332,
+   "voters": 317302,
+   "valid": 313393,
+   "null": 3909,
+   "blank": 2301,
+   "to_lists": 311092,
+   "seats_official": 5,
+   "electors_cera": 9382,
+   "voters_cera": 908,
+   "valid_cera": 901,
+   "null_cera": 7,
+   "blank_cera": 4,
+   "to_lists_cera": 897,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 92379,
+     "cera": 304,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 63756,
+     "cera": 84,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 51017,
+     "cera": 120,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-EUPV",
+     "votes": 43656,
+     "cera": 190,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 37551,
+     "cera": 68,
+     "seats": 0
+    },
+    {
+     "id": "COMPROMÍS: BLOC-INICIATIVA-VERDSEQUO - COMPROMÍS 2",
+     "votes": 16713,
+     "cera": 96,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 3381,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DEL PAÍS VALENCIÀ - ERPV",
+     "votes": 859,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "AVANT ADELANTE LOS VERDES - AVANT ADELANTE LOS VERDES",
+     "votes": 586,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 341,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT COMUNISTA DELS POBLES D'ESPANYA - PCPE",
+     "votes": 329,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 302,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las J",
+     "votes": 222,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 13,
+   "name": "Ciudad Real",
+   "seats": 5,
+   "electors": 396510,
+   "electors_cer": 390146,
+   "voters": 298148,
+   "valid": 293907,
+   "null": 4241,
+   "blank": 2464,
+   "to_lists": 291443,
+   "seats_official": 5,
+   "electors_cera": 6364,
+   "voters_cera": 571,
+   "valid_cera": 562,
+   "null_cera": 9,
+   "blank_cera": 0,
+   "to_lists_cera": 562,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 100720,
+     "cera": 196,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 69559,
+     "cera": 55,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 50733,
+     "cera": 109,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 40313,
+     "cera": 57,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 26952,
+     "cera": 122,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 2360,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 529,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEMÓCRATA SOCIAL JUBILADOS EUROPEOS - UNID - PDSJE-UDEC",
+     "votes": 277,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 14,
+   "name": "Córdoba",
+   "seats": 6,
+   "electors": 648790,
+   "electors_cer": 630660,
+   "voters": 480773,
+   "valid": 473716,
+   "null": 7057,
+   "blank": 4755,
+   "to_lists": 468961,
+   "seats_official": 6,
+   "electors_cera": 18130,
+   "voters_cera": 1407,
+   "valid_cera": 1401,
+   "null_cera": 6,
+   "blank_cera": 7,
+   "to_lists_cera": 1394,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 163000,
+     "cera": 432,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 89203,
+     "cera": 158,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 79978,
+     "cera": 232,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU LV CA-EQUO",
+     "votes": 70427,
+     "cera": 369,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 56919,
+     "cera": 149,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 4946,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA OBRERO ESPAÑOL - PCOE",
+     "votes": 1233,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 816,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "ESCAÑOS EN BLANCO - EB",
+     "votes": 788,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 756,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 469,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 426,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 15,
+   "name": "A Coruña",
+   "seats": 8,
+   "electors": 1087856,
+   "electors_cer": 929180,
+   "voters": 686409,
+   "valid": 677342,
+   "null": 9067,
+   "blank": 7901,
+   "to_lists": 669441,
+   "seats_official": 8,
+   "electors_cera": 158676,
+   "voters_cera": 3797,
+   "valid_cera": 3778,
+   "null_cera": 19,
+   "blank_cera": 28,
+   "to_lists_cera": 3750,
+   "lists": [
+    {
+     "id": "PARTIDO DOS SOCIALISTAS DE GALICIA-PARTIDO SOCIALI - PSdeG-PSOE",
+     "votes": 212665,
+     "cera": 1054,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 172799,
+     "cera": 994,
+     "seats": 3
+    },
+    {
+     "id": "EN COMÚN-UNIDAS PODEMOS - PODEMOS-EU-",
+     "votes": 100019,
+     "cera": 520,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 81677,
+     "cera": 409,
+     "seats": 1
+    },
+    {
+     "id": "BLOQUE NACIONALISTA GALEGO - BNG",
+     "votes": 45095,
+     "cera": 197,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 38187,
+     "cera": 243,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 7176,
+     "cera": 183,
+     "seats": 0
+    },
+    {
+     "id": "EN MAREA - EN MAREA",
+     "votes": 6806,
+     "cera": 59,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA OBRERO ESPAÑOL - PCOE",
+     "votes": 1814,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1331,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "COMPROMISO POR GALICIA - CxG",
+     "votes": 1272,
+     "cera": 41,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA - PCTG",
+     "votes": 600,
+     "cera": 10,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 16,
+   "name": "Cuenca",
+   "seats": 3,
+   "electors": 155014,
+   "electors_cer": 151930,
+   "voters": 121127,
+   "valid": 119530,
+   "null": 1597,
+   "blank": 1015,
+   "to_lists": 118515,
+   "seats_official": 3,
+   "electors_cera": 3084,
+   "voters_cera": 207,
+   "valid_cera": 207,
+   "null_cera": 0,
+   "blank_cera": 0,
+   "to_lists_cera": 207,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 42654,
+     "cera": 74,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 31997,
+     "cera": 26,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 16755,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 16467,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 9482,
+     "cera": 43,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 776,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 135,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 109,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 84,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO LIBERTARIO - P-LIB",
+     "votes": 56,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 17,
+   "name": "Girona",
+   "seats": 6,
+   "electors": 522860,
+   "electors_cer": 503143,
+   "voters": 384473,
+   "valid": 382275,
+   "null": 2198,
+   "blank": 1854,
+   "to_lists": 380421,
+   "seats_official": 6,
+   "electors_cera": 19717,
+   "voters_cera": 1660,
+   "valid_cera": 1657,
+   "null_cera": 3,
+   "blank_cera": 1,
+   "to_lists_cera": 1656,
+   "lists": [
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES - ERC-SOBIRANISTES",
+     "votes": 114031,
+     "cera": 484,
+     "seats": 3
+    },
+    {
+     "id": "JUNTS PER CATALUNYA-JUNTS - JxCAT-JUNTS",
+     "votes": 85863,
+     "cera": 360,
+     "seats": 2
+    },
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE) - PSC",
+     "votes": 65422,
+     "cera": 259,
+     "seats": 1
+    },
+    {
+     "id": "EN COMÚ PODEM - GUANYEM EL CANVI - ECP-GUANYEM",
+     "votes": 36947,
+     "cera": 149,
+     "seats": 0
+    },
+    {
+     "id": "CIUTADANS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 34009,
+     "cera": 180,
+     "seats": 0
+    },
+    {
+     "id": "POBLE LLIURE - SOM ALTERNATIVA - PIRATES DE CATALU - FRONT REPUB",
+     "votes": 14434,
+     "cera": 75,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO POPULAR/PARTIT POPULAR - PP",
+     "votes": 12377,
+     "cera": 58,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 10715,
+     "cera": 47,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT ANIMALISTA CONTRA EL MALTRACTAMENT ANIMAL - PACMA",
+     "votes": 5112,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "CONVERGENTS - CNV",
+     "votes": 485,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 433,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT COMUNISTA DEL POBLE DE CATALUNYA - PCPC",
+     "votes": 353,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA EN POSITIVO - IZQP",
+     "votes": 240,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 18,
+   "name": "Granada",
+   "seats": 7,
+   "electors": 752991,
+   "electors_cer": 703501,
+   "voters": 531552,
+   "valid": 523843,
+   "null": 7709,
+   "blank": 3728,
+   "to_lists": 520115,
+   "seats_official": 7,
+   "electors_cera": 49490,
+   "voters_cera": 2584,
+   "valid_cera": 2572,
+   "null_cera": 12,
+   "blank_cera": 10,
+   "to_lists_cera": 2562,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 177478,
+     "cera": 830,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 96588,
+     "cera": 318,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 90935,
+     "cera": 457,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 73914,
+     "cera": 265,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU LV CA-EQUO",
+     "votes": 71466,
+     "cera": 525,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 5804,
+     "cera": 66,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE JUBILADOS POR EL FUTURO. DIGNIDAD Y DEMOCRACIA - \"JF\"",
+     "votes": 876,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "ANDALUCÍA POR SÍ - AxSI",
+     "votes": 779,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 630,
+     "cera": 33,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 624,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 391,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 373,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA ANTICAPITALISTA REVOLUCIONARIA - IZAR",
+     "votes": 257,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 19,
+   "name": "Guadalajara",
+   "seats": 3,
+   "electors": 186507,
+   "electors_cer": 182091,
+   "voters": 144611,
+   "valid": 142707,
+   "null": 1904,
+   "blank": 996,
+   "to_lists": 141711,
+   "seats_official": 3,
+   "electors_cera": 4416,
+   "voters_cera": 390,
+   "valid_cera": 388,
+   "null_cera": 2,
+   "blank_cera": 8,
+   "to_lists_cera": 380,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 42521,
+     "cera": 124,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 28618,
+     "cera": 43,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 26817,
+     "cera": 78,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 23501,
+     "cera": 47,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 17524,
+     "cera": 71,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1816,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 335,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA OBRERO ESPAÑOL - PCOE",
+     "votes": 325,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 254,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 20,
+   "name": "Gipuzkoa",
+   "seats": 6,
+   "electors": 583745,
+   "electors_cer": 556207,
+   "voters": 414600,
+   "valid": 412126,
+   "null": 2474,
+   "blank": 2422,
+   "to_lists": 409704,
+   "seats_official": 6,
+   "electors_cera": 27538,
+   "voters_cera": 2647,
+   "valid_cera": 2609,
+   "null_cera": 38,
+   "blank_cera": 12,
+   "to_lists_cera": 2597,
+   "lists": [
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - EAJ-PNV",
+     "votes": 119668,
+     "cera": 514,
+     "seats": 2
+    },
+    {
+     "id": "EUSKAL HERRIA BILDU - EH Bildu",
+     "votes": 96364,
+     "cera": 462,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) - PSE-EE (PSOE)",
+     "votes": 77720,
+     "cera": 595,
+     "seats": 1
+    },
+    {
+     "id": "ELKARREKIN PODEMOS-UNIDAS PODEMOS - PODEMOS-IU-EQUO BERDEAK",
+     "votes": 71296,
+     "cera": 504,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 20797,
+     "cera": 184,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 11892,
+     "cera": 169,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 6783,
+     "cera": 97,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 3171,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "ESCAÑOS EN BLANCO-AULKI ZURIAK - EB",
+     "votes": 678,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 593,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 429,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "EUSKADIKO LANGILEEN ALDERDI KOMUNISTA/PARTIDO COMUNISTA DE LOS TRABAJADORES DE EUSKADI - ELAK/PCTE",
+     "votes": 313,
+     "cera": 5,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 21,
+   "name": "Huelva",
+   "seats": 5,
+   "electors": 397592,
+   "electors_cer": 390178,
+   "voters": 268999,
+   "valid": 264569,
+   "null": 4430,
+   "blank": 2909,
+   "to_lists": 261660,
+   "seats_official": 5,
+   "electors_cera": 7414,
+   "voters_cera": 476,
+   "valid_cera": 432,
+   "null_cera": 44,
+   "blank_cera": 6,
+   "to_lists_cera": 426,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 97766,
+     "cera": 138,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 44909,
+     "cera": 38,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 44842,
+     "cera": 69,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU LV CA-EQUO",
+     "votes": 34396,
+     "cera": 118,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 33920,
+     "cera": 42,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 3182,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA OBRERO ESPAÑOL - PCOE",
+     "votes": 871,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ANDALUCÍA POR SÍ - AxSI",
+     "votes": 856,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 646,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 272,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 22,
+   "name": "Huesca",
+   "seats": 3,
+   "electors": 172644,
+   "electors_cer": 165153,
+   "voters": 126720,
+   "valid": 125314,
+   "null": 1406,
+   "blank": 1271,
+   "to_lists": 124043,
+   "seats_official": 3,
+   "electors_cera": 7491,
+   "voters_cera": 712,
+   "valid_cera": 709,
+   "null_cera": 3,
+   "blank_cera": 1,
+   "to_lists_cera": 708,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 41354,
+     "cera": 281,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 25149,
+     "cera": 68,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 24568,
+     "cera": 119,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS-ALTOARAGÓN EN COMÚN - PODEMOS-IU-",
+     "votes": 17151,
+     "cera": 149,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 13389,
+     "cera": 49,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1013,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "ESCAÑOS EN BLANCO - EB",
+     "votes": 474,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 284,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 216,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 170,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PUYALON - PYLN",
+     "votes": 148,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FEDERACION DE LOS INDEPENDIENTES DE ARAGON - FIA",
+     "votes": 127,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 23,
+   "name": "Jaén",
+   "seats": 5,
+   "electors": 526911,
+   "electors_cer": 514307,
+   "voters": 392085,
+   "valid": 386916,
+   "null": 5169,
+   "blank": 2524,
+   "to_lists": 384392,
+   "seats_official": 5,
+   "electors_cera": 12604,
+   "voters_cera": 832,
+   "valid_cera": 831,
+   "null_cera": 1,
+   "blank_cera": 4,
+   "to_lists_cera": 827,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 152932,
+     "cera": 252,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 75885,
+     "cera": 110,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 61413,
+     "cera": 155,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 46934,
+     "cera": 78,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU LV CA-EQUO",
+     "votes": 40880,
+     "cera": 198,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 3369,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS INDEPENDIENTES DE LINARES UNIDOS - CILU-LINARES",
+     "votes": 1081,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ANDALUCÍA POR SÍ - AxSI",
+     "votes": 545,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 437,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 401,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 325,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REPUBLICANO INDEPENDIENTE SOLIDARIO ANDALUZ - RISA",
+     "votes": 190,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 24,
+   "name": "León",
+   "seats": 4,
+   "electors": 433575,
+   "electors_cer": 386832,
+   "voters": 295778,
+   "valid": 291600,
+   "null": 4178,
+   "blank": 2899,
+   "to_lists": 288701,
+   "seats_official": 4,
+   "electors_cera": 46743,
+   "voters_cera": 2075,
+   "valid_cera": 2065,
+   "null_cera": 10,
+   "blank_cera": 9,
+   "to_lists_cera": 2056,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 95536,
+     "cera": 702,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 68530,
+     "cera": 392,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 50945,
+     "cera": 332,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 35103,
+     "cera": 309,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 33653,
+     "cera": 207,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 2338,
+     "cera": 45,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REGIONALISTA DEL PAIS LEONES - PREPAL",
+     "votes": 1476,
+     "cera": 35,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 419,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 402,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 299,
+     "cera": 15,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 25,
+   "name": "Lleida",
+   "seats": 4,
+   "electors": 314558,
+   "electors_cer": 297848,
+   "voters": 227046,
+   "valid": 225655,
+   "null": 1391,
+   "blank": 1479,
+   "to_lists": 224176,
+   "seats_official": 4,
+   "electors_cera": 16710,
+   "voters_cera": 1387,
+   "valid_cera": 1380,
+   "null_cera": 7,
+   "blank_cera": 4,
+   "to_lists_cera": 1376,
+   "lists": [
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES - ERC-SOBIRANISTES",
+     "votes": 75760,
+     "cera": 472,
+     "seats": 2
+    },
+    {
+     "id": "JUNTS PER CATALUNYA-JUNTS - JxCAT-JUNTS",
+     "votes": 46781,
+     "cera": 282,
+     "seats": 1
+    },
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE) - PSC",
+     "votes": 37637,
+     "cera": 222,
+     "seats": 1
+    },
+    {
+     "id": "CIUTADANS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 19150,
+     "cera": 128,
+     "seats": 0
+    },
+    {
+     "id": "EN COMÚ PODEM - GUANYEM EL CANVI - ECP-GUANYEM",
+     "votes": 18723,
+     "cera": 120,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT POPULAR-PARTIDO POPULAR - PP",
+     "votes": 11153,
+     "cera": 50,
+     "seats": 0
+    },
+    {
+     "id": "POBLE LLIURE - SOM ALTERNATIVA - PIRATES DE CATALU - FRONT REPUB",
+     "votes": 6194,
+     "cera": 38,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 6005,
+     "cera": 34,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 2089,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT COMUNISTA DEL POBLE DE CATALUNYA - PCPC",
+     "votes": 205,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 204,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA EN POSITIVO - IZQP",
+     "votes": 138,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PER UN MÓN MÉS JUST - PUM+J",
+     "votes": 137,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 26,
+   "name": "La Rioja",
+   "seats": 4,
+   "electors": 249839,
+   "electors_cer": 233625,
+   "voters": 183344,
+   "valid": 180832,
+   "null": 2512,
+   "blank": 1460,
+   "to_lists": 179372,
+   "seats_official": 4,
+   "electors_cera": 16214,
+   "voters_cera": 840,
+   "valid_cera": 837,
+   "null_cera": 3,
+   "blank_cera": 6,
+   "to_lists_cera": 831,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 57307,
+     "cera": 247,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 47947,
+     "cera": 200,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 32181,
+     "cera": 118,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 21331,
+     "cera": 117,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 16255,
+     "cera": 98,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO RIOJANO - PR+",
+     "votes": 2098,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1394,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "ESCAÑOS EN BLANCO - EB",
+     "votes": 385,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 275,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 199,
+     "cera": 5,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 27,
+   "name": "Lugo",
+   "seats": 4,
+   "electors": 345038,
+   "electors_cer": 278286,
+   "voters": 203751,
+   "valid": 199998,
+   "null": 3753,
+   "blank": 2320,
+   "to_lists": 197678,
+   "seats_official": 4,
+   "electors_cera": 66752,
+   "voters_cera": 1567,
+   "valid_cera": 1522,
+   "null_cera": 45,
+   "blank_cera": 34,
+   "to_lists_cera": 1488,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 67191,
+     "cera": 474,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO DOS SOCIALISTAS DE GALICIA-PARTIDO SOCIALI - PSdeG-PSOE",
+     "votes": 66441,
+     "cera": 463,
+     "seats": 2
+    },
+    {
+     "id": "EN COMÚN-UNIDAS PODEMOS - PODEMOS-EU-",
+     "votes": 20282,
+     "cera": 155,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 17812,
+     "cera": 158,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 11450,
+     "cera": 64,
+     "seats": 0
+    },
+    {
+     "id": "BLOQUE NACIONALISTA GALEGO - BNG",
+     "votes": 9658,
+     "cera": 59,
+     "seats": 0
+    },
+    {
+     "id": "EN MAREA - EN MAREA",
+     "votes": 2168,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1602,
+     "cera": 73,
+     "seats": 0
+    },
+    {
+     "id": "COMPROMISO POR GALICIA - CxG",
+     "votes": 391,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 306,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA - PCTG",
+     "votes": 304,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "CONVERXENCIA 21 - C 21",
+     "votes": 73,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 28,
+   "name": "Madrid",
+   "seats": 37,
+   "electors": 5054955,
+   "electors_cer": 4748700,
+   "voters": 3814359,
+   "valid": 3782247,
+   "null": 32112,
+   "blank": 24631,
+   "to_lists": 3757616,
+   "seats_official": 37,
+   "electors_cera": 306255,
+   "voters_cera": 26805,
+   "valid_cera": 26140,
+   "null_cera": 665,
+   "blank_cera": 126,
+   "to_lists_cera": 26014,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 1031534,
+     "cera": 6823,
+     "seats": 11
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 792203,
+     "cera": 5938,
+     "seats": 8
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 705119,
+     "cera": 4308,
+     "seats": 7
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 613911,
+     "cera": 4344,
+     "seats": 6
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 524176,
+     "cera": 3723,
+     "seats": 5
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 50909,
+     "cera": 445,
+     "seats": 0
+    },
+    {
+     "id": "ACTÚA - PACT",
+     "votes": 19208,
+     "cera": 128,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 7512,
+     "cera": 126,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 5221,
+     "cera": 96,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 3456,
+     "cera": 47,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 2329,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 2038,
+     "cera": 13,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 29,
+   "name": "Málaga",
+   "seats": 11,
+   "electors": 1191841,
+   "electors_cer": 1138388,
+   "voters": 826474,
+   "valid": 816868,
+   "null": 9606,
+   "blank": 7288,
+   "to_lists": 809580,
+   "seats_official": 11,
+   "electors_cera": 53453,
+   "voters_cera": 3240,
+   "valid_cera": 3154,
+   "null_cera": 86,
+   "blank_cera": 21,
+   "to_lists_cera": 3133,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 251908,
+     "cera": 943,
+     "seats": 4
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 159316,
+     "cera": 559,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 144562,
+     "cera": 441,
+     "seats": 2
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU LV CA-EQUO",
+     "votes": 118537,
+     "cera": 663,
+     "seats": 2
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 114199,
+     "cera": 357,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 15122,
+     "cera": 75,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1769,
+     "cera": 31,
+     "seats": 0
+    },
+    {
+     "id": "ANDALUCÍA POR SÍ - AxSI",
+     "votes": 1655,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 1046,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 835,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 631,
+     "cera": 7,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 30,
+   "name": "Murcia",
+   "seats": 10,
+   "electors": 1057296,
+   "electors_cer": 1024570,
+   "voters": 777423,
+   "valid": 769084,
+   "null": 8339,
+   "blank": 4771,
+   "to_lists": 764313,
+   "seats_official": 10,
+   "electors_cera": 32726,
+   "voters_cera": 1943,
+   "valid_cera": 1879,
+   "null_cera": 64,
+   "blank_cera": 9,
+   "to_lists_cera": 1870,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 190540,
+     "cera": 561,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 180163,
+     "cera": 274,
+     "seats": 2
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 150289,
+     "cera": 310,
+     "seats": 2
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 143234,
+     "cera": 245,
+     "seats": 2
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 80053,
+     "cera": 368,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 10611,
+     "cera": 49,
+     "seats": 0
+    },
+    {
+     "id": "SOMOS REGIÓN - SOMOS REGIÓ",
+     "votes": 4976,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1406,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA OBRERO ESPAÑOL - PCOE",
+     "votes": 1162,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA EN POSITIVO - IZQP",
+     "votes": 712,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 663,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA PLURAL - DPL",
+     "votes": 504,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 31,
+   "name": "Navarra",
+   "seats": 5,
+   "electors": 511085,
+   "electors_cer": 483721,
+   "voters": 370706,
+   "valid": 366998,
+   "null": 3708,
+   "blank": 3767,
+   "to_lists": 363231,
+   "seats_official": 5,
+   "electors_cera": 27364,
+   "voters_cera": 1543,
+   "valid_cera": 1539,
+   "null_cera": 4,
+   "blank_cera": 7,
+   "to_lists_cera": 1532,
+   "lists": [
+    {
+     "id": "NAVARRA SUMA - NA+",
+     "votes": 107619,
+     "cera": 507,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 94551,
+     "cera": 377,
+     "seats": 2
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO-BATZARRE",
+     "votes": 68393,
+     "cera": 234,
+     "seats": 1
+    },
+    {
+     "id": "EUSKAL HERRIA BILDU - EH Bildu",
+     "votes": 46765,
+     "cera": 119,
+     "seats": 0
+    },
+    {
+     "id": "GEROA BAI - GBAI",
+     "votes": 22309,
+     "cera": 97,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 17771,
+     "cera": 133,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 3325,
+     "cera": 33,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1295,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 1203,
+     "cera": 16,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 32,
+   "name": "Ourense",
+   "seats": 4,
+   "electors": 361188,
+   "electors_cer": 260513,
+   "voters": 194913,
+   "valid": 192523,
+   "null": 2390,
+   "blank": 1804,
+   "to_lists": 190719,
+   "seats_official": 4,
+   "electors_cera": 100675,
+   "voters_cera": 2560,
+   "valid_cera": 2556,
+   "null_cera": 4,
+   "blank_cera": 9,
+   "to_lists_cera": 2547,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 67020,
+     "cera": 893,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO DOS SOCIALISTAS DE GALICIA-PARTIDO SOCIALI - PSdeG-PSOE",
+     "votes": 63304,
+     "cera": 641,
+     "seats": 2
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 20689,
+     "cera": 256,
+     "seats": 0
+    },
+    {
+     "id": "EN COMÚN-UNIDAS PODEMOS - PODEMOS-EU-",
+     "votes": 17213,
+     "cera": 202,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 9984,
+     "cera": 245,
+     "seats": 0
+    },
+    {
+     "id": "BLOQUE NACIONALISTA GALEGO - BNG",
+     "votes": 7548,
+     "cera": 96,
+     "seats": 0
+    },
+    {
+     "id": "EN MAREA - EN MAREA",
+     "votes": 2220,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1576,
+     "cera": 93,
+     "seats": 0
+    },
+    {
+     "id": "VIVIR OURENSE - VOU",
+     "votes": 335,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "COMPROMISO POR GALICIA - CxG",
+     "votes": 272,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 213,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 202,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA - PCTG",
+     "votes": 143,
+     "cera": 7,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 33,
+   "name": "Asturias",
+   "seats": 7,
+   "electors": 974491,
+   "electors_cer": 856759,
+   "voters": 633601,
+   "valid": 626661,
+   "null": 6940,
+   "blank": 6858,
+   "to_lists": 619803,
+   "seats_official": 7,
+   "electors_cera": 117732,
+   "voters_cera": 5156,
+   "valid_cera": 5046,
+   "null_cera": 110,
+   "blank_cera": 89,
+   "to_lists_cera": 4957,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 207586,
+     "cera": 1669,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - FORO - PP-FORO",
+     "votes": 112180,
+     "cera": 839,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS-XUNIES PODEMOS - PODEMOS-IX-EQUO",
+     "votes": 107426,
+     "cera": 796,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 104688,
+     "cera": 824,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 72018,
+     "cera": 564,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 6670,
+     "cera": 116,
+     "seats": 0
+    },
+    {
+     "id": "ACTÚA - PACT",
+     "votes": 4554,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 1359,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1133,
+     "cera": 36,
+     "seats": 0
+    },
+    {
+     "id": "ANDECHA ASTUR - ANDECHA ASTUR",
+     "votes": 932,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 777,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 480,
+     "cera": 15,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 34,
+   "name": "Palencia",
+   "seats": 3,
+   "electors": 141714,
+   "electors_cer": 134399,
+   "voters": 107416,
+   "valid": 106043,
+   "null": 1373,
+   "blank": 1010,
+   "to_lists": 105033,
+   "seats_official": 3,
+   "electors_cera": 7315,
+   "voters_cera": 493,
+   "valid_cera": 488,
+   "null_cera": 5,
+   "blank_cera": 0,
+   "to_lists_cera": 488,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 33209,
+     "cera": 151,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 31332,
+     "cera": 103,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 16843,
+     "cera": 92,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 12407,
+     "cera": 37,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 9787,
+     "cera": 82,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 799,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 265,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 159,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 133,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las J",
+     "votes": 99,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 35,
+   "name": "Las Palmas",
+   "seats": 8,
+   "electors": 868186,
+   "electors_cer": 820412,
+   "voters": 552491,
+   "valid": 545052,
+   "null": 7439,
+   "blank": 4261,
+   "to_lists": 540791,
+   "seats_official": 8,
+   "electors_cera": 47774,
+   "voters_cera": 1093,
+   "valid_cera": 1089,
+   "null_cera": 4,
+   "blank_cera": 6,
+   "to_lists_cera": 1083,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 154342,
+     "cera": 278,
+     "seats": 3
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 91216,
+     "cera": 239,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 88313,
+     "cera": 116,
+     "seats": 2
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 84015,
+     "cera": 183,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 38229,
+     "cera": 117,
+     "seats": 0
+    },
+    {
+     "id": "NUEVA CANARIAS - NCa",
+     "votes": 36225,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "COALICION CANARIA-PARTIDO NACIONALISTA CANARIO - CCa-PNC",
+     "votes": 34853,
+     "cera": 78,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 8669,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1439,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "AHORA CANARIAS: Alternativa Nacionalista Canaria ANC y Unidad del Pueblo - AHORA CANARIAS",
+     "votes": 1263,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 837,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CANARIO - PCPC",
+     "votes": 831,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 559,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 36,
+   "name": "Pontevedra",
+   "seats": 7,
+   "electors": 905041,
+   "electors_cer": 772636,
+   "voters": 584796,
+   "valid": 576187,
+   "null": 8609,
+   "blank": 5257,
+   "to_lists": 570930,
+   "seats_official": 7,
+   "electors_cera": 132405,
+   "voters_cera": 4454,
+   "valid_cera": 4452,
+   "null_cera": 2,
+   "blank_cera": 3,
+   "to_lists_cera": 4449,
+   "lists": [
+    {
+     "id": "PARTIDO DOS SOCIALISTAS DE GALICIA-PARTIDO SOCIALI - PSdeG-PSOE",
+     "votes": 185785,
+     "cera": 1121,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 144290,
+     "cera": 1380,
+     "seats": 2
+    },
+    {
+     "id": "EN COMÚN-UNIDAS PODEMOS - PODEMOS-EU-",
+     "votes": 100547,
+     "cera": 582,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 63867,
+     "cera": 491,
+     "seats": 1
+    },
+    {
+     "id": "BLOQUE NACIONALISTA GALEGO - BNG",
+     "votes": 32132,
+     "cera": 268,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 27426,
+     "cera": 329,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 6859,
+     "cera": 134,
+     "seats": 0
+    },
+    {
+     "id": "EN MAREA - EN MAREA",
+     "votes": 6705,
+     "cera": 71,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1007,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "ESCANOS EN BRANCO - EB",
+     "votes": 886,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "COMPROMISO POR GALICIA - CxG",
+     "votes": 825,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA - PCTG",
+     "votes": 601,
+     "cera": 16,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 37,
+   "name": "Salamanca",
+   "seats": 4,
+   "electors": 306075,
+   "electors_cer": 275609,
+   "voters": 213213,
+   "valid": 210646,
+   "null": 2567,
+   "blank": 1834,
+   "to_lists": 208812,
+   "seats_official": 4,
+   "electors_cera": 30466,
+   "voters_cera": 1624,
+   "valid_cera": 1611,
+   "null_cera": 13,
+   "blank_cera": 6,
+   "to_lists_cera": 1605,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 60154,
+     "cera": 323,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 59331,
+     "cera": 567,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 43580,
+     "cera": 245,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 26631,
+     "cera": 144,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 16575,
+     "cera": 219,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1370,
+     "cera": 43,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 322,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REGIONALISTA DEL PAIS LEONES - PREPAL",
+     "votes": 309,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 275,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 265,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 38,
+   "name": "Santa Cruz de Tenerife",
+   "seats": 7,
+   "electors": 851896,
+   "electors_cer": 752355,
+   "voters": 521882,
+   "valid": 516484,
+   "null": 5398,
+   "blank": 3352,
+   "to_lists": 513132,
+   "seats_official": 7,
+   "electors_cera": 99541,
+   "voters_cera": 1401,
+   "valid_cera": 1397,
+   "null_cera": 4,
+   "blank_cera": 12,
+   "to_lists_cera": 1385,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 141132,
+     "cera": 265,
+     "seats": 2
+    },
+    {
+     "id": "COALICION CANARIA-PARTIDO NACIONALISTA CANARIO - CCa-PNC",
+     "votes": 102811,
+     "cera": 371,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 76491,
+     "cera": 188,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 75695,
+     "cera": 202,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 71667,
+     "cera": 196,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 31385,
+     "cera": 113,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 9157,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "AHORA CANARIAS: Alternativa Nacionalista Canaria ANC y Unidad del Pueblo - AHORA CANARIAS",
+     "votes": 1774,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1212,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CANARIO - PCPC",
+     "votes": 655,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 582,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "FEMINISM8 - F8",
+     "votes": 571,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 39,
+   "name": "Cantabria",
+   "seats": 5,
+   "electors": 501411,
+   "electors_cer": 462906,
+   "voters": 362910,
+   "valid": 359104,
+   "null": 3806,
+   "blank": 2303,
+   "to_lists": 356801,
+   "seats_official": 5,
+   "electors_cera": 38505,
+   "voters_cera": 1853,
+   "valid_cera": 1817,
+   "null_cera": 36,
+   "blank_cera": 8,
+   "to_lists_cera": 1809,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 90534,
+     "cera": 524,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 77902,
+     "cera": 367,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 54361,
+     "cera": 284,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO REGIONALISTA DE CANTABRIA - PRC",
+     "votes": 52266,
+     "cera": 110,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 40139,
+     "cera": 206,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 36784,
+     "cera": 266,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 3049,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "ESCAÑOS EN BLANCO - EB",
+     "votes": 427,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 332,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 286,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 274,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 260,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO LIBERTARIO - P-LIB",
+     "votes": 187,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 40,
+   "name": "Segovia",
+   "seats": 3,
+   "electors": 119616,
+   "electors_cer": 116320,
+   "voters": 93986,
+   "valid": 92508,
+   "null": 1478,
+   "blank": 779,
+   "to_lists": 91729,
+   "seats_official": 3,
+   "electors_cera": 3296,
+   "voters_cera": 321,
+   "valid_cera": 321,
+   "null_cera": 0,
+   "blank_cera": 1,
+   "to_lists_cera": 320,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 26088,
+     "cera": 109,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 24853,
+     "cera": 48,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 18460,
+     "cera": 62,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 11468,
+     "cera": 39,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 8931,
+     "cera": 53,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 611,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "CENTRADOS - centrados",
+     "votes": 459,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ACTÚA - PACT",
+     "votes": 276,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA OBRERO ESPAÑOL - PCOE",
+     "votes": 184,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 183,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 127,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 89,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 41,
+   "name": "Sevilla",
+   "seats": 12,
+   "electors": 1544180,
+   "electors_cer": 1509576,
+   "voters": 1138563,
+   "valid": 1122507,
+   "null": 16056,
+   "blank": 11391,
+   "to_lists": 1111116,
+   "seats_official": 12,
+   "electors_cera": 34604,
+   "voters_cera": 3097,
+   "valid_cera": 3088,
+   "null_cera": 9,
+   "blank_cera": 29,
+   "to_lists_cera": 3059,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 416543,
+     "cera": 844,
+     "seats": 5
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 187243,
+     "cera": 538,
+     "seats": 2
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU LV CA-EQUO",
+     "votes": 179497,
+     "cera": 800,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 162891,
+     "cera": 347,
+     "seats": 2
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 136949,
+     "cera": 400,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 15073,
+     "cera": 63,
+     "seats": 0
+    },
+    {
+     "id": "ACTÚA - PACT",
+     "votes": 3567,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "ANDALUCÍA POR SÍ - AxSI",
+     "votes": 3288,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1592,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 1527,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA OBRERO ESPAÑOL - PCOE",
+     "votes": 1317,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 830,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO ANDALUZ - PCPA",
+     "votes": 799,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 42,
+   "name": "Soria",
+   "seats": 2,
+   "electors": 76861,
+   "electors_cer": 70002,
+   "voters": 52892,
+   "valid": 52077,
+   "null": 815,
+   "blank": 642,
+   "to_lists": 51435,
+   "seats_official": 2,
+   "electors_cera": 6859,
+   "voters_cera": 184,
+   "valid_cera": 183,
+   "null_cera": 1,
+   "blank_cera": 0,
+   "to_lists_cera": 183,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 16513,
+     "cera": 50,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 13887,
+     "cera": 54,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 8501,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 4866,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 4481,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "PLATAFORMA DEL PUEBLO SORIANO - PPSO",
+     "votes": 2663,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 263,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 103,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 81,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 77,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 43,
+   "name": "Tarragona",
+   "seats": 6,
+   "electors": 571800,
+   "electors_cer": 553623,
+   "voters": 420772,
+   "valid": 418192,
+   "null": 2580,
+   "blank": 2202,
+   "to_lists": 415990,
+   "seats_official": 6,
+   "electors_cera": 18177,
+   "voters_cera": 1628,
+   "valid_cera": 1626,
+   "null_cera": 2,
+   "blank_cera": 13,
+   "to_lists_cera": 1613,
+   "lists": [
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA-SOBIRANISTES - ERC-SOBIRANISTES",
+     "votes": 113887,
+     "cera": 422,
+     "seats": 2
+    },
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE) - PSC",
+     "votes": 89650,
+     "cera": 306,
+     "seats": 1
+    },
+    {
+     "id": "CIUTADANS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 52395,
+     "cera": 228,
+     "seats": 1
+    },
+    {
+     "id": "JUNTS PER CATALUNYA-JUNTS - JxCAT-JUNTS",
+     "votes": 51239,
+     "cera": 222,
+     "seats": 1
+    },
+    {
+     "id": "EN COMÚ PODEM - GUANYEM EL CANVI - ECP-GUANYEM",
+     "votes": 50979,
+     "cera": 167,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 21376,
+     "cera": 92,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 20105,
+     "cera": 70,
+     "seats": 0
+    },
+    {
+     "id": "POBLE LLIURE - SOM ALTERNATIVA - PIRATES DE CATALU - FRONT REPUB",
+     "votes": 8234,
+     "cera": 59,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 6189,
+     "cera": 24,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA - PCTC",
+     "votes": 471,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 462,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PER UN MÓN MÉS JUST - PUM+J",
+     "votes": 280,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "CONVERGENTS - CNV",
+     "votes": 263,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT COMUNISTA DEL POBLE DE CATALUNYA - PCPC",
+     "votes": 260,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA EN POSITIVO - IZQP",
+     "votes": 200,
+     "cera": 10,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 44,
+   "name": "Teruel",
+   "seats": 3,
+   "electors": 107734,
+   "electors_cer": 102909,
+   "voters": 79427,
+   "valid": 78083,
+   "null": 1344,
+   "blank": 823,
+   "to_lists": 77260,
+   "seats_official": 3,
+   "electors_cera": 4825,
+   "voters_cera": 276,
+   "valid_cera": 276,
+   "null_cera": 0,
+   "blank_cera": 1,
+   "to_lists_cera": 275,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 25629,
+     "cera": 129,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 18566,
+     "cera": 45,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 15357,
+     "cera": 36,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 8336,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 8224,
+     "cera": 29,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 452,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "ESCAÑOS EN BLANCO - EB",
+     "votes": 272,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 113,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 96,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 74,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PUYALON - PYLN",
+     "votes": 66,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "MUERTE AL SISTEMA - +MAS+",
+     "votes": 47,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "UNIÓN DE TODOS - UDT",
+     "votes": 28,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 45,
+   "name": "Toledo",
+   "seats": 6,
+   "electors": 524326,
+   "electors_cer": 512908,
+   "voters": 402886,
+   "valid": 396910,
+   "null": 5976,
+   "blank": 2483,
+   "to_lists": 394427,
+   "seats_official": 6,
+   "electors_cera": 11418,
+   "voters_cera": 943,
+   "valid_cera": 931,
+   "null_cera": 12,
+   "blank_cera": 9,
+   "to_lists_cera": 922,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 123561,
+     "cera": 294,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 87134,
+     "cera": 133,
+     "seats": 2
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 69678,
+     "cera": 174,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 66927,
+     "cera": 120,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 41934,
+     "cera": 162,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 3931,
+     "cera": 25,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 703,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 559,
+     "cera": 8,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 46,
+   "name": "Valencia/València",
+   "seats": 15,
+   "electors": 1964556,
+   "electors_cer": 1902998,
+   "voters": 1471825,
+   "valid": 1456527,
+   "null": 15298,
+   "blank": 9156,
+   "to_lists": 1447371,
+   "seats_official": 15,
+   "electors_cera": 61558,
+   "voters_cera": 4821,
+   "valid_cera": 4808,
+   "null_cera": 13,
+   "blank_cera": 5,
+   "to_lists_cera": 4803,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 394703,
+     "cera": 1271,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 255868,
+     "cera": 491,
+     "seats": 3
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 254360,
+     "cera": 749,
+     "seats": 3
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-EUPV",
+     "votes": 211527,
+     "cera": 890,
+     "seats": 2
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 170070,
+     "cera": 514,
+     "seats": 2
+    },
+    {
+     "id": "COMPROMÍS: BLOC-INICIATIVA-VERDSEQUO - COMPROMÍS 2",
+     "votes": 126078,
+     "cera": 673,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 20923,
+     "cera": 99,
+     "seats": 0
+    },
+    {
+     "id": "SOM VALENCIANS EN MOVIMENT - UIG-SOM-CUIDES",
+     "votes": 4473,
+     "cera": 34,
+     "seats": 0
+    },
+    {
+     "id": "AVANT ADELANTE LOS VERDES - AVANT ADELANTE LOS VERDES",
+     "votes": 3563,
+     "cera": 39,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DEL PAÍS VALENCIÀ - ERPV",
+     "votes": 2156,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 2108,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 1542,
+     "cera": 13,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 47,
+   "name": "Valladolid",
+   "seats": 5,
+   "electors": 432563,
+   "electors_cer": 418906,
+   "voters": 340286,
+   "valid": 336554,
+   "null": 3732,
+   "blank": 2801,
+   "to_lists": 333753,
+   "seats_official": 5,
+   "electors_cera": 13657,
+   "voters_cera": 1507,
+   "valid_cera": 1499,
+   "null_cera": 8,
+   "blank_cera": 10,
+   "to_lists_cera": 1489,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 97244,
+     "cera": 436,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 78433,
+     "cera": 215,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 67775,
+     "cera": 314,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 45965,
+     "cera": 171,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 39305,
+     "cera": 312,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 2699,
+     "cera": 24,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 545,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "UNIÓN REGIONALISTA DE CASTILLA Y LEÓN - UNIÓN REGIO",
+     "votes": 490,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 473,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 313,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 282,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las J",
+     "votes": 229,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 48,
+   "name": "Bizkaia",
+   "seats": 8,
+   "electors": 949442,
+   "electors_cer": 909882,
+   "voters": 691702,
+   "valid": 686960,
+   "null": 4742,
+   "blank": 4557,
+   "to_lists": 682403,
+   "seats_official": 8,
+   "electors_cera": 39560,
+   "voters_cera": 2279,
+   "valid_cera": 2269,
+   "null_cera": 10,
+   "blank_cera": 57,
+   "to_lists_cera": 2212,
+   "lists": [
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - EAJ-PNV",
+     "votes": 235916,
+     "cera": 592,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) - PSE-EE (PSOE)",
+     "votes": 136547,
+     "cera": 506,
+     "seats": 2
+    },
+    {
+     "id": "ELKARREKIN PODEMOS-UNIDAS PODEMOS - PODEMOS-IU-EQUO BERDEAK",
+     "votes": 121740,
+     "cera": 338,
+     "seats": 2
+    },
+    {
+     "id": "EUSKAL HERRIA BILDU - EH Bildu",
+     "votes": 91771,
+     "cera": 159,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 49859,
+     "cera": 255,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 21392,
+     "cera": 191,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 15839,
+     "cera": 107,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 6187,
+     "cera": 37,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1177,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 844,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE EUSKADI/EUSKADIKO LANGILEEN ALDERDI KOMUNISTA - PCTE/ELAK",
+     "votes": 603,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE ACCIÓN SOLIDARIA EUROPEA - SOLIDARIA",
+     "votes": 528,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 49,
+   "name": "Zamora",
+   "seats": 3,
+   "electors": 169200,
+   "electors_cer": 149022,
+   "voters": 112305,
+   "valid": 110645,
+   "null": 1660,
+   "blank": 1070,
+   "to_lists": 109575,
+   "seats_official": 3,
+   "electors_cera": 20178,
+   "voters_cera": 820,
+   "valid_cera": 815,
+   "null_cera": 5,
+   "blank_cera": 7,
+   "to_lists_cera": 808,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 34628,
+     "cera": 271,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 32750,
+     "cera": 237,
+     "seats": 1
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 18729,
+     "cera": 103,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 12887,
+     "cera": 77,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 9187,
+     "cera": 72,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 585,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REGIONALISTA DEL PAIS LEONES - PREPAL",
+     "votes": 405,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE-PARTIDO CASTELLANO-TIERRA COMUNERA - RECORTES CERO-GV-PCAS-TC",
+     "votes": 147,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 141,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 116,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 50,
+   "name": "Zaragoza",
+   "seats": 7,
+   "electors": 738231,
+   "electors_cer": 714450,
+   "voters": 559859,
+   "valid": 554407,
+   "null": 5452,
+   "blank": 4861,
+   "to_lists": 549546,
+   "seats_official": 7,
+   "electors_cera": 23781,
+   "voters_cera": 2430,
+   "valid_cera": 2420,
+   "null_cera": 10,
+   "blank_cera": 10,
+   "to_lists_cera": 2410,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 173557,
+     "cera": 751,
+     "seats": 3
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 115651,
+     "cera": 527,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 99527,
+     "cera": 323,
+     "seats": 1
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 77555,
+     "cera": 462,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 70663,
+     "cera": 247,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 5469,
+     "cera": 29,
+     "seats": 0
+    },
+    {
+     "id": "ESCAÑOS EN BLANCO - EB",
+     "votes": 2626,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 1428,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 749,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "FEDERACION DE LOS INDEPENDIENTES DE ARAGON - FIA",
+     "votes": 658,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PUYALON - PYLN",
+     "votes": 621,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA - PCTE",
+     "votes": 589,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 453,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 51,
+   "name": "Ceuta",
+   "seats": 1,
+   "electors": 62580,
+   "electors_cer": 59934,
+   "voters": 38450,
+   "valid": 37991,
+   "null": 459,
+   "blank": 324,
+   "to_lists": 37667,
+   "seats_official": 1,
+   "electors_cera": 2646,
+   "voters_cera": 108,
+   "valid_cera": 107,
+   "null_cera": 1,
+   "blank_cera": 2,
+   "to_lists_cera": 105,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 13800,
+     "cera": 34,
+     "seats": 1
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 9092,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 8147,
+     "cera": 24,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 4546,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 1838,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 157,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 87,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 52,
+   "name": "Melilla",
+   "seats": 1,
+   "electors": 59233,
+   "electors_cer": 54129,
+   "voters": 34077,
+   "valid": 33758,
+   "null": 319,
+   "blank": 237,
+   "to_lists": 33521,
+   "seats_official": 1,
+   "electors_cera": 5104,
+   "voters_cera": 9,
+   "valid_cera": 9,
+   "null_cera": 0,
+   "blank_cera": 0,
+   "to_lists_cera": 9,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 8087,
+     "cera": 2,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 6989,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "COALICION POR MELILLA - CpM",
+     "votes": 6857,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "VOX - VOX",
+     "votes": 5807,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA - Cs",
+     "votes": 4351,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAS PODEMOS - PODEMOS-IU-EQUO",
+     "votes": 1292,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "RECORTES CERO-GRUPO VERDE - RECORTES CERO-GV",
+     "votes": 99,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MÁS JUSTO - PUM+J",
+     "votes": 39,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  }
+ ]
+}

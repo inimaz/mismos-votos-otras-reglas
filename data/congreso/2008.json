@@ -1,0 +1,9118 @@
+{
+ "id": "2008",
+ "date": "2008-03-09",
+ "chamber": "congreso",
+ "source": "Ministerio del Interior, datos.gob.es E00003801 (CC BY 4.0)",
+ "parties": {
+  "AGRUPACION CIUDADANA - AGRUCI": {
+   "name": "AGRUPACION CIUDADANA",
+   "siglas": "AGRUCI",
+   "national_seats_official": 0,
+   "family": "other:AGRUCI"
+  },
+  "ALIANZA NACIONAL - A.u.N.": {
+   "name": "ALIANZA NACIONAL",
+   "siglas": "A.u.N.",
+   "national_seats_official": 0,
+   "family": "other:AUN"
+  },
+  "ALIANZA NACIONAL - AN": {
+   "name": "ALIANZA NACIONAL",
+   "siglas": "AN",
+   "national_seats_official": 0,
+   "family": "other:AN"
+  },
+  "ALIANZA NACIONAL - AUN": {
+   "name": "ALIANZA NACIONAL",
+   "siglas": "AUN",
+   "national_seats_official": 0,
+   "family": "other:AUN"
+  },
+  "ALIANZA NACIONAL - AuN": {
+   "name": "ALIANZA NACIONAL",
+   "siglas": "AuN",
+   "national_seats_official": 0,
+   "family": "other:AUN"
+  },
+  "ALIANZA POR BURGOS - AxB": {
+   "name": "ALIANZA POR BURGOS",
+   "siglas": "AxB",
+   "national_seats_official": 0,
+   "family": "other:AXB"
+  },
+  "ALIANÇA BALEAR - ABA": {
+   "name": "ALIANÇA BALEAR",
+   "siglas": "ABA",
+   "national_seats_official": 0,
+   "family": "other:ABA"
+  },
+  "ALTERNATIVA EN BLANCO - ABLA": {
+   "name": "ALTERNATIVA EN BLANCO",
+   "siglas": "ABLA",
+   "national_seats_official": 0,
+   "family": "other:ABLA"
+  },
+  "ALTERNATIVA EN BLANCO - aBla": {
+   "name": "ALTERNATIVA EN BLANCO",
+   "siglas": "aBla",
+   "national_seats_official": 0,
+   "family": "other:ABLA"
+  },
+  "ALTERNATIVA ESPAÑOLA - AES": {
+   "name": "ALTERNATIVA ESPAÑOLA",
+   "siglas": "AES",
+   "national_seats_official": 0,
+   "family": "other:AES"
+  },
+  "ALTERNATIVA MOTOR Y DEPORTE - A.M.D.": {
+   "name": "ALTERNATIVA MOTOR Y DEPORTE",
+   "siglas": "A.M.D.",
+   "national_seats_official": 0,
+   "family": "other:AMD"
+  },
+  "ALTERNATIVA MOTOR Y DEPORTES - A.M.D.": {
+   "name": "ALTERNATIVA MOTOR Y DEPORTES",
+   "siglas": "A.M.D.",
+   "national_seats_official": 0,
+   "family": "other:AMD"
+  },
+  "ALTERNATIVA MOTOR Y DEPORTES - AMD": {
+   "name": "ALTERNATIVA MOTOR Y DEPORTES",
+   "siglas": "AMD",
+   "national_seats_official": 0,
+   "family": "other:AMD"
+  },
+  "ALTERNATIVA NACIONALISTA CANARIA - ANC": {
+   "name": "ALTERNATIVA NACIONALISTA CANARIA",
+   "siglas": "ANC",
+   "national_seats_official": 0,
+   "family": "other:ANC"
+  },
+  "ANDECHA ASTUR - AA": {
+   "name": "ANDECHA ASTUR",
+   "siglas": "AA",
+   "national_seats_official": 0,
+   "family": "other:AA"
+  },
+  "ARALAR - aralar": {
+   "name": "ARALAR",
+   "siglas": "aralar",
+   "national_seats_official": 0,
+   "family": "other:ARALAR"
+  },
+  "ASAMBLEA DE VOTACION ELECTRONICA - AVE": {
+   "name": "ASAMBLEA DE VOTACION ELECTRONICA",
+   "siglas": "AVE",
+   "national_seats_official": 0,
+   "family": "other:AVE"
+  },
+  "BERDEAK-LOS VERDES - B-LV": {
+   "name": "BERDEAK-LOS VERDES",
+   "siglas": "B-LV",
+   "national_seats_official": 0,
+   "family": "other:B-LV"
+  },
+  "BLOC-INICIATIVA-VERDS - BLOC-IDPV-EV-EE": {
+   "name": "BLOC-INICIATIVA-VERDS",
+   "siglas": "BLOC-IDPV-EV-EE",
+   "national_seats_official": 0,
+   "family": "other:BLOC-IDPV-EV-EE"
+  },
+  "BLOC-INICIATIVA-VERDS - BLOC-IdPV-EV-EE": {
+   "name": "BLOC-INICIATIVA-VERDS",
+   "siglas": "BLOC-IdPV-EV-EE",
+   "national_seats_official": 0,
+   "family": "other:BLOC-IDPV-EV-EE"
+  },
+  "BLOQUE NACIONALISTA GALEGO - B.N.G.": {
+   "name": "BLOQUE NACIONALISTA GALEGO",
+   "siglas": "B.N.G.",
+   "national_seats_official": 1,
+   "family": "bng"
+  },
+  "BLOQUE NACIONALISTA GALEGO - BNG": {
+   "name": "BLOQUE NACIONALISTA GALEGO",
+   "siglas": "BNG",
+   "national_seats_official": 1,
+   "family": "bng"
+  },
+  "CENTRO DEMOCRATICO ESPAÑOL - C.D.Es.": {
+   "name": "CENTRO DEMOCRATICO ESPAÑOL",
+   "siglas": "C.D.Es.",
+   "national_seats_official": 0,
+   "family": "other:CDES"
+  },
+  "CENTRO DEMOCRATICO ESPAÑOL - CDEs": {
+   "name": "CENTRO DEMOCRATICO ESPAÑOL",
+   "siglas": "CDEs",
+   "national_seats_official": 0,
+   "family": "other:CDES"
+  },
+  "CENTRO DEMOCRATICO LIBERAL - C.D.L.": {
+   "name": "CENTRO DEMOCRATICO LIBERAL",
+   "siglas": "C.D.L.",
+   "national_seats_official": 0,
+   "family": "other:CDL"
+  },
+  "CENTRO DEMOCRATICO LIBERAL - CDL": {
+   "name": "CENTRO DEMOCRATICO LIBERAL",
+   "siglas": "CDL",
+   "national_seats_official": 0,
+   "family": "other:CDL"
+  },
+  "CENTRO DEMOCRATICO SOCIAL - C.D.S.": {
+   "name": "CENTRO DEMOCRATICO SOCIAL",
+   "siglas": "C.D.S.",
+   "national_seats_official": 0,
+   "family": "other:CDS"
+  },
+  "CENTRO DEMOCRATICO Y SOCIAL - CDS": {
+   "name": "CENTRO DEMOCRATICO Y SOCIAL",
+   "siglas": "CDS",
+   "national_seats_official": 0,
+   "family": "cds"
+  },
+  "CHUNTA ARAGONESISTA - CHA": {
+   "name": "CHUNTA ARAGONESISTA",
+   "siglas": "CHA",
+   "national_seats_official": 0,
+   "family": "cha"
+  },
+  "CIUDADANOS EN BLANCO - CENB": {
+   "name": "CIUDADANOS EN BLANCO",
+   "siglas": "CENB",
+   "national_seats_official": 0,
+   "family": "cs"
+  },
+  "CIUDADANOS EN BLANCO - CenB": {
+   "name": "CIUDADANOS EN BLANCO",
+   "siglas": "CenB",
+   "national_seats_official": 0,
+   "family": "cs"
+  },
+  "CIUDADANOS EN BLANCO - Cenb": {
+   "name": "CIUDADANOS EN BLANCO",
+   "siglas": "Cenb",
+   "national_seats_official": 0,
+   "family": "cs"
+  },
+  "CIUDADANOS PARTIDO DE LA CIUDADANIA - C's": {
+   "name": "CIUDADANOS PARTIDO DE LA CIUDADANIA",
+   "siglas": "C's",
+   "national_seats_official": 0,
+   "family": "cs"
+  },
+  "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's": {
+   "name": "CIUDADANOS-PARTIDO DE LA CIUDADANIA",
+   "siglas": "C's",
+   "national_seats_official": 0,
+   "family": "cs"
+  },
+  "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C,S": {
+   "name": "CIUDADANOS-PARTIDO DE LA CIUDADANIA",
+   "siglas": "C,S",
+   "national_seats_official": 0,
+   "family": "cs"
+  },
+  "CIUTADANS-PARTIDO DE LA CIUDADANIA - C's": {
+   "name": "CIUTADANS-PARTIDO DE LA CIUDADANIA",
+   "siglas": "C's",
+   "national_seats_official": 0,
+   "family": "cs"
+  },
+  "COALICIO TREBALLADORS PER LA DEMOCRACIA - TD": {
+   "name": "COALICIO TREBALLADORS PER LA DEMOCRACIA",
+   "siglas": "TD",
+   "national_seats_official": 0,
+   "family": "other:TD"
+  },
+  "COALICIO VALENCIANA - CVa": {
+   "name": "COALICIO VALENCIANA",
+   "siglas": "CVa",
+   "national_seats_official": 0,
+   "family": "other:CVA"
+  },
+  "COALICION ANDALUCISTA - CA": {
+   "name": "COALICION ANDALUCISTA",
+   "siglas": "CA",
+   "national_seats_official": 0,
+   "family": "pa"
+  },
+  "COALICION CANARIA-PARTIDO NACIONALISTA CANARIO - CC-PNC": {
+   "name": "COALICION CANARIA-PARTIDO NACIONALISTA CANARIO",
+   "siglas": "CC-PNC",
+   "national_seats_official": 2,
+   "family": "cc"
+  },
+  "COALICION CANARIA-PARTIDO NACIONALISTA CANARIO-PARTIDO DE INDEPENDIENTES DE LANZAROTE - CC-PNC-PIL": {
+   "name": "COALICION CANARIA-PARTIDO NACIONALISTA CANARIO-PARTIDO DE INDEPENDIENTES DE LANZAROTE",
+   "siglas": "CC-PNC-PIL",
+   "national_seats_official": 0,
+   "family": "cc"
+  },
+  "COMUNION TRADICIONALISTA CARLISTA - C.T.C.": {
+   "name": "COMUNION TRADICIONALISTA CARLISTA",
+   "siglas": "C.T.C.",
+   "national_seats_official": 0,
+   "family": "other:CTC"
+  },
+  "COMUNION TRADICIONALISTA CARLISTA - CTC": {
+   "name": "COMUNION TRADICIONALISTA CARLISTA",
+   "siglas": "CTC",
+   "national_seats_official": 0,
+   "family": "other:CTC"
+  },
+  "CONVERGENCIA DEMOCRATICA ASTURIANA - CDAS": {
+   "name": "CONVERGENCIA DEMOCRATICA ASTURIANA",
+   "siglas": "CDAS",
+   "national_seats_official": 0,
+   "family": "ciu"
+  },
+  "CONVERGENCIA I UNIO - CIU": {
+   "name": "CONVERGENCIA I UNIO",
+   "siglas": "CIU",
+   "national_seats_official": 1,
+   "family": "ciu"
+  },
+  "CONVERGENCIA I UNIO - CiU": {
+   "name": "CONVERGENCIA I UNIO",
+   "siglas": "CiU",
+   "national_seats_official": 9,
+   "family": "ciu"
+  },
+  "DEMOCRACIA NACIONAL - D.N.": {
+   "name": "DEMOCRACIA NACIONAL",
+   "siglas": "D.N.",
+   "national_seats_official": 0,
+   "family": "other:DN"
+  },
+  "DEMOCRACIA NACIONAL - DN": {
+   "name": "DEMOCRACIA NACIONAL",
+   "siglas": "DN",
+   "national_seats_official": 0,
+   "family": "other:DN"
+  },
+  "EI ESCONS INSUBMISOS-ALTERNATIVA DELS DEMOCRATES DESCONTENTS - Ei": {
+   "name": "EI ESCONS INSUBMISOS-ALTERNATIVA DELS DEMOCRATES DESCONTENTS",
+   "siglas": "Ei",
+   "national_seats_official": 0,
+   "family": "other:EI"
+  },
+  "ELS VERDS - L'ALTERNATIVA ECOLOGISTA - EV-AE": {
+   "name": "ELS VERDS - L'ALTERNATIVA ECOLOGISTA",
+   "siglas": "EV-AE",
+   "national_seats_official": 0,
+   "family": "other:EV-AE"
+  },
+  "ELS VERDS-ALTERNATIVA VERDA - E.V.-A.V.": {
+   "name": "ELS VERDS-ALTERNATIVA VERDA",
+   "siglas": "E.V.-A.V.",
+   "national_seats_official": 0,
+   "family": "other:EV-AV"
+  },
+  "ELS VERDS-LOS VERDES - EV-LV": {
+   "name": "ELS VERDS-LOS VERDES",
+   "siglas": "EV-LV",
+   "national_seats_official": 0,
+   "family": "other:EV-LV"
+  },
+  "ESCONS INSUBMISOS ALTERNATIVA DELS DEMOCRATES DESCONTENTS - EI-ADD": {
+   "name": "ESCONS INSUBMISOS ALTERNATIVA DELS DEMOCRATES DESCONTENTS",
+   "siglas": "EI-ADD",
+   "national_seats_official": 0,
+   "family": "other:EI-ADD"
+  },
+  "ESCONS INSUBMISOS-ALTERNATIVA DELS DEMOCRATES DESCONTENTS - Ei": {
+   "name": "ESCONS INSUBMISOS-ALTERNATIVA DELS DEMOCRATES DESCONTENTS",
+   "siglas": "Ei",
+   "national_seats_official": 0,
+   "family": "other:EI"
+  },
+  "ESPAÑA 2000 - E-2000": {
+   "name": "ESPAÑA 2000",
+   "siglas": "E-2000",
+   "national_seats_official": 0,
+   "family": "other:E-2000"
+  },
+  "ESPAÑA-2000 - E-2000": {
+   "name": "ESPAÑA-2000",
+   "siglas": "E-2000",
+   "national_seats_official": 0,
+   "family": "other:E-2000"
+  },
+  "ESQUERDA UNIDA-IZQUIERDA UNIDA-ALTERNATIVA - EU-IU": {
+   "name": "ESQUERDA UNIDA-IZQUIERDA UNIDA-ALTERNATIVA",
+   "siglas": "EU-IU",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "ESQUERRA REPUBLICANA DE CATALUNYA - ESQUERRA": {
+   "name": "ESQUERRA REPUBLICANA DE CATALUNYA",
+   "siglas": "ESQUERRA",
+   "national_seats_official": 3,
+   "family": "erc"
+  },
+  "ESQUERRA REPUBLICANA DEL PAIS VALENCIA-PAIS VALENCIA SI - ESQUERRA-PV": {
+   "name": "ESQUERRA REPUBLICANA DEL PAIS VALENCIA-PAIS VALENCIA SI",
+   "siglas": "ESQUERRA-PV",
+   "national_seats_official": 0,
+   "family": "erc"
+  },
+  "ESQUERRA REPUBLICANA DEL PAIS VALENCIA-PAIS VALENCIA, SI - ESQUERRA-PV": {
+   "name": "ESQUERRA REPUBLICANA DEL PAIS VALENCIA-PAIS VALENCIA, SI",
+   "siglas": "ESQUERRA-PV",
+   "national_seats_official": 0,
+   "family": "erc"
+  },
+  "ESQUERRA UNIDA - ELS VERDS - EU-EV": {
+   "name": "ESQUERRA UNIDA - ELS VERDS",
+   "siglas": "EU-EV",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "ESQUERRA UNIDA DEL PAIS VALENCIA-IZQUIERDA REPUBLICANA: ESQUERRA UNIDA I REPUBLICANA - EUPV-IR": {
+   "name": "ESQUERRA UNIDA DEL PAIS VALENCIA-IZQUIERDA REPUBLICANA: ESQUERRA UNIDA I REPUBLICANA",
+   "siglas": "EUPV-IR",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "ESQUERRA UNIDA DEL PAIS VALENCIA-IZQUIERDA REPUBLICANA:ESQUERRA UNIDA I REPUBLICANA - EUPV-IR": {
+   "name": "ESQUERRA UNIDA DEL PAIS VALENCIA-IZQUIERDA REPUBLICANA:ESQUERRA UNIDA I REPUBLICANA",
+   "siglas": "EUPV-IR",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "EUSKO ALKARTASUNA - EA": {
+   "name": "EUSKO ALKARTASUNA",
+   "siglas": "EA",
+   "national_seats_official": 0,
+   "family": "ea"
+  },
+  "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - EAJ-PNV": {
+   "name": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
+   "siglas": "EAJ-PNV",
+   "national_seats_official": 6,
+   "family": "pnv"
+  },
+  "EXTREMADURA UNIDA - EXTREMADURA UNIDA": {
+   "name": "EXTREMADURA UNIDA",
+   "siglas": "EXTREMADURA UNIDA",
+   "national_seats_official": 0,
+   "family": "other:EXTREMADURAUNIDA"
+  },
+  "EZKER BATUA-BERDEAK-ALTERNATIVA - EB-B": {
+   "name": "EZKER BATUA-BERDEAK-ALTERNATIVA",
+   "siglas": "EB-B",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE de las JONS": {
+   "name": "FALANGE ESPAÑOLA DE LAS J.O.N.S.",
+   "siglas": "FE de las JONS",
+   "national_seats_official": 0,
+   "family": "other:FEDELASJONS"
+  },
+  "FALANGE AUTENTICA - F.A.": {
+   "name": "FALANGE AUTENTICA",
+   "siglas": "F.A.",
+   "national_seats_official": 0,
+   "family": "other:FA"
+  },
+  "FALANGE AUTENTICA - FA": {
+   "name": "FALANGE AUTENTICA",
+   "siglas": "FA",
+   "national_seats_official": 0,
+   "family": "other:FA"
+  },
+  "FALANGE ESPAÑOLA DE LA JONS - FE de las JONS": {
+   "name": "FALANGE ESPAÑOLA DE LA JONS",
+   "siglas": "FE de las JONS",
+   "national_seats_official": 0,
+   "family": "other:FEDELASJONS"
+  },
+  "FALANGE ESPAÑOLA DE LAS J.O.N.S. - F.E. de las J.O.N.S.": {
+   "name": "FALANGE ESPAÑOLA DE LAS J.O.N.S.",
+   "siglas": "F.E. de las J.O.N.S.",
+   "national_seats_official": 0,
+   "family": "other:FEDELASJONS"
+  },
+  "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS": {
+   "name": "FALANGE ESPAÑOLA DE LAS J.O.N.S.",
+   "siglas": "FE-JONS",
+   "national_seats_official": 0,
+   "family": "other:FE-JONS"
+  },
+  "FALANGE ESPAÑOLA DE LAS JONS - F.E. de las J.O.N.S.": {
+   "name": "FALANGE ESPAÑOLA DE LAS JONS",
+   "siglas": "F.E. de las J.O.N.S.",
+   "national_seats_official": 0,
+   "family": "other:FEDELASJONS"
+  },
+  "FALANGE ESPAÑOLA DE LAS JONS - FE DE LAS JONS": {
+   "name": "FALANGE ESPAÑOLA DE LAS JONS",
+   "siglas": "FE DE LAS JONS",
+   "national_seats_official": 0,
+   "family": "other:FEDELASJONS"
+  },
+  "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS": {
+   "name": "FALANGE ESPAÑOLA DE LAS JONS",
+   "siglas": "FE de las JONS",
+   "national_seats_official": 0,
+   "family": "other:FEDELASJONS"
+  },
+  "FALANGE ESPAÑOLA DE LAS JONS - FE-JONS": {
+   "name": "FALANGE ESPAÑOLA DE LAS JONS",
+   "siglas": "FE-JONS",
+   "national_seats_official": 0,
+   "family": "other:FE-JONS"
+  },
+  "FAMILIA I VIDA - PFiV": {
+   "name": "FAMILIA I VIDA",
+   "siglas": "PFiV",
+   "national_seats_official": 0,
+   "family": "other:PFIV"
+  },
+  "FAMILIA Y VIDA - PFyV": {
+   "name": "FAMILIA Y VIDA",
+   "siglas": "PFyV",
+   "national_seats_official": 0,
+   "family": "other:PFYV"
+  },
+  "FRENTE ESPAÑOL - F.E.": {
+   "name": "FRENTE ESPAÑOL",
+   "siglas": "F.E.",
+   "national_seats_official": 0,
+   "family": "other:FE"
+  },
+  "FRENTE ESPAÑOL - FRENTE": {
+   "name": "FRENTE ESPAÑOL",
+   "siglas": "FRENTE",
+   "national_seats_official": 0,
+   "family": "other:FRENTE"
+  },
+  "GENTES DE EL BIERZO - PB-UB": {
+   "name": "GENTES DE EL BIERZO",
+   "siglas": "PB-UB",
+   "national_seats_official": 0,
+   "family": "other:PB-UB"
+  },
+  "IDENTITAT REGNE DE VALENCIA - IRV": {
+   "name": "IDENTITAT REGNE DE VALENCIA",
+   "siglas": "IRV",
+   "national_seats_official": 0,
+   "family": "other:IRV"
+  },
+  "INDEPENDIENTES POR CUENCA - ixC": {
+   "name": "INDEPENDIENTES POR CUENCA",
+   "siglas": "ixC",
+   "national_seats_official": 0,
+   "family": "other:IXC"
+  },
+  "INICIATIVA CIUDADANA BURGALESA - I.C.Bur": {
+   "name": "INICIATIVA CIUDADANA BURGALESA",
+   "siglas": "I.C.Bur",
+   "national_seats_official": 0,
+   "family": "other:ICBUR"
+  },
+  "INICIATIVA MERINDADES DE CASTILLA - I.M.C.": {
+   "name": "INICIATIVA MERINDADES DE CASTILLA",
+   "siglas": "I.M.C.",
+   "national_seats_official": 0,
+   "family": "other:IMC"
+  },
+  "INICIATIVA PER CATALUNYA VERDS - ESQUERRA UNIDA I ALTERNATIVA - ICV-EUiA": {
+   "name": "INICIATIVA PER CATALUNYA VERDS - ESQUERRA UNIDA I ALTERNATIVA",
+   "siglas": "ICV-EUiA",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "INICIATIVA PER CATALUNYA VERDS-ESQUERRA UNIDA I ALTERNATIVA - ICV-EUiA": {
+   "name": "INICIATIVA PER CATALUNYA VERDS-ESQUERRA UNIDA I ALTERNATIVA",
+   "siglas": "ICV-EUiA",
+   "national_seats_official": 1,
+   "family": "pce_iu"
+  },
+  "IZQUIERDA REPUBLICANA - IR": {
+   "name": "IZQUIERDA REPUBLICANA",
+   "siglas": "IR",
+   "national_seats_official": 0,
+   "family": "other:IR"
+  },
+  "IZQUIERDA REPUBLICANA-PARTIT REPUBLICA D'ESQUERRA - IR-PRE": {
+   "name": "IZQUIERDA REPUBLICANA-PARTIT REPUBLICA D'ESQUERRA",
+   "siglas": "IR-PRE",
+   "national_seats_official": 0,
+   "family": "other:IR-PRE"
+  },
+  "IZQUIERDA UNIDA - BLOQUE POR ASTURIES - LOS VERDES - IU-B.A-LOS VERDES": {
+   "name": "IZQUIERDA UNIDA - BLOQUE POR ASTURIES - LOS VERDES",
+   "siglas": "IU-B.A-LOS VERDES",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "IZQUIERDA UNIDA CANARIA-ALTERNATIVA - IUC": {
+   "name": "IZQUIERDA UNIDA CANARIA-ALTERNATIVA",
+   "siglas": "IUC",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "IZQUIERDA UNIDA COMUNIDAD DE MADRID-ALTERNATIVA - IU-CM.": {
+   "name": "IZQUIERDA UNIDA COMUNIDAD DE MADRID-ALTERNATIVA",
+   "siglas": "IU-CM.",
+   "national_seats_official": 1,
+   "family": "pce_iu"
+  },
+  "IZQUIERDA UNIDA DE CEUTA - I.U.": {
+   "name": "IZQUIERDA UNIDA DE CEUTA",
+   "siglas": "I.U.",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "IZQUIERDA UNIDA DE LA REGION DE MURCIA-ALTERNATIVA - I.U.R.M.": {
+   "name": "IZQUIERDA UNIDA DE LA REGION DE MURCIA-ALTERNATIVA",
+   "siglas": "I.U.R.M.",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "IZQUIERDA UNIDA DE NAVARRA - NAFARROAKO EZKER BATUA - ALTERNATIVA - IUN-NEB": {
+   "name": "IZQUIERDA UNIDA DE NAVARRA - NAFARROAKO EZKER BATUA - ALTERNATIVA",
+   "siglas": "IUN-NEB",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "IZQUIERDA UNIDA LOS VERDES CONVOCATORIA POR ANDALUCIA-ALTERNATIVA - IULV-CA": {
+   "name": "IZQUIERDA UNIDA LOS VERDES CONVOCATORIA POR ANDALUCIA-ALTERNATIVA",
+   "siglas": "IULV-CA",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "IZQUIERDA UNIDA LOS VERDES-CONVOCATORIA POR ANDALUCIA - ALTERNATIVA - IULV-CA": {
+   "name": "IZQUIERDA UNIDA LOS VERDES-CONVOCATORIA POR ANDALUCIA - ALTERNATIVA",
+   "siglas": "IULV-CA",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "IZQUIERDA UNIDA LOS VERDES-CONVOCATORIA POR ANDALUCIA-ALTERNATIVA - IULV-CA": {
+   "name": "IZQUIERDA UNIDA LOS VERDES-CONVOCATORIA POR ANDALUCIA-ALTERNATIVA",
+   "siglas": "IULV-CA",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "IZQUIERDA UNIDA-ALTERNATIVA - I.U.": {
+   "name": "IZQUIERDA UNIDA-ALTERNATIVA",
+   "siglas": "I.U.",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "IZQUIERDA UNIDA-ALTERNATIVA - IU": {
+   "name": "IZQUIERDA UNIDA-ALTERNATIVA",
+   "siglas": "IU",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "LLUITA INTERNACIONALISTA - L.I.(LIT-CI)": {
+   "name": "LLUITA INTERNACIONALISTA",
+   "siglas": "L.I.(LIT-CI)",
+   "national_seats_official": 0,
+   "family": "other:LI(LIT-CI)"
+  },
+  "LLUITA INTERNACIONALISTA - LI-LITCI": {
+   "name": "LLUITA INTERNACIONALISTA",
+   "siglas": "LI-LITCI",
+   "national_seats_official": 0,
+   "family": "other:LI-LITCI"
+  },
+  "LOS VERDES - LOS VERDES": {
+   "name": "LOS VERDES",
+   "siglas": "LOS VERDES",
+   "national_seats_official": 0,
+   "family": "other:LOSVERDES"
+  },
+  "LOS VERDES - VERDES": {
+   "name": "LOS VERDES",
+   "siglas": "VERDES",
+   "national_seats_official": 0,
+   "family": "other:VERDES"
+  },
+  "LOS VERDES - LV": {
+   "name": "LOS VERDES",
+   "siglas": "LV",
+   "national_seats_official": 0,
+   "family": "other:LV"
+  },
+  "LOS VERDES COMUNIDAD DE MADRID-LOS VERDES DE EUROPA - LVCM-LVE": {
+   "name": "LOS VERDES COMUNIDAD DE MADRID-LOS VERDES DE EUROPA",
+   "siglas": "LVCM-LVE",
+   "national_seats_official": 0,
+   "family": "other:LVCM-LVE"
+  },
+  "LOS VERDES DE EUROPA - LOS VERDES DE EUROPA": {
+   "name": "LOS VERDES DE EUROPA",
+   "siglas": "LOS VERDES DE EUROPA",
+   "national_seats_official": 0,
+   "family": "other:LOSVERDESDEEUROPA"
+  },
+  "LOS VERDES DE EUROPA - LVE": {
+   "name": "LOS VERDES DE EUROPA",
+   "siglas": "LVE",
+   "national_seats_official": 0,
+   "family": "other:LVE"
+  },
+  "LOS VERDES DE EXTREMADURA - LV": {
+   "name": "LOS VERDES DE EXTREMADURA",
+   "siglas": "LV",
+   "national_seats_official": 0,
+   "family": "other:LV"
+  },
+  "LOS VERDES-ELS VERDS - LV-EV": {
+   "name": "LOS VERDES-ELS VERDS",
+   "siglas": "LV-EV",
+   "national_seats_official": 0,
+   "family": "other:LV-EV"
+  },
+  "LOS VERDES-GRUPO VERDE - L.V.": {
+   "name": "LOS VERDES-GRUPO VERDE",
+   "siglas": "L.V.",
+   "national_seats_official": 0,
+   "family": "other:LV"
+  },
+  "LOS VERDES-GRUPO VERDE - LV": {
+   "name": "LOS VERDES-GRUPO VERDE",
+   "siglas": "LV",
+   "national_seats_official": 0,
+   "family": "other:LV"
+  },
+  "LOS VERDES-GRUPO VERDE - LV-GV": {
+   "name": "LOS VERDES-GRUPO VERDE",
+   "siglas": "LV-GV",
+   "national_seats_official": 0,
+   "family": "other:LV-GV"
+  },
+  "LUCHA INTERNACIONALISTA - LI-LITCI": {
+   "name": "LUCHA INTERNACIONALISTA",
+   "siglas": "LI-LITCI",
+   "national_seats_official": 0,
+   "family": "other:LI-LITCI"
+  },
+  "MOVIMIENTO FALANGISTA DE ESPAÑA - M.F.E.": {
+   "name": "MOVIMIENTO FALANGISTA DE ESPAÑA",
+   "siglas": "M.F.E.",
+   "national_seats_official": 0,
+   "family": "other:MFE"
+  },
+  "MOVIMIENTO POR LA UNIDAD DEL PUEBLO CANARIO - MUPC": {
+   "name": "MOVIMIENTO POR LA UNIDAD DEL PUEBLO CANARIO",
+   "siglas": "MUPC",
+   "national_seats_official": 0,
+   "family": "other:MUPC"
+  },
+  "NAFARROA BAI - NA-BAI": {
+   "name": "NAFARROA BAI",
+   "siglas": "NA-BAI",
+   "national_seats_official": 1,
+   "family": "nabai"
+  },
+  "NOSALTRES SOM - N som": {
+   "name": "NOSALTRES SOM",
+   "siglas": "N som",
+   "national_seats_official": 0,
+   "family": "other:NSOM"
+  },
+  "NUEVA CANARIAS-CENTRO CANARIO - NC-CCN": {
+   "name": "NUEVA CANARIAS-CENTRO CANARIO",
+   "siglas": "NC-CCN",
+   "national_seats_official": 0,
+   "family": "other:NC-CCN"
+  },
+  "OPCIO NACIONALISTA VALENCIANA - O.N.V.": {
+   "name": "OPCIO NACIONALISTA VALENCIANA",
+   "siglas": "O.N.V.",
+   "national_seats_official": 0,
+   "family": "other:ONV"
+  },
+  "OPCIO NACIONALISTA VALENCIANA - ONV": {
+   "name": "OPCIO NACIONALISTA VALENCIANA",
+   "siglas": "ONV",
+   "national_seats_official": 0,
+   "family": "other:ONV"
+  },
+  "OS VERDES - GRUPO VERDE - OV": {
+   "name": "OS VERDES - GRUPO VERDE",
+   "siglas": "OV",
+   "national_seats_official": 0,
+   "family": "other:OV"
+  },
+  "PARTIDO ALTERNATIVA MOTOR Y DEPORTES - A.M.D.": {
+   "name": "PARTIDO ALTERNATIVA MOTOR Y DEPORTES",
+   "siglas": "A.M.D.",
+   "national_seats_official": 0,
+   "family": "other:AMD"
+  },
+  "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A": {
+   "name": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL",
+   "siglas": "P.A.C.M.A",
+   "national_seats_official": 0,
+   "family": "other:PACMA"
+  },
+  "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.": {
+   "name": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL",
+   "siglas": "P.A.C.M.A.",
+   "national_seats_official": 0,
+   "family": "other:PACMA"
+  },
+  "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA": {
+   "name": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL",
+   "siglas": "PACMA",
+   "national_seats_official": 0,
+   "family": "other:PACMA"
+  },
+  "PARTIDO ARAGONES - PAR": {
+   "name": "PARTIDO ARAGONES",
+   "siglas": "PAR",
+   "national_seats_official": 0,
+   "family": "par"
+  },
+  "PARTIDO CARLISTA - P.C.": {
+   "name": "PARTIDO CARLISTA",
+   "siglas": "P.C.",
+   "national_seats_official": 0,
+   "family": "other:PC"
+  },
+  "PARTIDO CARLISTA - PARTIDO CARLISTA": {
+   "name": "PARTIDO CARLISTA",
+   "siglas": "PARTIDO CARLISTA",
+   "national_seats_official": 0,
+   "family": "other:PARTIDOCARLISTA"
+  },
+  "PARTIDO CARLISTA - PC": {
+   "name": "PARTIDO CARLISTA",
+   "siglas": "PC",
+   "national_seats_official": 0,
+   "family": "other:PC"
+  },
+  "PARTIDO CARLISTA DE EUSKALERRIA-PARTIDO CARLISTA - EKA-PC.": {
+   "name": "PARTIDO CARLISTA DE EUSKALERRIA-PARTIDO CARLISTA",
+   "siglas": "EKA-PC.",
+   "national_seats_official": 0,
+   "family": "other:EKA-PC"
+  },
+  "PARTIDO CARLISTA DE EUSKALHERRIA-EUSKALHERRIKO KARLISTA ALDERDIA - PARTIDO CARLISTA-EKA": {
+   "name": "PARTIDO CARLISTA DE EUSKALHERRIA-EUSKALHERRIKO KARLISTA ALDERDIA",
+   "siglas": "PARTIDO CARLISTA-EKA",
+   "national_seats_official": 0,
+   "family": "other:PARTIDOCARLISTA-EKA"
+  },
+  "PARTIDO CENTRISTA - PCTR": {
+   "name": "PARTIDO CENTRISTA",
+   "siglas": "PCTR",
+   "national_seats_official": 0,
+   "family": "other:PCTR"
+  },
+  "PARTIDO CENTRISTAS - Centristas PCTR": {
+   "name": "PARTIDO CENTRISTAS",
+   "siglas": "Centristas PCTR",
+   "national_seats_official": 0,
+   "family": "other:CENTRISTASPCTR"
+  },
+  "PARTIDO CENTRISTAS - PCTR": {
+   "name": "PARTIDO CENTRISTAS",
+   "siglas": "PCTR",
+   "national_seats_official": 0,
+   "family": "other:PCTR"
+  },
+  "PARTIDO CIUDADANOS UNIDOS DE ARAGON - pCUA": {
+   "name": "PARTIDO CIUDADANOS UNIDOS DE ARAGON",
+   "siglas": "pCUA",
+   "national_seats_official": 0,
+   "family": "other:PCUA"
+  },
+  "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - P.C.P.E.": {
+   "name": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA",
+   "siglas": "P.C.P.E.",
+   "national_seats_official": 0,
+   "family": "other:PCPE"
+  },
+  "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - P.C.P.E.-E.K.": {
+   "name": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA",
+   "siglas": "P.C.P.E.-E.K.",
+   "national_seats_official": 0,
+   "family": "other:PCPE-EK"
+  },
+  "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE": {
+   "name": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA",
+   "siglas": "PCPE",
+   "national_seats_official": 0,
+   "family": "other:PCPE"
+  },
+  "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA-EUSKAL KOMUNISTAK - PCPE - EK": {
+   "name": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA-EUSKAL KOMUNISTAK - PCPE",
+   "siglas": "EK",
+   "national_seats_official": 0,
+   "family": "other:EK"
+  },
+  "PARTIDO COMUNISTA DEL PUEBLO CANARIO - PCPE": {
+   "name": "PARTIDO COMUNISTA DEL PUEBLO CANARIO",
+   "siglas": "PCPE",
+   "national_seats_official": 0,
+   "family": "other:PCPE"
+  },
+  "PARTIDO COMUNISTA DEL PUEBLO CASTELLANO - PCPE": {
+   "name": "PARTIDO COMUNISTA DEL PUEBLO CASTELLANO",
+   "siglas": "PCPE",
+   "national_seats_official": 0,
+   "family": "other:PCPE"
+  },
+  "PARTIDO COMUNISTA DEL PUEBLO CASTELLANO-PCPE - PCPE": {
+   "name": "PARTIDO COMUNISTA DEL PUEBLO CASTELLANO-PCPE",
+   "siglas": "PCPE",
+   "national_seats_official": 0,
+   "family": "other:PCPE"
+  },
+  "PARTIDO COMUNISTA DEL PUEBLO DE CATALUNYA - PCPC": {
+   "name": "PARTIDO COMUNISTA DEL PUEBLO DE CATALUNYA",
+   "siglas": "PCPC",
+   "national_seats_official": 0,
+   "family": "other:PCPC"
+  },
+  "PARTIDO COMUNISTA DEL PUEBLO DE CATALUÑA - PCPC": {
+   "name": "PARTIDO COMUNISTA DEL PUEBLO DE CATALUÑA",
+   "siglas": "PCPC",
+   "national_seats_official": 0,
+   "family": "other:PCPC"
+  },
+  "PARTIDO COMUNISTA DO POBO GALEGO - PCPG": {
+   "name": "PARTIDO COMUNISTA DO POBO GALEGO",
+   "siglas": "PCPG",
+   "national_seats_official": 0,
+   "family": "other:PCPG"
+  },
+  "PARTIDO COMUNISTA DO POVO GALEGO - P.C.P.G.": {
+   "name": "PARTIDO COMUNISTA DO POVO GALEGO",
+   "siglas": "P.C.P.G.",
+   "national_seats_official": 0,
+   "family": "other:PCPG"
+  },
+  "PARTIDO COMUNISTA PUEBLOS DE ESPAÑA - PCPE": {
+   "name": "PARTIDO COMUNISTA PUEBLOS DE ESPAÑA",
+   "siglas": "PCPE",
+   "national_seats_official": 0,
+   "family": "other:PCPE"
+  },
+  "PARTIDO DE ALIANZA IBEROAMERICANA EUROPEA - PAIE": {
+   "name": "PARTIDO DE ALIANZA IBEROAMERICANA EUROPEA",
+   "siglas": "PAIE",
+   "national_seats_official": 0,
+   "family": "other:PAIE"
+  },
+  "PARTIDO DE ALMERIA - PdeAL": {
+   "name": "PARTIDO DE ALMERIA",
+   "siglas": "PdeAL",
+   "national_seats_official": 0,
+   "family": "other:PDEAL"
+  },
+  "PARTIDO DE LAS LIBERTADES CIVILES - PLCI": {
+   "name": "PARTIDO DE LAS LIBERTADES CIVILES",
+   "siglas": "PLCI",
+   "national_seats_official": 0,
+   "family": "other:PLCI"
+  },
+  "PARTIDO DE LOS NO-FUMADORES - PNF (NO-FUMADORES)": {
+   "name": "PARTIDO DE LOS NO-FUMADORES",
+   "siglas": "PNF (NO-FUMADORES)",
+   "national_seats_official": 0,
+   "family": "other:PNF(NO-FUMADORES)"
+  },
+  "PARTIDO DE LOS PENSIONISTAS EN ACCION - PDLPEA": {
+   "name": "PARTIDO DE LOS PENSIONISTAS EN ACCION",
+   "siglas": "PDLPEA",
+   "national_seats_official": 0,
+   "family": "other:PDLPEA"
+  },
+  "PARTIDO DOS SOCIALISTAS DE GALICIA-PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSdeG-PSOE": {
+   "name": "PARTIDO DOS SOCIALISTAS DE GALICIA-PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+   "siglas": "PSdeG-PSOE",
+   "national_seats_official": 8,
+   "family": "psoe"
+  },
+  "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE - PSdeG-PSOE": {
+   "name": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+   "siglas": "PSdeG-PSOE",
+   "national_seats_official": 2,
+   "family": "psoe"
+  },
+  "PARTIDO FAMILIA Y VIDA - PFyV": {
+   "name": "PARTIDO FAMILIA Y VIDA",
+   "siglas": "PFyV",
+   "national_seats_official": 0,
+   "family": "other:PFYV"
+  },
+  "PARTIDO HUMANISTA - P.H.": {
+   "name": "PARTIDO HUMANISTA",
+   "siglas": "P.H.",
+   "national_seats_official": 0,
+   "family": "other:PH"
+  },
+  "PARTIDO HUMANISTA - PH": {
+   "name": "PARTIDO HUMANISTA",
+   "siglas": "PH",
+   "national_seats_official": 0,
+   "family": "other:PH"
+  },
+  "PARTIDO IZQUIERDA REPUBLICANA-PARTIT REPUBLICA D'ESQUERRA - IR-PRE": {
+   "name": "PARTIDO IZQUIERDA REPUBLICANA-PARTIT REPUBLICA D'ESQUERRA",
+   "siglas": "IR-PRE",
+   "national_seats_official": 0,
+   "family": "other:IR-PRE"
+  },
+  "PARTIDO LIBERAL DEL EMPLEO Y LA VIVIENDA ESTATAL - P.L.E.V.E.": {
+   "name": "PARTIDO LIBERAL DEL EMPLEO Y LA VIVIENDA ESTATAL",
+   "siglas": "P.L.E.V.E.",
+   "national_seats_official": 0,
+   "family": "other:PLEVE"
+  },
+  "PARTIDO LIBERTADES CIVILES - PLCI": {
+   "name": "PARTIDO LIBERTADES CIVILES",
+   "siglas": "PLCI",
+   "national_seats_official": 0,
+   "family": "other:PLCI"
+  },
+  "PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA - P.O.S.I.": {
+   "name": "PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA",
+   "siglas": "P.O.S.I.",
+   "national_seats_official": 0,
+   "family": "other:POSI"
+  },
+  "PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA - POSI": {
+   "name": "PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA",
+   "siglas": "POSI",
+   "national_seats_official": 0,
+   "family": "other:POSI"
+  },
+  "PARTIDO POLITICO ARALAR - aralar": {
+   "name": "PARTIDO POLITICO ARALAR",
+   "siglas": "aralar",
+   "national_seats_official": 0,
+   "family": "other:ARALAR"
+  },
+  "PARTIDO POPULAR - P.P.": {
+   "name": "PARTIDO POPULAR",
+   "siglas": "P.P.",
+   "national_seats_official": 59,
+   "family": "pp"
+  },
+  "PARTIDO POPULAR - PP": {
+   "name": "PARTIDO POPULAR",
+   "siglas": "PP",
+   "national_seats_official": 77,
+   "family": "pp"
+  },
+  "PARTIDO POPULAR/PARTIT POPULAR - PP": {
+   "name": "PARTIDO POPULAR/PARTIT POPULAR",
+   "siglas": "PP",
+   "national_seats_official": 10,
+   "family": "pp"
+  },
+  "PARTIDO POR UN MUNDO MAS JUSTO - PUM+J": {
+   "name": "PARTIDO POR UN MUNDO MAS JUSTO",
+   "siglas": "PUM+J",
+   "national_seats_official": 0,
+   "family": "other:PUM+J"
+  },
+  "PARTIDO POSITIVISTA CRISTIANO - PPCr": {
+   "name": "PARTIDO POSITIVISTA CRISTIANO",
+   "siglas": "PPCr",
+   "national_seats_official": 0,
+   "family": "other:PPCR"
+  },
+  "PARTIDO REGIONALISTA DE GUADALAJARA - P.R.GU.": {
+   "name": "PARTIDO REGIONALISTA DE GUADALAJARA",
+   "siglas": "P.R.GU.",
+   "national_seats_official": 0,
+   "family": "other:PRGU"
+  },
+  "PARTIDO REGIONALISTA DEL PAIS LEONES - PREPAL": {
+   "name": "PARTIDO REGIONALISTA DEL PAIS LEONES",
+   "siglas": "PREPAL",
+   "national_seats_official": 0,
+   "family": "other:PREPAL"
+  },
+  "PARTIDO RIOJANO - PARTIDO RIOJANO": {
+   "name": "PARTIDO RIOJANO",
+   "siglas": "PARTIDO RIOJANO",
+   "national_seats_official": 0,
+   "family": "other:PARTIDORIOJANO"
+  },
+  "PARTIDO SOCIAL DEMOCRATA - P.S.D.": {
+   "name": "PARTIDO SOCIAL DEMOCRATA",
+   "siglas": "P.S.D.",
+   "national_seats_official": 0,
+   "family": "other:PSD"
+  },
+  "PARTIDO SOCIAL DEMOCRATA - PSD": {
+   "name": "PARTIDO SOCIAL DEMOCRATA",
+   "siglas": "PSD",
+   "national_seats_official": 0,
+   "family": "other:PSD"
+  },
+  "PARTIDO SOCIAL DEMOCRATA-FEDERACION DE LOS INDEPENDIENTES DE ARAGON - PSD-FIA": {
+   "name": "PARTIDO SOCIAL DEMOCRATA-FEDERACION DE LOS INDEPENDIENTES DE ARAGON",
+   "siglas": "PSD-FIA",
+   "national_seats_official": 0,
+   "family": "other:PSD-FIA"
+  },
+  "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA - PSE-EE (PSOE)": {
+   "name": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA",
+   "siglas": "PSE-EE (PSOE)",
+   "national_seats_official": 2,
+   "family": "psoe"
+  },
+  "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) - PSE-EE (PSOE)": {
+   "name": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+   "siglas": "PSE-EE (PSOE)",
+   "national_seats_official": 7,
+   "family": "psoe"
+  },
+  "PARTIDO SOCIALISTA OBRERO ESPAÑOL - P.S.O.E.": {
+   "name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+   "siglas": "P.S.O.E.",
+   "national_seats_official": 30,
+   "family": "psoe"
+  },
+  "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE": {
+   "name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+   "siglas": "PSOE",
+   "national_seats_official": 86,
+   "family": "psoe"
+  },
+  "PARTIDO SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA - PSOE-A": {
+   "name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA",
+   "siglas": "PSOE-A",
+   "national_seats_official": 9,
+   "family": "psoe"
+  },
+  "PARTIDO SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIN": {
+   "name": "PARTIDO SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA",
+   "siglas": "SAIN",
+   "national_seats_official": 0,
+   "family": "other:SAIN"
+  },
+  "PARTIDO UNIONISTA ESTADO DE ESPAÑA - P.U.E.D.E.": {
+   "name": "PARTIDO UNIONISTA ESTADO DE ESPAÑA",
+   "siglas": "P.U.E.D.E.",
+   "national_seats_official": 0,
+   "family": "other:PUEDE"
+  },
+  "PARTIDO UNIONISTA ESTADO DE ESPAÑA - PUEDE": {
+   "name": "PARTIDO UNIONISTA ESTADO DE ESPAÑA",
+   "siglas": "PUEDE",
+   "national_seats_official": 0,
+   "family": "other:PUEDE"
+  },
+  "PARTIT ANTITAURI CONTRA EL MALTRACTAMENT ANIMAL - P.A.C.M.A.": {
+   "name": "PARTIT ANTITAURI CONTRA EL MALTRACTAMENT ANIMAL",
+   "siglas": "P.A.C.M.A.",
+   "national_seats_official": 0,
+   "family": "other:PACMA"
+  },
+  "PARTIT ANTITAURI CONTRA EL MALTRACTAMENT ANIMAL - PACMA": {
+   "name": "PARTIT ANTITAURI CONTRA EL MALTRACTAMENT ANIMAL",
+   "siglas": "PACMA",
+   "national_seats_official": 0,
+   "family": "other:PACMA"
+  },
+  "PARTIT CARLI DE CATALUNYA - P. C. de C.": {
+   "name": "PARTIT CARLI DE CATALUNYA",
+   "siglas": "P. C. de C.",
+   "national_seats_official": 0,
+   "family": "other:PCDEC"
+  },
+  "PARTIT CARLI DE CATALUNYA - PCaC": {
+   "name": "PARTIT CARLI DE CATALUNYA",
+   "siglas": "PCaC",
+   "national_seats_official": 0,
+   "family": "other:PCAC"
+  },
+  "PARTIT COMUNISTA DEL POBLE DE CATALUNYA - P.C.P.C.": {
+   "name": "PARTIT COMUNISTA DEL POBLE DE CATALUNYA",
+   "siglas": "P.C.P.C.",
+   "national_seats_official": 0,
+   "family": "other:PCPC"
+  },
+  "PARTIT COMUNISTA DELS POBLES D'ESPANYA - PCPE": {
+   "name": "PARTIT COMUNISTA DELS POBLES D'ESPANYA",
+   "siglas": "PCPE",
+   "national_seats_official": 0,
+   "family": "other:PCPE"
+  },
+  "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC (PSC-PSOE)": {
+   "name": "PARTIT DELS SOCIALISTES DE CATALUNYA",
+   "siglas": "PSC (PSC-PSOE)",
+   "national_seats_official": 2,
+   "family": "psoe"
+  },
+  "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE": {
+   "name": "PARTIT DELS SOCIALISTES DE CATALUNYA",
+   "siglas": "PSC-PSOE",
+   "national_seats_official": 23,
+   "family": "psoe"
+  },
+  "PARTIT FAMILIA I VIDA - PFiV": {
+   "name": "PARTIT FAMILIA I VIDA",
+   "siglas": "PFiV",
+   "national_seats_official": 0,
+   "family": "other:PFIV"
+  },
+  "PARTIT HUMANISTA - P.H.": {
+   "name": "PARTIT HUMANISTA",
+   "siglas": "P.H.",
+   "national_seats_official": 0,
+   "family": "other:PH"
+  },
+  "PARTIT HUMANISTA - PH": {
+   "name": "PARTIT HUMANISTA",
+   "siglas": "PH",
+   "national_seats_official": 0,
+   "family": "other:PH"
+  },
+  "PARTIT HUMANISTA DE CATALUNYA - PH": {
+   "name": "PARTIT HUMANISTA DE CATALUNYA",
+   "siglas": "PH",
+   "national_seats_official": 0,
+   "family": "other:PH"
+  },
+  "PARTIT ILLENC DE SES ILLES BALEARS - PIIB": {
+   "name": "PARTIT ILLENC DE SES ILLES BALEARS",
+   "siglas": "PIIB",
+   "national_seats_official": 0,
+   "family": "other:PIIB"
+  },
+  "PARTIT OBRER SOCIALISTA INTERNACIONALISTA - P.O.S.I.": {
+   "name": "PARTIT OBRER SOCIALISTA INTERNACIONALISTA",
+   "siglas": "P.O.S.I.",
+   "national_seats_official": 0,
+   "family": "other:POSI"
+  },
+  "PARTIT OBRER SOCIALISTA INTERNACIONALISTA - POSI": {
+   "name": "PARTIT OBRER SOCIALISTA INTERNACIONALISTA",
+   "siglas": "POSI",
+   "national_seats_official": 0,
+   "family": "other:POSI"
+  },
+  "PARTIT PER CATALUNYA - PxCat": {
+   "name": "PARTIT PER CATALUNYA",
+   "siglas": "PxCat",
+   "national_seats_official": 0,
+   "family": "other:PXCAT"
+  },
+  "PARTIT POPULAR/PARTIDO POPULAR - P.P.": {
+   "name": "PARTIT POPULAR/PARTIDO POPULAR",
+   "siglas": "P.P.",
+   "national_seats_official": 6,
+   "family": "pp"
+  },
+  "PARTIT REPUBLICA CATALA - RC": {
+   "name": "PARTIT REPUBLICA CATALA",
+   "siglas": "RC",
+   "national_seats_official": 0,
+   "family": "other:RC"
+  },
+  "PER LA REPUBLICA VALENCIANA - PLRV": {
+   "name": "PER LA REPUBLICA VALENCIANA",
+   "siglas": "PLRV",
+   "national_seats_official": 0,
+   "family": "other:PLRV"
+  },
+  "PER LA REPUBLICA VALENCIANA - plRV": {
+   "name": "PER LA REPUBLICA VALENCIANA",
+   "siglas": "plRV",
+   "national_seats_official": 0,
+   "family": "other:PLRV"
+  },
+  "POR UN MUNDO MAS JUSTO - PUM+J": {
+   "name": "POR UN MUNDO MAS JUSTO",
+   "siglas": "PUM+J",
+   "national_seats_official": 0,
+   "family": "other:PUM+J"
+  },
+  "REPRESENTACION CANNABICA NAVARRA - RCN-NOK": {
+   "name": "REPRESENTACION CANNABICA NAVARRA",
+   "siglas": "RCN-NOK",
+   "national_seats_official": 0,
+   "family": "other:RCN-NOK"
+  },
+  "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIN": {
+   "name": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA",
+   "siglas": "SAIN",
+   "national_seats_official": 0,
+   "family": "other:SAIN"
+  },
+  "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIn": {
+   "name": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA",
+   "siglas": "SAIn",
+   "national_seats_official": 0,
+   "family": "other:SAIN"
+  },
+  "TIERRA COMUNERA - TC": {
+   "name": "TIERRA COMUNERA",
+   "siglas": "TC",
+   "national_seats_official": 0,
+   "family": "other:TC"
+  },
+  "UNIDA - UNIDA": {
+   "name": "UNIDA",
+   "siglas": "UNIDA",
+   "national_seats_official": 0,
+   "family": "other:UNIDA"
+  },
+  "UNIDAD CASTELLANA - Ud. Ca.": {
+   "name": "UNIDAD CASTELLANA",
+   "siglas": "Ud. Ca.",
+   "national_seats_official": 0,
+   "family": "other:UDCA"
+  },
+  "UNIDAD DEL PUEBLO - UNIDAD DEL PUEBLO": {
+   "name": "UNIDAD DEL PUEBLO",
+   "siglas": "UNIDAD DEL PUEBLO",
+   "national_seats_official": 0,
+   "family": "other:UNIDADDELPUEBLO"
+  },
+  "UNIDAD REGIONALISTA DE CASTILLA Y LEON - U.R.C.L.": {
+   "name": "UNIDAD REGIONALISTA DE CASTILLA Y LEON",
+   "siglas": "U.R.C.L.",
+   "national_seats_official": 0,
+   "family": "other:URCL"
+  },
+  "UNION CENTRISTA LIBERAL - UCL": {
+   "name": "UNION CENTRISTA LIBERAL",
+   "siglas": "UCL",
+   "national_seats_official": 0,
+   "family": "other:UCL"
+  },
+  "UNION CIUDADANA PROGRESISTAS INDEPENDIENTES DE CANARIAS - UCPIC": {
+   "name": "UNION CIUDADANA PROGRESISTAS INDEPENDIENTES DE CANARIAS",
+   "siglas": "UCPIC",
+   "national_seats_official": 0,
+   "family": "other:UCPIC"
+  },
+  "UNION DEL PUEBLO LEONES - UPL": {
+   "name": "UNION DEL PUEBLO LEONES",
+   "siglas": "UPL",
+   "national_seats_official": 0,
+   "family": "other:UPL"
+  },
+  "UNION DEL PUEBLO NAVARRO EN COALICION CON EL PARTIDO POPULAR - UPN-PP": {
+   "name": "UNION DEL PUEBLO NAVARRO EN COALICION CON EL PARTIDO POPULAR",
+   "siglas": "UPN-PP",
+   "national_seats_official": 2,
+   "family": "pp"
+  },
+  "UNION POR LEGANES - ULEG": {
+   "name": "UNION POR LEGANES",
+   "siglas": "ULEG",
+   "national_seats_official": 0,
+   "family": "other:ULEG"
+  },
+  "UNION PROGRESO Y DEMOCRACIA - UPD": {
+   "name": "UNION PROGRESO Y DEMOCRACIA",
+   "siglas": "UPD",
+   "national_seats_official": 0,
+   "family": "upyd"
+  },
+  "UNION PROGRESO Y DEMOCRACIA - UPyD": {
+   "name": "UNION PROGRESO Y DEMOCRACIA",
+   "siglas": "UPyD",
+   "national_seats_official": 1,
+   "family": "upyd"
+  },
+  "UNION, PROGRESO Y DEMOCRACIA - UPyD": {
+   "name": "UNION, PROGRESO Y DEMOCRACIA",
+   "siglas": "UPyD",
+   "national_seats_official": 0,
+   "family": "other:UPYD"
+  },
+  "UNITAT PER LES ILLES - UNITAT PER LES ILLES": {
+   "name": "UNITAT PER LES ILLES",
+   "siglas": "UNITAT PER LES ILLES",
+   "national_seats_official": 0,
+   "family": "other:UNITATPERLESILLES"
+  },
+  "FRENTE ESPAÑOL - F.E": {
+   "name": "FRENTE ESPAÑOL",
+   "siglas": "F.E",
+   "national_seats_official": 0,
+   "family": "other:FE"
+  },
+  "CIUDADANOS EN BLANCO - CNB": {
+   "name": "CIUDADANOS EN BLANCO",
+   "siglas": "CNB",
+   "national_seats_official": 0,
+   "family": "cs"
+  },
+  "LLUITA INTERNACIONALISTA - (LI(LIT-CI))": {
+   "name": "LLUITA INTERNACIONALISTA",
+   "siglas": "(LI(LIT-CI))",
+   "national_seats_official": 0,
+   "family": "other:(LI(LIT-CI))"
+  },
+  "ESQUERRA REPUBLICANA DE CATALUNYA - esquerra": {
+   "name": "ESQUERRA REPUBLICANA DE CATALUNYA",
+   "siglas": "esquerra",
+   "national_seats_official": 0,
+   "family": "erc"
+  }
+ },
+ "provinces": [
+  {
+   "code": 1,
+   "name": "Araba/Álava",
+   "seats": 4,
+   "electors": 247930,
+   "electors_cer": 244550,
+   "voters": 172644,
+   "valid": 170589,
+   "null": 2055,
+   "blank": 2588,
+   "to_lists": 168001,
+   "seats_official": 4,
+   "electors_cera": 3380,
+   "voters_cera": 716,
+   "valid_cera": 711,
+   "null_cera": 5,
+   "blank_cera": 4,
+   "to_lists_cera": 707,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA - PSE-EE (PSOE)",
+     "votes": 69479,
+     "cera": 300,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 45276,
+     "cera": 195,
+     "seats": 1
+    },
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - EAJ-PNV",
+     "votes": 31983,
+     "cera": 139,
+     "seats": 1
+    },
+    {
+     "id": "EZKER BATUA-BERDEAK-ALTERNATIVA - EB-B",
+     "votes": 7120,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "EUSKO ALKARTASUNA - EA",
+     "votes": 5311,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "ARALAR - aralar",
+     "votes": 2917,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 2019,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "BERDEAK-LOS VERDES - B-LV",
+     "votes": 1080,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A",
+     "votes": 805,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 662,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA - POSI",
+     "votes": 327,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - P.C.P.E.-E.K.",
+     "votes": 254,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA MOTOR Y DEPORTES - A.M.D.",
+     "votes": 215,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 161,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 159,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 63,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA DE EUSKALHERRIA-EUSKALHERRIKO KARLISTA ALDERDIA - PARTIDO CARLISTA-EKA",
+     "votes": 58,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 57,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 29,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 26,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 2,
+   "name": "Albacete",
+   "seats": 4,
+   "electors": 303228,
+   "electors_cer": 298329,
+   "voters": 241550,
+   "valid": 239809,
+   "null": 1741,
+   "blank": 2717,
+   "to_lists": 237092,
+   "seats_official": 4,
+   "electors_cera": 4899,
+   "voters_cera": 1522,
+   "valid_cera": 1513,
+   "null_cera": 9,
+   "blank_cera": 10,
+   "to_lists_cera": 1503,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 113609,
+     "cera": 292,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 109682,
+     "cera": 1099,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - IU",
+     "votes": 8104,
+     "cera": 33,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPD",
+     "votes": 3078,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 443,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 377,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 372,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - Cenb",
+     "votes": 327,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 153,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 151,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LA JONS - FE de las JONS",
+     "votes": 137,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 130,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 120,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 117,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 114,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "TIERRA COMUNERA - TC",
+     "votes": 79,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 51,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 48,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 3,
+   "name": "Alicante/Alacant",
+   "seats": 12,
+   "electors": 1194069,
+   "electors_cer": 1175582,
+   "voters": 940191,
+   "valid": 934313,
+   "null": 5878,
+   "blank": 7535,
+   "to_lists": 926778,
+   "seats_official": 12,
+   "electors_cera": 18487,
+   "voters_cera": 5539,
+   "valid_cera": 5461,
+   "null_cera": 78,
+   "blank_cera": 63,
+   "to_lists_cera": 5398,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 489831,
+     "cera": 1498,
+     "seats": 7
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 384156,
+     "cera": 3417,
+     "seats": 5
+    },
+    {
+     "id": "ESQUERRA UNIDA DEL PAIS VALENCIA-IZQUIERDA REPUBLICANA: ESQUERRA UNIDA I REPUBLICANA - EUPV-IR",
+     "votes": 21087,
+     "cera": 116,
+     "seats": 0
+    },
+    {
+     "id": "BLOC-INICIATIVA-VERDS - BLOC-IDPV-EV-EE",
+     "votes": 6711,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 6614,
+     "cera": 46,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-ELS VERDS - LV-EV",
+     "votes": 3205,
+     "cera": 75,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 2263,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DEL PAIS VALENCIA-PAIS VALENCIA SI - ESQUERRA-PV",
+     "votes": 1923,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "REPRESENTACION CANNABICA NAVARRA - RCN-NOK",
+     "votes": 1837,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT ANTITAURI CONTRA EL MALTRACTAMENT ANIMAL - P.A.C.M.A.",
+     "votes": 1412,
+     "cera": 41,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 1308,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 933,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 708,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 685,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 601,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CenB",
+     "votes": 594,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 586,
+     "cera": 25,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO LIBERAL - C.D.L.",
+     "votes": 347,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "COALICIO VALENCIANA - CVa",
+     "votes": 305,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 305,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 281,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "FAMILIA Y VIDA - PFyV",
+     "votes": 265,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "OPCIO NACIONALISTA VALENCIANA - O.N.V.",
+     "votes": 230,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CENTRISTAS - PCTR",
+     "votes": 164,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 148,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PER LA REPUBLICA VALENCIANA - plRV",
+     "votes": 140,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 139,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 4,
+   "name": "Almería",
+   "seats": 6,
+   "electors": 449915,
+   "electors_cer": 427308,
+   "voters": 327332,
+   "valid": 325846,
+   "null": 1486,
+   "blank": 2528,
+   "to_lists": 323318,
+   "seats_official": 6,
+   "electors_cera": 22607,
+   "voters_cera": 7830,
+   "valid_cera": 7782,
+   "null_cera": 48,
+   "blank_cera": 38,
+   "to_lists_cera": 7744,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 162531,
+     "cera": 1165,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 136887,
+     "cera": 5756,
+     "seats": 3
+    },
+    {
+     "id": "IZQUIERDA UNIDA LOS VERDES-CONVOCATORIA POR ANDALUCIA - ALTERNATIVA - IULV-CA",
+     "votes": 8755,
+     "cera": 93,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE ALMERIA - PdeAL",
+     "votes": 8451,
+     "cera": 118,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1820,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ANDALUCISTA - CA",
+     "votes": 1772,
+     "cera": 43,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - VERDES",
+     "votes": 840,
+     "cera": 56,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 436,
+     "cera": 153,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 354,
+     "cera": 85,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 290,
+     "cera": 39,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 211,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 188,
+     "cera": 45,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - F.E. de las J.O.N.S.",
+     "votes": 159,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 126,
+     "cera": 34,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO Y SOCIAL - CDS",
+     "votes": 114,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 105,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 102,
+     "cera": 36,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 91,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 44,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 42,
+     "cera": 6,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 5,
+   "name": "Ávila",
+   "seats": 3,
+   "electors": 143967,
+   "electors_cer": 138645,
+   "voters": 115806,
+   "valid": 114835,
+   "null": 971,
+   "blank": 1156,
+   "to_lists": 113679,
+   "seats_official": 3,
+   "electors_cera": 5322,
+   "voters_cera": 2049,
+   "valid_cera": 2022,
+   "null_cera": 27,
+   "blank_cera": 3,
+   "to_lists_cera": 2019,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 67274,
+     "cera": 527,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 40249,
+     "cera": 1355,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - I.U.",
+     "votes": 2987,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1628,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "TIERRA COMUNERA - TC",
+     "votes": 194,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 134,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 126,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - VERDES",
+     "votes": 125,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 110,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 97,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 94,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 86,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CENB",
+     "votes": 77,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE de las JONS",
+     "votes": 76,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CASTELLANO - PCPE",
+     "votes": 74,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 69,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO ESPAÑOL - CDEs",
+     "votes": 52,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 52,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 50,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA MOTOR Y DEPORTES - AMD",
+     "votes": 37,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 32,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 24,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - FRENTE",
+     "votes": 14,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COMUNION TRADICIONALISTA CARLISTA - CTC",
+     "votes": 9,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 9,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 6,
+   "name": "Badajoz",
+   "seats": 6,
+   "electors": 547436,
+   "electors_cer": 538956,
+   "voters": 430258,
+   "valid": 427515,
+   "null": 2743,
+   "blank": 3595,
+   "to_lists": 423920,
+   "seats_official": 6,
+   "electors_cera": 8480,
+   "voters_cera": 2150,
+   "valid_cera": 2140,
+   "null_cera": 10,
+   "blank_cera": 10,
+   "to_lists_cera": 2130,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - P.S.O.E.",
+     "votes": 223749,
+     "cera": 1480,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 178634,
+     "cera": 448,
+     "seats": 3
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - IU",
+     "votes": 13197,
+     "cera": 57,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 3293,
+     "cera": 33,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - LV",
+     "votes": 1240,
+     "cera": 39,
+     "seats": 0
+    },
+    {
+     "id": "EXTREMADURA UNIDA - EXTREMADURA UNIDA",
+     "votes": 1029,
+     "cera": 37,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 732,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 473,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - P.C.P.E.",
+     "votes": 420,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 226,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CENB",
+     "votes": 197,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 184,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 157,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 106,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 104,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 91,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA-2000 - E-2000",
+     "votes": 88,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 7,
+   "name": "Balears, Illes",
+   "seats": 8,
+   "electors": 706938,
+   "electors_cer": 695900,
+   "voters": 477662,
+   "valid": 473583,
+   "null": 4079,
+   "blank": 6026,
+   "to_lists": 467557,
+   "seats_official": 8,
+   "electors_cera": 11038,
+   "voters_cera": 3121,
+   "valid_cera": 3092,
+   "null_cera": 29,
+   "blank_cera": 8,
+   "to_lists_cera": 3084,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 209451,
+     "cera": 1807,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 208246,
+     "cera": 968,
+     "seats": 4
+    },
+    {
+     "id": "UNITAT PER LES ILLES - UNITAT PER LES ILLES",
+     "votes": 25454,
+     "cera": 54,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA UNIDA - ELS VERDS - EU-EV",
+     "votes": 13447,
+     "cera": 71,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 3107,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 2098,
+     "cera": 33,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 1173,
+     "cera": 41,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CenB",
+     "votes": 1010,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 723,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 425,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - P.C.P.E.",
+     "votes": 415,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT ILLENC DE SES ILLES BALEARS - PIIB",
+     "votes": 360,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - F.E. de las J.O.N.S.",
+     "votes": 334,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 284,
+     "cera": 24,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 250,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 206,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "COALICIO TREBALLADORS PER LA DEMOCRACIA - TD",
+     "votes": 159,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 158,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALIANÇA BALEAR - ABA",
+     "votes": 145,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 112,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 8,
+   "name": "Barcelona",
+   "seats": 31,
+   "electors": 3980181,
+   "electors_cer": 3893229,
+   "voters": 2812062,
+   "valid": 2799228,
+   "null": 12834,
+   "blank": 42672,
+   "to_lists": 2756556,
+   "seats_official": 31,
+   "electors_cera": 86952,
+   "voters_cera": 24014,
+   "valid_cera": 23789,
+   "null_cera": 225,
+   "blank_cera": 106,
+   "to_lists_cera": 23683,
+   "lists": [
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 1309171,
+     "cera": 11884,
+     "seats": 16
+    },
+    {
+     "id": "CONVERGENCIA I UNIO - CiU",
+     "votes": 547993,
+     "cera": 3700,
+     "seats": 6
+    },
+    {
+     "id": "PARTIT POPULAR/PARTIDO POPULAR - P.P.",
+     "votes": 470677,
+     "cera": 3929,
+     "seats": 6
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA - ESQUERRA",
+     "votes": 184558,
+     "cera": 1315,
+     "seats": 2
+    },
+    {
+     "id": "INICIATIVA PER CATALUNYA VERDS-ESQUERRA UNIDA I ALTERNATIVA - ICV-EUiA",
+     "votes": 155674,
+     "cera": 775,
+     "seats": 1
+    },
+    {
+     "id": "CIUTADANS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 24220,
+     "cera": 117,
+     "seats": 0
+    },
+    {
+     "id": "ELS VERDS - L'ALTERNATIVA ECOLOGISTA - EV-AE",
+     "votes": 12561,
+     "cera": 321,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 8153,
+     "cera": 325,
+     "seats": 0
+    },
+    {
+     "id": "ELS VERDS-LOS VERDES - EV-LV",
+     "votes": 7324,
+     "cera": 128,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 5179,
+     "cera": 100,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT REPUBLICA CATALA - RC",
+     "votes": 4250,
+     "cera": 129,
+     "seats": 0
+    },
+    {
+     "id": "EI ESCONS INSUBMISOS-ALTERNATIVA DELS DEMOCRATES DESCONTENTS - Ei",
+     "votes": 3733,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO DE CATALUNYA - PCPC",
+     "votes": 3100,
+     "cera": 82,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LOS PENSIONISTAS EN ACCION - PDLPEA",
+     "votes": 3050,
+     "cera": 110,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CENB",
+     "votes": 2851,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 1525,
+     "cera": 101,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT OBRER SOCIALISTA INTERNACIONALISTA - P.O.S.I.",
+     "votes": 1486,
+     "cera": 164,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA-PARTIT REPUBLICA D'ESQUERRA - IR-PRE",
+     "votes": 1387,
+     "cera": 42,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 1326,
+     "cera": 62,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT FAMILIA I VIDA - PFiV",
+     "votes": 1279,
+     "cera": 95,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE de las JONS",
+     "votes": 1102,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA MOTOR Y DEPORTES - AMD",
+     "votes": 1079,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT PER CATALUNYA - PxCat",
+     "votes": 823,
+     "cera": 46,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT HUMANISTA DE CATALUNYA - PH",
+     "votes": 627,
+     "cera": 74,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LAS LIBERTADES CIVILES - PLCI",
+     "votes": 594,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 527,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 524,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 509,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - A.u.N.",
+     "votes": 359,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "LLUITA INTERNACIONALISTA - L.I.(LIT-CI)",
+     "votes": 321,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT CARLI DE CATALUNYA - P. C. de C.",
+     "votes": 301,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIn",
+     "votes": 293,
+     "cera": 24,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 9,
+   "name": "Burgos",
+   "seats": 4,
+   "electors": 302302,
+   "electors_cer": 292101,
+   "voters": 234130,
+   "valid": 232851,
+   "null": 1279,
+   "blank": 3236,
+   "to_lists": 229615,
+   "seats_official": 4,
+   "electors_cera": 10201,
+   "voters_cera": 3589,
+   "valid_cera": 3558,
+   "null_cera": 31,
+   "blank_cera": 13,
+   "to_lists_cera": 3545,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 117613,
+     "cera": 1372,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 94202,
+     "cera": 1797,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - IU",
+     "votes": 6735,
+     "cera": 64,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 4922,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "TIERRA COMUNERA - TC",
+     "votes": 1790,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 774,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 467,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 444,
+     "cera": 60,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 332,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - P.S.D.",
+     "votes": 281,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - Cenb",
+     "votes": 261,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 242,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIn",
+     "votes": 223,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "INICIATIVA MERINDADES DE CASTILLA - I.M.C.",
+     "votes": 202,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CASTELLANO-PCPE - PCPE",
+     "votes": 170,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 127,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA POR BURGOS - AxB",
+     "votes": 123,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 117,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "INICIATIVA CIUDADANA BURGALESA - I.C.Bur",
+     "votes": 109,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - FA",
+     "votes": 106,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 99,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "AGRUPACION CIUDADANA - AGRUCI",
+     "votes": 79,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 58,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 51,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 45,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PC",
+     "votes": 43,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 10,
+   "name": "Cáceres",
+   "seats": 4,
+   "electors": 349247,
+   "electors_cer": 337563,
+   "voters": 274065,
+   "valid": 271965,
+   "null": 2100,
+   "blank": 2245,
+   "to_lists": 269720,
+   "seats_official": 4,
+   "electors_cera": 11684,
+   "voters_cera": 3768,
+   "valid_cera": 3729,
+   "null_cera": 39,
+   "blank_cera": 48,
+   "to_lists_cera": 3681,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 142003,
+     "cera": 2516,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 113819,
+     "cera": 731,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - IU",
+     "votes": 7409,
+     "cera": 59,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 2073,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "EXTREMADURA UNIDA - EXTREMADURA UNIDA",
+     "votes": 1317,
+     "cera": 143,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EXTREMADURA - LV",
+     "votes": 911,
+     "cera": 80,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 427,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 371,
+     "cera": 52,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 233,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - Cenb",
+     "votes": 225,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 215,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 188,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 100,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 97,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "FAMILIA Y VIDA - PFyV",
+     "votes": 82,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 78,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 67,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AUN",
+     "votes": 51,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 28,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "COMUNION TRADICIONALISTA CARLISTA - C.T.C.",
+     "votes": 26,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 11,
+   "name": "Cádiz",
+   "seats": 9,
+   "electors": 960033,
+   "electors_cer": 942159,
+   "voters": 647448,
+   "valid": 643308,
+   "null": 4140,
+   "blank": 6639,
+   "to_lists": 636669,
+   "seats_official": 9,
+   "electors_cera": 17874,
+   "voters_cera": 4236,
+   "valid_cera": 4204,
+   "null_cera": 32,
+   "blank_cera": 10,
+   "to_lists_cera": 4194,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 328822,
+     "cera": 2689,
+     "seats": 5
+    },
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 245830,
+     "cera": 986,
+     "seats": 4
+    },
+    {
+     "id": "IZQUIERDA UNIDA LOS VERDES-CONVOCATORIA POR ANDALUCIA - ALTERNATIVA - IULV-CA",
+     "votes": 30958,
+     "cera": 120,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ANDALUCISTA - CA",
+     "votes": 16058,
+     "cera": 50,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 5572,
+     "cera": 33,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - VERDES",
+     "votes": 2531,
+     "cera": 65,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1547,
+     "cera": 77,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 1085,
+     "cera": 59,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 795,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 629,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 558,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 389,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "FAMILIA Y VIDA - PFyV",
+     "votes": 374,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 368,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 343,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO POSITIVISTA CRISTIANO - PPCr",
+     "votes": 300,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE DE LAS JONS",
+     "votes": 291,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 219,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 12,
+   "name": "Castellón/Castelló",
+   "seats": 5,
+   "electors": 411081,
+   "electors_cer": 406520,
+   "voters": 319958,
+   "valid": 317596,
+   "null": 2362,
+   "blank": 3416,
+   "to_lists": 314180,
+   "seats_official": 5,
+   "electors_cera": 4561,
+   "voters_cera": 1374,
+   "valid_cera": 1367,
+   "null_cera": 7,
+   "blank_cera": 4,
+   "to_lists_cera": 1363,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 155549,
+     "cera": 376,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 140304,
+     "cera": 846,
+     "seats": 2
+    },
+    {
+     "id": "ESQUERRA UNIDA DEL PAIS VALENCIA-IZQUIERDA REPUBLICANA: ESQUERRA UNIDA I REPUBLICANA - EUPV-IR",
+     "votes": 6635,
+     "cera": 36,
+     "seats": 0
+    },
+    {
+     "id": "BLOC-INICIATIVA-VERDS - BLOC-IdPV-EV-EE",
+     "votes": 3223,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1790,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DEL PAIS VALENCIA-PAIS VALENCIA, SI - ESQUERRA-PV",
+     "votes": 1082,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 1054,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ELS VERDS-LOS VERDES - EV-LV",
+     "votes": 750,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 553,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 544,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 426,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 294,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 229,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "COALICIO VALENCIANA - CVa",
+     "votes": 213,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 209,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT COMUNISTA DELS POBLES D'ESPANYA - PCPE",
+     "votes": 203,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE-JONS",
+     "votes": 196,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "OPCIO NACIONALISTA VALENCIANA - O.N.V.",
+     "votes": 183,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 124,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA - POSI",
+     "votes": 93,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 78,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PER LA REPUBLICA VALENCIANA - PLRV",
+     "votes": 76,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 72,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 72,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "COMUNION TRADICIONALISTA CARLISTA - C.T.C.",
+     "votes": 70,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IDENTITAT REGNE DE VALENCIA - IRV",
+     "votes": 62,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 60,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CENTRISTAS - PCTR",
+     "votes": 36,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 13,
+   "name": "Ciudad Real",
+   "seats": 5,
+   "electors": 398343,
+   "electors_cer": 394376,
+   "voters": 312853,
+   "valid": 310525,
+   "null": 2328,
+   "blank": 3243,
+   "to_lists": 307282,
+   "seats_official": 5,
+   "electors_cera": 3967,
+   "voters_cera": 1189,
+   "valid_cera": 1186,
+   "null_cera": 3,
+   "blank_cera": 12,
+   "to_lists_cera": 1174,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 148363,
+     "cera": 330,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 145225,
+     "cera": 745,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - I.U.",
+     "votes": 8137,
+     "cera": 36,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 2546,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 784,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 353,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 295,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 249,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - Cenb",
+     "votes": 238,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD CASTELLANA - Ud. Ca.",
+     "votes": 198,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 183,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 145,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 118,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "TIERRA COMUNERA - TC",
+     "votes": 113,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 83,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 80,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 56,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 54,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 43,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COMUNION TRADICIONALISTA CARLISTA - C.T.C.",
+     "votes": 19,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 14,
+   "name": "Córdoba",
+   "seats": 6,
+   "electors": 643313,
+   "electors_cer": 630103,
+   "voters": 487681,
+   "valid": 484711,
+   "null": 2970,
+   "blank": 5460,
+   "to_lists": 479251,
+   "seats_official": 6,
+   "electors_cera": 13210,
+   "voters_cera": 3682,
+   "valid_cera": 3648,
+   "null_cera": 34,
+   "blank_cera": 9,
+   "to_lists_cera": 3639,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 246470,
+     "cera": 2511,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 182307,
+     "cera": 677,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA LOS VERDES CONVOCATORIA POR ANDALUCIA-ALTERNATIVA - IULV-CA",
+     "votes": 34131,
+     "cera": 219,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ANDALUCISTA - CA",
+     "votes": 7972,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 2797,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - LOS VERDES",
+     "votes": 1229,
+     "cera": 54,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 815,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 591,
+     "cera": 37,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 517,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 418,
+     "cera": 29,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 371,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 356,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIn",
+     "votes": 321,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 259,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 219,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 207,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 194,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 77,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 15,
+   "name": "A Coruña",
+   "seats": 8,
+   "electors": 1068433,
+   "electors_cer": 952999,
+   "voters": 747463,
+   "valid": 742231,
+   "null": 5232,
+   "blank": 8783,
+   "to_lists": 733448,
+   "seats_official": 8,
+   "electors_cera": 115434,
+   "voters_cera": 41989,
+   "valid_cera": 41484,
+   "null_cera": 505,
+   "blank_cera": 25,
+   "to_lists_cera": 41459,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 316688,
+     "cera": 13326,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO DOS SOCIALISTAS DE GALICIA-PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSdeG-PSOE",
+     "votes": 304398,
+     "cera": 25012,
+     "seats": 3
+    },
+    {
+     "id": "BLOQUE NACIONALISTA GALEGO - B.N.G.",
+     "votes": 88830,
+     "cera": 1223,
+     "seats": 1
+    },
+    {
+     "id": "ESQUERDA UNIDA-IZQUIERDA UNIDA-ALTERNATIVA - EU-IU",
+     "votes": 11669,
+     "cera": 295,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 4468,
+     "cera": 118,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 1800,
+     "cera": 225,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1410,
+     "cera": 510,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - P.S.D.",
+     "votes": 1060,
+     "cera": 179,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 773,
+     "cera": 174,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 496,
+     "cera": 53,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 381,
+     "cera": 112,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE de las JONS",
+     "votes": 341,
+     "cera": 45,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 288,
+     "cera": 41,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 288,
+     "cera": 76,
+     "seats": 0
+    },
+    {
+     "id": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIn",
+     "votes": 287,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "ASAMBLEA DE VOTACION ELECTRONICA - AVE",
+     "votes": 144,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 127,
+     "cera": 25,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 16,
+   "name": "Cuenca",
+   "seats": 3,
+   "electors": 164387,
+   "electors_cer": 162189,
+   "voters": 134004,
+   "valid": 132989,
+   "null": 1015,
+   "blank": 1259,
+   "to_lists": 131730,
+   "seats_official": 3,
+   "electors_cera": 2198,
+   "voters_cera": 626,
+   "valid_cera": 625,
+   "null_cera": 1,
+   "blank_cera": 4,
+   "to_lists_cera": 621,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 66282,
+     "cera": 154,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 60108,
+     "cera": 397,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - I.U.",
+     "votes": 3168,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1011,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 313,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 123,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "INDEPENDIENTES POR CUENCA - ixC",
+     "votes": 100,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - Cenb",
+     "votes": 95,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 86,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "TIERRA COMUNERA - TC",
+     "votes": 83,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE DE LAS JONS",
+     "votes": 60,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 60,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 58,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 41,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 38,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 29,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 28,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - FA",
+     "votes": 25,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 22,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 17,
+   "name": "Girona",
+   "seats": 6,
+   "electors": 489572,
+   "electors_cer": 481381,
+   "voters": 336617,
+   "valid": 333881,
+   "null": 2736,
+   "blank": 5714,
+   "to_lists": 328167,
+   "seats_official": 6,
+   "electors_cera": 8191,
+   "voters_cera": 2454,
+   "valid_cera": 2433,
+   "null_cera": 21,
+   "blank_cera": 8,
+   "to_lists_cera": 2425,
+   "lists": [
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 131994,
+     "cera": 1105,
+     "seats": 3
+    },
+    {
+     "id": "CONVERGENCIA I UNIO - CiU",
+     "votes": 90836,
+     "cera": 432,
+     "seats": 2
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA - ESQUERRA",
+     "votes": 44030,
+     "cera": 165,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 40722,
+     "cera": 343,
+     "seats": 0
+    },
+    {
+     "id": "INICIATIVA PER CATALUNYA VERDS-ESQUERRA UNIDA I ALTERNATIVA - ICV-EUiA",
+     "votes": 10727,
+     "cera": 67,
+     "seats": 0
+    },
+    {
+     "id": "ELS VERDS-ALTERNATIVA VERDA - E.V.-A.V.",
+     "votes": 2028,
+     "cera": 52,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT REPUBLICA CATALA - RC",
+     "votes": 1141,
+     "cera": 34,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 937,
+     "cera": 33,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 924,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA - P.O.S.I.",
+     "votes": 923,
+     "cera": 53,
+     "seats": 0
+    },
+    {
+     "id": "ESCONS INSUBMISOS-ALTERNATIVA DELS DEMOCRATES DESCONTENTS - Ei",
+     "votes": 617,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA-PARTIT REPUBLICA D'ESQUERRA - IR-PRE",
+     "votes": 569,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CNB",
+     "votes": 438,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT COMUNISTA DEL POBLE DE CATALUNYA - P.C.P.C.",
+     "votes": 417,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 376,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT PER CATALUNYA - PxCat",
+     "votes": 231,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 201,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE de las JONS",
+     "votes": 188,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "FAMILIA I VIDA - PFiV",
+     "votes": 146,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 144,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "LLUITA INTERNACIONALISTA - (LI(LIT-CI))",
+     "votes": 123,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT HUMANISTA - PH",
+     "votes": 110,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 75,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 57,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - F.E.",
+     "votes": 57,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT CARLI DE CATALUNYA - P. C. de C.",
+     "votes": 54,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LAS LIBERTADES CIVILES - PLCI",
+     "votes": 52,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - A.u.N.",
+     "votes": 50,
+     "cera": 6,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 18,
+   "name": "Granada",
+   "seats": 7,
+   "electors": 717387,
+   "electors_cer": 688435,
+   "voters": 533089,
+   "valid": 530323,
+   "null": 2766,
+   "blank": 4600,
+   "to_lists": 525723,
+   "seats_official": 7,
+   "electors_cera": 28952,
+   "voters_cera": 9628,
+   "valid_cera": 9619,
+   "null_cera": 9,
+   "blank_cera": 6,
+   "to_lists_cera": 9613,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - P.S.O.E.",
+     "votes": 264974,
+     "cera": 6928,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 217874,
+     "cera": 1707,
+     "seats": 3
+    },
+    {
+     "id": "IZQUIERDA UNIDA LOS VERDES-CONVOCATORIA POR ANDALUCIA-ALTERNATIVA - IULV-CA",
+     "votes": 26615,
+     "cera": 225,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 5308,
+     "cera": 87,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ANDALUCISTA - CA",
+     "votes": 4747,
+     "cera": 70,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - VERDES",
+     "votes": 2010,
+     "cera": 115,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 748,
+     "cera": 155,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 591,
+     "cera": 49,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - P.S.D.",
+     "votes": 484,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 450,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CENB",
+     "votes": 274,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - P.C.P.E.",
+     "votes": 238,
+     "cera": 46,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 217,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE de las JONS",
+     "votes": 205,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIn",
+     "votes": 162,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - FA",
+     "votes": 161,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 155,
+     "cera": 46,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 133,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA-2000 - E-2000",
+     "votes": 127,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 113,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - A.u.N.",
+     "votes": 73,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - FRENTE",
+     "votes": 64,
+     "cera": 12,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 19,
+   "name": "Guadalajara",
+   "seats": 3,
+   "electors": 168486,
+   "electors_cer": 166502,
+   "voters": 134588,
+   "valid": 133598,
+   "null": 990,
+   "blank": 1396,
+   "to_lists": 132202,
+   "seats_official": 3,
+   "electors_cera": 1984,
+   "voters_cera": 741,
+   "valid_cera": 736,
+   "null_cera": 5,
+   "blank_cera": 2,
+   "to_lists_cera": 734,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 67668,
+     "cera": 216,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - P.S.O.E.",
+     "votes": 54738,
+     "cera": 442,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - I.U.",
+     "votes": 4390,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 2820,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 563,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 308,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 243,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - P.S.D.",
+     "votes": 172,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CENB",
+     "votes": 163,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REGIONALISTA DE GUADALAJARA - P.R.GU.",
+     "votes": 152,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 146,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 126,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "TIERRA COMUNERA - TC",
+     "votes": 123,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - P.C.P.E.",
+     "votes": 106,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 104,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 91,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 60,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO ESPAÑOL - C.D.Es.",
+     "votes": 57,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - FA",
+     "votes": 56,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - FRENTE",
+     "votes": 39,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 36,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 32,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "COMUNION TRADICIONALISTA CARLISTA - C.T.C.",
+     "votes": 9,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 20,
+   "name": "Gipuzkoa",
+   "seats": 6,
+   "electors": 576501,
+   "electors_cer": 560195,
+   "voters": 330773,
+   "valid": 327815,
+   "null": 2958,
+   "blank": 7513,
+   "to_lists": 320302,
+   "seats_official": 6,
+   "electors_cera": 16306,
+   "voters_cera": 4902,
+   "valid_cera": 4874,
+   "null_cera": 28,
+   "blank_cera": 75,
+   "to_lists_cera": 4799,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) - PSE-EE (PSOE)",
+     "votes": 127840,
+     "cera": 2181,
+     "seats": 3
+    },
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - EAJ-PNV",
+     "votes": 77903,
+     "cera": 1012,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 47858,
+     "cera": 865,
+     "seats": 1
+    },
+    {
+     "id": "EUSKO ALKARTASUNA - EA",
+     "votes": 25455,
+     "cera": 196,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO POLITICO ARALAR - aralar",
+     "votes": 17332,
+     "cera": 139,
+     "seats": 0
+    },
+    {
+     "id": "EZKER BATUA-BERDEAK-ALTERNATIVA - EB-B",
+     "votes": 15812,
+     "cera": 156,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 2620,
+     "cera": 64,
+     "seats": 0
+    },
+    {
+     "id": "BERDEAK-LOS VERDES - B-LV",
+     "votes": 2003,
+     "cera": 71,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 1089,
+     "cera": 45,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 642,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 422,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA MOTOR Y DEPORTES - A.M.D.",
+     "votes": 375,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - P.C.",
+     "votes": 240,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 203,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 185,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 131,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 85,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 63,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "UNION CENTRISTA LIBERAL - UCL",
+     "votes": 44,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 21,
+   "name": "Huelva",
+   "seats": 5,
+   "electors": 386672,
+   "electors_cer": 381841,
+   "voters": 270335,
+   "valid": 268531,
+   "null": 1804,
+   "blank": 2603,
+   "to_lists": 265928,
+   "seats_official": 5,
+   "electors_cera": 4831,
+   "voters_cera": 1139,
+   "valid_cera": 1135,
+   "null_cera": 4,
+   "blank_cera": 1,
+   "to_lists_cera": 1134,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 149494,
+     "cera": 784,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 93984,
+     "cera": 236,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA LOS VERDES-CONVOCATORIA POR ANDALUCIA-ALTERNATIVA - IULV-CA",
+     "votes": 13210,
+     "cera": 41,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ANDALUCISTA - CA",
+     "votes": 4110,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 2319,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - VERDES",
+     "votes": 721,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 433,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 350,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 210,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 207,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 200,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 167,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 121,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 113,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 109,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 99,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 81,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 22,
+   "name": "Huesca",
+   "seats": 3,
+   "electors": 176265,
+   "electors_cer": 171891,
+   "voters": 133031,
+   "valid": 132255,
+   "null": 776,
+   "blank": 1759,
+   "to_lists": 130496,
+   "seats_official": 3,
+   "electors_cera": 4374,
+   "voters_cera": 1610,
+   "valid_cera": 1606,
+   "null_cera": 4,
+   "blank_cera": 7,
+   "to_lists_cera": 1599,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 62954,
+     "cera": 1045,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 49748,
+     "cera": 360,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ARAGONES - PAR",
+     "votes": 6665,
+     "cera": 29,
+     "seats": 0
+    },
+    {
+     "id": "CHUNTA ARAGONESISTA - CHA",
+     "votes": 3892,
+     "cera": 29,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - IU",
+     "votes": 3815,
+     "cera": 49,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1719,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - L.V.",
+     "votes": 561,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A",
+     "votes": 179,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - Cenb",
+     "votes": 169,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 129,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 98,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 95,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA-FEDERACION DE LOS INDEPENDIENTES DE ARAGON - PSD-FIA",
+     "votes": 79,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 76,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 65,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 61,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CIUDADANOS UNIDOS DE ARAGON - pCUA",
+     "votes": 52,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 50,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 38,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 30,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 21,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 23,
+   "name": "Jaén",
+   "seats": 6,
+   "electors": 530342,
+   "electors_cer": 522101,
+   "voters": 416925,
+   "valid": 414606,
+   "null": 2319,
+   "blank": 3223,
+   "to_lists": 411383,
+   "seats_official": 6,
+   "electors_cera": 8241,
+   "voters_cera": 2454,
+   "valid_cera": 2418,
+   "null_cera": 36,
+   "blank_cera": 13,
+   "to_lists_cera": 2405,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA - PSOE-A",
+     "votes": 230026,
+     "cera": 1707,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 151340,
+     "cera": 459,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA LOS VERDES-CONVOCATORIA POR ANDALUCIA-ALTERNATIVA - IULV-CA",
+     "votes": 19859,
+     "cera": 76,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ANDALUCISTA - CA",
+     "votes": 4637,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1958,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - VERDES",
+     "votes": 647,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 458,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 413,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 368,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIn",
+     "votes": 291,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - Cenb",
+     "votes": 246,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 201,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 200,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 182,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 137,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 124,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 107,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 106,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 83,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 24,
+   "name": "León",
+   "seats": 5,
+   "electors": 447306,
+   "electors_cer": 416309,
+   "voters": 334013,
+   "valid": 332078,
+   "null": 1935,
+   "blank": 3638,
+   "to_lists": 328440,
+   "seats_official": 5,
+   "electors_cera": 30997,
+   "voters_cera": 11178,
+   "valid_cera": 11150,
+   "null_cera": 28,
+   "blank_cera": 48,
+   "to_lists_cera": 11102,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 166350,
+     "cera": 7251,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 143897,
+     "cera": 2898,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - I.U.",
+     "votes": 7111,
+     "cera": 130,
+     "seats": 0
+    },
+    {
+     "id": "UNION DEL PUEBLO LEONES - UPL",
+     "votes": 4509,
+     "cera": 170,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 2532,
+     "cera": 36,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LOS VERDES DE EUROPA",
+     "votes": 534,
+     "cera": 70,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 460,
+     "cera": 44,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 436,
+     "cera": 110,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 401,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "GENTES DE EL BIERZO - PB-UB",
+     "votes": 385,
+     "cera": 108,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 305,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 247,
+     "cera": 37,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REGIONALISTA DEL PAIS LEONES - PREPAL",
+     "votes": 215,
+     "cera": 29,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 197,
+     "cera": 43,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CENB",
+     "votes": 188,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 160,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 153,
+     "cera": 31,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - FRENTE",
+     "votes": 73,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 61,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 57,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 47,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CENTRISTAS - PCTR",
+     "votes": 43,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNIONISTA ESTADO DE ESPAÑA - P.U.E.D.E.",
+     "votes": 40,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 39,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 25,
+   "name": "Lleida",
+   "seats": 4,
+   "electors": 311773,
+   "electors_cer": 301435,
+   "voters": 215046,
+   "valid": 213528,
+   "null": 1518,
+   "blank": 3749,
+   "to_lists": 209779,
+   "seats_official": 4,
+   "electors_cera": 10338,
+   "voters_cera": 2997,
+   "valid_cera": 2977,
+   "null_cera": 20,
+   "blank_cera": 17,
+   "to_lists_cera": 2960,
+   "lists": [
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC (PSC-PSOE)",
+     "votes": 79500,
+     "cera": 1479,
+     "seats": 2
+    },
+    {
+     "id": "CONVERGENCIA I UNIO - CIU",
+     "votes": 60995,
+     "cera": 541,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 32129,
+     "cera": 379,
+     "seats": 1
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA - ESQUERRA",
+     "votes": 27511,
+     "cera": 241,
+     "seats": 0
+    },
+    {
+     "id": "INICIATIVA PER CATALUNYA VERDS - ESQUERRA UNIDA I ALTERNATIVA - ICV-EUiA",
+     "votes": 5489,
+     "cera": 103,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT REPUBLICA CATALA - RC",
+     "votes": 561,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A",
+     "votes": 548,
+     "cera": 31,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C,S",
+     "votes": 506,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 386,
+     "cera": 39,
+     "seats": 0
+    },
+    {
+     "id": "ESCONS INSUBMISOS ALTERNATIVA DELS DEMOCRATES DESCONTENTS - EI-ADD",
+     "votes": 265,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - Cenb",
+     "votes": 223,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 199,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT PER CATALUNYA - PxCat",
+     "votes": 190,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT COMUNISTA DEL POBLE DE CATALUNYA - P.C.P.C.",
+     "votes": 180,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA-PARTIT REPUBLICA D'ESQUERRA - IR-PRE",
+     "votes": 179,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 165,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 144,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT OBRER SOCIALISTA INTERNACIONALISTA - POSI",
+     "votes": 124,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT FAMILIA I VIDA - PFiV",
+     "votes": 98,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 88,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT HUMANISTA - P.H.",
+     "votes": 81,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 46,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT CARLI DE CATALUNYA - PCaC",
+     "votes": 41,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 34,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LAS LIBERTADES CIVILES - PLCI",
+     "votes": 30,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 25,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LLUITA INTERNACIONALISTA - LI-LITCI",
+     "votes": 25,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AN",
+     "votes": 17,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 26,
+   "name": "La Rioja",
+   "seats": 4,
+   "electors": 238808,
+   "electors_cer": 230750,
+   "voters": 189361,
+   "valid": 188033,
+   "null": 1328,
+   "blank": 2068,
+   "to_lists": 185965,
+   "seats_official": 4,
+   "electors_cera": 8058,
+   "voters_cera": 2980,
+   "valid_cera": 2961,
+   "null_cera": 19,
+   "blank_cera": 10,
+   "to_lists_cera": 2951,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 93104,
+     "cera": 1298,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - P.S.O.E.",
+     "votes": 82032,
+     "cera": 1364,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - I.U.",
+     "votes": 3647,
+     "cera": 35,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO RIOJANO - PARTIDO RIOJANO",
+     "votes": 2837,
+     "cera": 139,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 2405,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - LOS VERDES",
+     "votes": 853,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 221,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 214,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - P.C.P.E.",
+     "votes": 150,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 102,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 72,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 72,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 61,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE de las JONS",
+     "votes": 60,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 48,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 39,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 37,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - P.C.",
+     "votes": 11,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 27,
+   "name": "Lugo",
+   "seats": 4,
+   "electors": 346534,
+   "electors_cer": 304293,
+   "voters": 249534,
+   "valid": 247770,
+   "null": 1764,
+   "blank": 2252,
+   "to_lists": 245518,
+   "seats_official": 4,
+   "electors_cera": 42241,
+   "voters_cera": 16264,
+   "valid_cera": 16194,
+   "null_cera": 70,
+   "blank_cera": 52,
+   "to_lists_cera": 16142,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 110312,
+     "cera": 4693,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE - PSdeG-PSOE",
+     "votes": 102693,
+     "cera": 10332,
+     "seats": 2
+    },
+    {
+     "id": "BLOQUE NACIONALISTA GALEGO - BNG",
+     "votes": 26743,
+     "cera": 361,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERDA UNIDA-IZQUIERDA UNIDA-ALTERNATIVA - EU-IU",
+     "votes": 2358,
+     "cera": 106,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1168,
+     "cera": 56,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 551,
+     "cera": 117,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 383,
+     "cera": 140,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 266,
+     "cera": 107,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DO POVO GALEGO - P.C.P.G.",
+     "votes": 188,
+     "cera": 51,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA EN BLANCO - ABLA",
+     "votes": 182,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 178,
+     "cera": 49,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 154,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 124,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 123,
+     "cera": 39,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 58,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 37,
+     "cera": 7,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 28,
+   "name": "Madrid",
+   "seats": 35,
+   "electors": 4490040,
+   "electors_cer": 4341020,
+   "voters": 3550858,
+   "valid": 3532381,
+   "null": 18477,
+   "blank": 33539,
+   "to_lists": 3498842,
+   "seats_official": 35,
+   "electors_cera": 149020,
+   "voters_cera": 40038,
+   "valid_cera": 39587,
+   "null_cera": 451,
+   "blank_cera": 171,
+   "to_lists_cera": 39416,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 1737688,
+     "cera": 14969,
+     "seats": 18
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - P.S.O.E.",
+     "votes": 1401785,
+     "cera": 21036,
+     "seats": 15
+    },
+    {
+     "id": "IZQUIERDA UNIDA COMUNIDAD DE MADRID-ALTERNATIVA - IU-CM.",
+     "votes": 164595,
+     "cera": 1098,
+     "seats": 1
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 132095,
+     "cera": 805,
+     "seats": 1
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 10875,
+     "cera": 168,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES COMUNIDAD DE MADRID-LOS VERDES DE EUROPA - LVCM-LVE",
+     "votes": 9925,
+     "cera": 298,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 4755,
+     "cera": 287,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 3996,
+     "cera": 43,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 3250,
+     "cera": 43,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 3087,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CENB",
+     "votes": 2687,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 2516,
+     "cera": 76,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 2130,
+     "cera": 62,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 2082,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA EN BLANCO - ABLA",
+     "votes": 1876,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE LOS NO-FUMADORES - PNF (NO-FUMADORES)",
+     "votes": 1616,
+     "cera": 47,
+     "seats": 0
+    },
+    {
+     "id": "UNION POR LEGANES - ULEG",
+     "votes": 1566,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 1350,
+     "cera": 40,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA - POSI",
+     "votes": 1340,
+     "cera": 44,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO SOCIAL - C.D.S.",
+     "votes": 1248,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 998,
+     "cera": 74,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 901,
+     "cera": 54,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO ESPAÑOL - CDEs",
+     "votes": 828,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO LIBERAL DEL EMPLEO Y LA VIVIENDA ESTATAL - P.L.E.V.E.",
+     "votes": 786,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 776,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 764,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "TIERRA COMUNERA - TC",
+     "votes": 611,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - FRENTE",
+     "votes": 552,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIN",
+     "votes": 434,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 406,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - P.C.",
+     "votes": 291,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REGIONALISTA DEL PAIS LEONES - PREPAL",
+     "votes": 250,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNIONISTA ESTADO DE ESPAÑA - PUEDE",
+     "votes": 214,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO LIBERTADES CIVILES - PLCI",
+     "votes": 212,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "LUCHA INTERNACIONALISTA - LI-LITCI",
+     "votes": 183,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DE ALIANZA IBEROAMERICANA EUROPEA - PAIE",
+     "votes": 174,
+     "cera": 24,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 29,
+   "name": "Málaga",
+   "seats": 10,
+   "electors": 1077550,
+   "electors_cer": 1049504,
+   "voters": 768877,
+   "valid": 764320,
+   "null": 4557,
+   "blank": 8052,
+   "to_lists": 756268,
+   "seats_official": 10,
+   "electors_cera": 28046,
+   "voters_cera": 8240,
+   "valid_cera": 8112,
+   "null_cera": 128,
+   "blank_cera": 97,
+   "to_lists_cera": 8015,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL DE ANDALUCIA - PSOE-A",
+     "votes": 359046,
+     "cera": 5683,
+     "seats": 5
+    },
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 328314,
+     "cera": 1593,
+     "seats": 5
+    },
+    {
+     "id": "IZQUIERDA UNIDA LOS VERDES-CONVOCATORIA POR ANDALUCIA-ALTERNATIVA - IULV-CA",
+     "votes": 38716,
+     "cera": 224,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ANDALUCISTA - CA",
+     "votes": 11177,
+     "cera": 52,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 7327,
+     "cera": 58,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - VERDES",
+     "votes": 3251,
+     "cera": 38,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1308,
+     "cera": 107,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 1224,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "REPRESENTACION CANNABICA NAVARRA - RCN-NOK",
+     "votes": 1155,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - P.S.D.",
+     "votes": 977,
+     "cera": 63,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - P.C.P.E.",
+     "votes": 702,
+     "cera": 38,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 641,
+     "cera": 37,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 346,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "FAMILIA Y VIDA - PFyV",
+     "votes": 331,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 326,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 318,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - A.u.N.",
+     "votes": 272,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 257,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 208,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 195,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - FRENTE",
+     "votes": 177,
+     "cera": 13,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 30,
+   "name": "Murcia",
+   "seats": 10,
+   "electors": 969946,
+   "electors_cer": 952283,
+   "voters": 771912,
+   "valid": 766510,
+   "null": 5402,
+   "blank": 5649,
+   "to_lists": 760861,
+   "seats_official": 10,
+   "electors_cera": 17663,
+   "voters_cera": 5631,
+   "valid_cera": 5574,
+   "null_cera": 57,
+   "blank_cera": 24,
+   "to_lists_cera": 5550,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 469380,
+     "cera": 1712,
+     "seats": 7
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - P.S.O.E.",
+     "votes": 251822,
+     "cera": 3327,
+     "seats": 3
+    },
+    {
+     "id": "IZQUIERDA UNIDA DE LA REGION DE MURCIA-ALTERNATIVA - I.U.R.M.",
+     "votes": 22512,
+     "cera": 115,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 7172,
+     "cera": 42,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - VERDES",
+     "votes": 3496,
+     "cera": 112,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1178,
+     "cera": 52,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO LIBERAL - C.D.L.",
+     "votes": 767,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - P.S.D.",
+     "votes": 717,
+     "cera": 46,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 666,
+     "cera": 24,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 432,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - P.C.P.E.",
+     "votes": 431,
+     "cera": 38,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CENB",
+     "votes": 417,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 333,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE de las JONS",
+     "votes": 318,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "FAMILIA Y VIDA - PFyV",
+     "votes": 292,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 176,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 175,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - A.u.N.",
+     "votes": 132,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - FRENTE",
+     "votes": 132,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CENTRISTAS - Centristas PCTR",
+     "votes": 124,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 116,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "COMUNION TRADICIONALISTA CARLISTA - C.T.C.",
+     "votes": 76,
+     "cera": 8,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 31,
+   "name": "Navarra",
+   "seats": 5,
+   "electors": 474058,
+   "electors_cer": 460496,
+   "voters": 341590,
+   "valid": 339230,
+   "null": 2360,
+   "blank": 5001,
+   "to_lists": 334229,
+   "seats_official": 5,
+   "electors_cera": 13562,
+   "voters_cera": 4263,
+   "valid_cera": 4232,
+   "null_cera": 31,
+   "blank_cera": 43,
+   "to_lists_cera": 4189,
+   "lists": [
+    {
+     "id": "UNION DEL PUEBLO NAVARRO EN COALICION CON EL PARTIDO POPULAR - UPN-PP",
+     "votes": 133059,
+     "cera": 1441,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 117920,
+     "cera": 2083,
+     "seats": 2
+    },
+    {
+     "id": "NAFARROA BAI - NA-BAI",
+     "votes": 62398,
+     "cera": 325,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA DE NAVARRA - NAFARROAKO EZKER BATUA - ALTERNATIVA - IUN-NEB",
+     "votes": 11098,
+     "cera": 63,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 2608,
+     "cera": 31,
+     "seats": 0
+    },
+    {
+     "id": "REPRESENTACION CANNABICA NAVARRA - RCN-NOK",
+     "votes": 2288,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 1252,
+     "cera": 31,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 560,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 530,
+     "cera": 68,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 478,
+     "cera": 24,
+     "seats": 0
+    },
+    {
+     "id": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIn",
+     "votes": 360,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PARTIDO CARLISTA",
+     "votes": 324,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 239,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 218,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA-EUSKAL KOMUNISTAK - PCPE - EK",
+     "votes": 213,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - P.H.",
+     "votes": 188,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 137,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 128,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 91,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 90,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 50,
+     "cera": 2,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 32,
+   "name": "Ourense",
+   "seats": 4,
+   "electors": 355289,
+   "electors_cer": 283041,
+   "voters": 243639,
+   "valid": 241986,
+   "null": 1653,
+   "blank": 1783,
+   "to_lists": 240203,
+   "seats_official": 4,
+   "electors_cera": 72248,
+   "voters_cera": 23322,
+   "valid_cera": 23101,
+   "null_cera": 221,
+   "blank_cera": 68,
+   "to_lists_cera": 23033,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 114433,
+     "cera": 9235,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO DOS SOCIALISTAS DE GALICIA-PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSdeG-PSOE",
+     "votes": 94315,
+     "cera": 11942,
+     "seats": 2
+    },
+    {
+     "id": "BLOQUE NACIONALISTA GALEGO - BNG",
+     "votes": 26235,
+     "cera": 738,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERDA UNIDA-IZQUIERDA UNIDA-ALTERNATIVA - EU-IU",
+     "votes": 1658,
+     "cera": 139,
+     "seats": 0
+    },
+    {
+     "id": "UNION, PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1101,
+     "cera": 76,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 558,
+     "cera": 166,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 508,
+     "cera": 211,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DO POBO GALEGO - PCPG",
+     "votes": 319,
+     "cera": 90,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 288,
+     "cera": 119,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO LIBERAL - CDL",
+     "votes": 181,
+     "cera": 44,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 137,
+     "cera": 80,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 126,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 115,
+     "cera": 45,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 104,
+     "cera": 67,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 82,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 43,
+     "cera": 23,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 33,
+   "name": "Asturias",
+   "seats": 8,
+   "electors": 982230,
+   "electors_cer": 914587,
+   "voters": 700268,
+   "valid": 695735,
+   "null": 4533,
+   "blank": 8630,
+   "to_lists": 687105,
+   "seats_official": 8,
+   "electors_cera": 67643,
+   "voters_cera": 25101,
+   "valid_cera": 24892,
+   "null_cera": 209,
+   "blank_cera": 79,
+   "to_lists_cera": 24813,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 326477,
+     "cera": 16158,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 289305,
+     "cera": 6820,
+     "seats": 4
+    },
+    {
+     "id": "IZQUIERDA UNIDA - BLOQUE POR ASTURIES - LOS VERDES - IU-B.A-LOS VERDES",
+     "votes": 49936,
+     "cera": 642,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 9485,
+     "cera": 86,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 1906,
+     "cera": 179,
+     "seats": 0
+    },
+    {
+     "id": "ANDECHA ASTUR - AA",
+     "votes": 1299,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 1193,
+     "cera": 240,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - P.C.P.E.",
+     "votes": 946,
+     "cera": 71,
+     "seats": 0
+    },
+    {
+     "id": "UNIDA - UNIDA",
+     "votes": 848,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 778,
+     "cera": 69,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CENB",
+     "votes": 617,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 575,
+     "cera": 24,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 549,
+     "cera": 33,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 529,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 446,
+     "cera": 78,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA MOTOR Y DEPORTES - A.M.D.",
+     "votes": 369,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA - P.O.S.I.",
+     "votes": 262,
+     "cera": 57,
+     "seats": 0
+    },
+    {
+     "id": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIn",
+     "votes": 250,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 237,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "CONVERGENCIA DEMOCRATICA ASTURIANA - CDAS",
+     "votes": 216,
+     "cera": 70,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 159,
+     "cera": 58,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 151,
+     "cera": 34,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNIONISTA ESTADO DE ESPAÑA - P.U.E.D.E.",
+     "votes": 117,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 98,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 90,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - FRENTE",
+     "votes": 75,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO FALANGISTA DE ESPAÑA - M.F.E.",
+     "votes": 68,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 67,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - P.C.",
+     "votes": 57,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 34,
+   "name": "Palencia",
+   "seats": 3,
+   "electors": 150130,
+   "electors_cer": 145263,
+   "voters": 118856,
+   "valid": 117964,
+   "null": 892,
+   "blank": 1440,
+   "to_lists": 116524,
+   "seats_official": 3,
+   "electors_cera": 4867,
+   "voters_cera": 1647,
+   "valid_cera": 1644,
+   "null_cera": 3,
+   "blank_cera": 5,
+   "to_lists_cera": 1639,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 58649,
+     "cera": 618,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 51426,
+     "cera": 896,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - IU",
+     "votes": 3069,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1510,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "TIERRA COMUNERA - TC",
+     "votes": 417,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - LV",
+     "votes": 338,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 183,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 177,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CASTELLANO-PCPE - PCPE",
+     "votes": 132,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 132,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 100,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 80,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA MOTOR Y DEPORTES - AMD",
+     "votes": 74,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 67,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 56,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - FA",
+     "votes": 37,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 36,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - FRENTE",
+     "votes": 24,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CENTRISTAS - Centristas PCTR",
+     "votes": 17,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 35,
+   "name": "Las Palmas",
+   "seats": 8,
+   "electors": 763957,
+   "electors_cer": 747481,
+   "voters": 510391,
+   "valid": 506456,
+   "null": 3935,
+   "blank": 4078,
+   "to_lists": 502378,
+   "seats_official": 8,
+   "electors_cera": 16476,
+   "voters_cera": 5294,
+   "valid_cera": 5226,
+   "null_cera": 68,
+   "blank_cera": 9,
+   "to_lists_cera": 5217,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 215560,
+     "cera": 2504,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 201067,
+     "cera": 856,
+     "seats": 4
+    },
+    {
+     "id": "NUEVA CANARIAS-CENTRO CANARIO - NC-CCN",
+     "votes": 38024,
+     "cera": 56,
+     "seats": 0
+    },
+    {
+     "id": "COALICION CANARIA-PARTIDO NACIONALISTA CANARIO-PARTIDO DE INDEPENDIENTES DE LANZAROTE - CC-PNC-PIL",
+     "votes": 31103,
+     "cera": 1347,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA CANARIA-ALTERNATIVA - IUC",
+     "votes": 5532,
+     "cera": 46,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - VERDES",
+     "votes": 2886,
+     "cera": 33,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1827,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 1231,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CANARIO - PCPE",
+     "votes": 712,
+     "cera": 60,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 631,
+     "cera": 35,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD DEL PUEBLO - UNIDAD DEL PUEBLO",
+     "votes": 454,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 429,
+     "cera": 26,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 411,
+     "cera": 64,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 387,
+     "cera": 21,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA NACIONALISTA CANARIA - ANC",
+     "votes": 376,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIN",
+     "votes": 235,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 219,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO POR LA UNIDAD DEL PUEBLO CANARIO - MUPC",
+     "votes": 211,
+     "cera": 53,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 207,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CenB",
+     "votes": 207,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 195,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 191,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 174,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - FA",
+     "votes": 109,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 36,
+   "name": "Pontevedra",
+   "seats": 7,
+   "electors": 868560,
+   "electors_cer": 772248,
+   "voters": 619118,
+   "valid": 614501,
+   "null": 4617,
+   "blank": 6471,
+   "to_lists": 608030,
+   "seats_official": 7,
+   "electors_cera": 96312,
+   "voters_cera": 33050,
+   "valid_cera": 32734,
+   "null_cera": 316,
+   "blank_cera": 101,
+   "to_lists_cera": 32633,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 268446,
+     "cera": 11235,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO DOS SOCIALISTAS DE GALICIA-PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSdeG-PSOE",
+     "votes": 249086,
+     "cera": 19174,
+     "seats": 3
+    },
+    {
+     "id": "BLOQUE NACIONALISTA GALEGO - BNG",
+     "votes": 70735,
+     "cera": 787,
+     "seats": 1
+    },
+    {
+     "id": "ESQUERDA UNIDA-IZQUIERDA UNIDA-ALTERNATIVA - EU-IU",
+     "votes": 9623,
+     "cera": 192,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 3373,
+     "cera": 64,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1444,
+     "cera": 507,
+     "seats": 0
+    },
+    {
+     "id": "OS VERDES - GRUPO VERDE - OV",
+     "votes": 1030,
+     "cera": 66,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 943,
+     "cera": 105,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 865,
+     "cera": 118,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 575,
+     "cera": 102,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 396,
+     "cera": 36,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 386,
+     "cera": 68,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE de las JONS",
+     "votes": 380,
+     "cera": 48,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 321,
+     "cera": 67,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 213,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - FRENTE",
+     "votes": 114,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 100,
+     "cera": 15,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 37,
+   "name": "Salamanca",
+   "seats": 4,
+   "electors": 311095,
+   "electors_cer": 290737,
+   "voters": 238068,
+   "valid": 236394,
+   "null": 1674,
+   "blank": 2914,
+   "to_lists": 233480,
+   "seats_official": 4,
+   "electors_cera": 20358,
+   "voters_cera": 6975,
+   "valid_cera": 6931,
+   "null_cera": 44,
+   "blank_cera": 26,
+   "to_lists_cera": 6905,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 127130,
+     "cera": 1988,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 94474,
+     "cera": 4453,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - I.U.",
+     "votes": 4085,
+     "cera": 66,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 4083,
+     "cera": 47,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 663,
+     "cera": 68,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 430,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REGIONALISTA DEL PAIS LEONES - PREPAL",
+     "votes": 322,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 312,
+     "cera": 76,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 299,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PC",
+     "votes": 270,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 241,
+     "cera": 31,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 232,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CENB",
+     "votes": 206,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CASTELLANO-PCPE - PCPE",
+     "votes": 160,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ALTERNATIVA MOTOR Y DEPORTES - A.M.D.",
+     "votes": 127,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 115,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LA JONS - FE de las JONS",
+     "votes": 98,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - FA",
+     "votes": 64,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 54,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 43,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNIONISTA ESTADO DE ESPAÑA - PUEDE",
+     "votes": 43,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - A.u.N.",
+     "votes": 29,
+     "cera": 5,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 38,
+   "name": "Santa Cruz de Tenerife",
+   "seats": 7,
+   "electors": 762221,
+   "electors_cer": 706247,
+   "voters": 494904,
+   "valid": 492231,
+   "null": 2673,
+   "blank": 3258,
+   "to_lists": 488973,
+   "seats_official": 7,
+   "electors_cera": 55974,
+   "voters_cera": 17154,
+   "valid_cera": 17105,
+   "null_cera": 49,
+   "blank_cera": 16,
+   "to_lists_cera": 17089,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 179622,
+     "cera": 5543,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 148501,
+     "cera": 1905,
+     "seats": 2
+    },
+    {
+     "id": "COALICION CANARIA-PARTIDO NACIONALISTA CANARIO - CC-PNC",
+     "votes": 143526,
+     "cera": 9024,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA CANARIA-ALTERNATIVA - IUC",
+     "votes": 6940,
+     "cera": 53,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - VERDES",
+     "votes": 2071,
+     "cera": 43,
+     "seats": 0
+    },
+    {
+     "id": "UNION, PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1750,
+     "cera": 50,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 1487,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CANARIO - PCPE",
+     "votes": 646,
+     "cera": 80,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA NACIONALISTA CANARIA - ANC",
+     "votes": 641,
+     "cera": 35,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 470,
+     "cera": 73,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CenB",
+     "votes": 468,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "UNION CIUDADANA PROGRESISTAS INDEPENDIENTES DE CANARIAS - UCPIC",
+     "votes": 464,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 442,
+     "cera": 91,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO POR LA UNIDAD DEL PUEBLO CANARIO - MUPC",
+     "votes": 286,
+     "cera": 34,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD DEL PUEBLO - UNIDAD DEL PUEBLO",
+     "votes": 245,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO LIBERAL - CDL",
+     "votes": 208,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 205,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 199,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 159,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 158,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 141,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 134,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 125,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - FRENTE",
+     "votes": 85,
+     "cera": 6,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 39,
+   "name": "Cantabria",
+   "seats": 5,
+   "electors": 488009,
+   "electors_cer": 467941,
+   "voters": 372732,
+   "valid": 369806,
+   "null": 2926,
+   "blank": 4551,
+   "to_lists": 365255,
+   "seats_official": 5,
+   "electors_cera": 20068,
+   "voters_cera": 6083,
+   "valid_cera": 6011,
+   "null_cera": 72,
+   "blank_cera": 16,
+   "to_lists_cera": 5995,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 184853,
+     "cera": 2251,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 161279,
+     "cera": 3270,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - I.U.",
+     "votes": 8395,
+     "cera": 84,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 5094,
+     "cera": 34,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 1060,
+     "cera": 58,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 713,
+     "cera": 68,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 497,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 444,
+     "cera": 41,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA MOTOR Y DEPORTES - A.M.D.",
+     "votes": 394,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 353,
+     "cera": 40,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA EN BLANCO - aBla",
+     "votes": 305,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 302,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - Cenb",
+     "votes": 297,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 286,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIn",
+     "votes": 219,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - P.H.",
+     "votes": 175,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 166,
+     "cera": 25,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 157,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 154,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 112,
+     "cera": 9,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 40,
+   "name": "Segovia",
+   "seats": 3,
+   "electors": 124226,
+   "electors_cer": 122091,
+   "voters": 100759,
+   "valid": 99937,
+   "null": 822,
+   "blank": 1292,
+   "to_lists": 98645,
+   "seats_official": 3,
+   "electors_cera": 2135,
+   "voters_cera": 668,
+   "valid_cera": 666,
+   "null_cera": 2,
+   "blank_cera": 2,
+   "to_lists_cera": 664,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 53399,
+     "cera": 244,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 39023,
+     "cera": 349,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - IU",
+     "votes": 2657,
+     "cera": 24,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1631,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - VERDES",
+     "votes": 560,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "TIERRA COMUNERA - TC",
+     "votes": 329,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 140,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 99,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 98,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA EN BLANCO - ABLA",
+     "votes": 97,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 94,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - Cenb",
+     "votes": 89,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 87,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CASTELLANO-PCPE - PCPE",
+     "votes": 78,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 67,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FAMILIA Y VIDA - PFyV",
+     "votes": 42,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CENTRISTAS - PCTR",
+     "votes": 34,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - FA",
+     "votes": 29,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 25,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 22,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - FRENTE",
+     "votes": 20,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 16,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "COMUNION TRADICIONALISTA CARLISTA - CTC",
+     "votes": 9,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 41,
+   "name": "Sevilla",
+   "seats": 12,
+   "electors": 1469076,
+   "electors_cer": 1448825,
+   "voters": 1084712,
+   "valid": 1078542,
+   "null": 6170,
+   "blank": 12019,
+   "to_lists": 1066523,
+   "seats_official": 12,
+   "electors_cera": 20251,
+   "voters_cera": 5241,
+   "valid_cera": 5144,
+   "null_cera": 97,
+   "blank_cera": 28,
+   "to_lists_cera": 5116,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 626558,
+     "cera": 3319,
+     "seats": 8
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 339644,
+     "cera": 1218,
+     "seats": 4
+    },
+    {
+     "id": "IZQUIERDA UNIDA LOS VERDES CONVOCATORIA POR ANDALUCIA-ALTERNATIVA - IULV-CA",
+     "votes": 58091,
+     "cera": 178,
+     "seats": 0
+    },
+    {
+     "id": "COALICION ANDALUCISTA - CA",
+     "votes": 18206,
+     "cera": 60,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 13467,
+     "cera": 63,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - VERDES",
+     "votes": 3065,
+     "cera": 71,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 1517,
+     "cera": 72,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA - POSI",
+     "votes": 1058,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 807,
+     "cera": 35,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 682,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIn",
+     "votes": 612,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 533,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 414,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 393,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 365,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA MOTOR Y DEPORTE - A.M.D.",
+     "votes": 356,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 287,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 279,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - FA",
+     "votes": 189,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 42,
+   "name": "Soria",
+   "seats": 2,
+   "electors": 77370,
+   "electors_cer": 74013,
+   "voters": 57419,
+   "valid": 56033,
+   "null": 1386,
+   "blank": 972,
+   "to_lists": 55061,
+   "seats_official": 2,
+   "electors_cera": 3357,
+   "voters_cera": 1333,
+   "valid_cera": 1322,
+   "null_cera": 11,
+   "blank_cera": 3,
+   "to_lists_cera": 1319,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 27905,
+     "cera": 475,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 23868,
+     "cera": 753,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - IU",
+     "votes": 1253,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1106,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 187,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - LV",
+     "votes": 107,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 96,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 91,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 83,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "TIERRA COMUNERA - TC",
+     "votes": 83,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 66,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - D.N.",
+     "votes": 55,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CASTELLANO-PCPE - PCPE",
+     "votes": 50,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 48,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 27,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 20,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 16,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 43,
+   "name": "Tarragona",
+   "seats": 6,
+   "electors": 543383,
+   "electors_cer": 534828,
+   "voters": 379635,
+   "valid": 376784,
+   "null": 2851,
+   "blank": 5139,
+   "to_lists": 371645,
+   "seats_official": 6,
+   "electors_cera": 8555,
+   "voters_cera": 2480,
+   "valid_cera": 2459,
+   "null_cera": 21,
+   "blank_cera": 11,
+   "to_lists_cera": 2448,
+   "lists": [
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 169246,
+     "cera": 1287,
+     "seats": 4
+    },
+    {
+     "id": "CONVERGENCIA I UNIO - CiU",
+     "votes": 79601,
+     "cera": 327,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO POPULAR/PARTIT POPULAR - PP",
+     "votes": 66945,
+     "cera": 374,
+     "seats": 1
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA - esquerra",
+     "votes": 35433,
+     "cera": 170,
+     "seats": 0
+    },
+    {
+     "id": "INICIATIVA PER CATALUNYA VERDS-ESQUERRA UNIDA I ALTERNATIVA - ICV-EUiA",
+     "votes": 11448,
+     "cera": 96,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 1862,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT ANTITAURI CONTRA EL MALTRACTAMENT ANIMAL - PACMA",
+     "votes": 1048,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT REPUBLICA CATALA - RC",
+     "votes": 794,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 717,
+     "cera": 28,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT PER CATALUNYA - PxCat",
+     "votes": 675,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO DE CATALUÑA - PCPC",
+     "votes": 528,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 498,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 469,
+     "cera": 22,
+     "seats": 0
+    },
+    {
+     "id": "EI ESCONS INSUBMISOS-ALTERNATIVA DELS DEMOCRATES DESCONTENTS - Ei",
+     "votes": 420,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT OBRER SOCIALISTA INTERNACIONALISTA - POSI",
+     "votes": 297,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO IZQUIERDA REPUBLICANA-PARTIT REPUBLICA D'ESQUERRA - IR-PRE",
+     "votes": 235,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 215,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA MOTOR Y DEPORTES - AMD",
+     "votes": 186,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 153,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "FAMILIA Y VIDA - PFyV",
+     "votes": 135,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 126,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "NOSALTRES SOM - N som",
+     "votes": 105,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 104,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 101,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT CARLI DE CATALUNYA - P. C. de C.",
+     "votes": 100,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 77,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "LLUITA INTERNACIONALISTA - (LI(LIT-CI))",
+     "votes": 70,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 57,
+     "cera": 1,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 44,
+   "name": "Teruel",
+   "seats": 3,
+   "electors": 114212,
+   "electors_cer": 110968,
+   "voters": 87453,
+   "valid": 86786,
+   "null": 667,
+   "blank": 944,
+   "to_lists": 85842,
+   "seats_official": 3,
+   "electors_cera": 3244,
+   "voters_cera": 1161,
+   "valid_cera": 1153,
+   "null_cera": 8,
+   "blank_cera": 2,
+   "to_lists_cera": 1151,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 38617,
+     "cera": 791,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 34386,
+     "cera": 252,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ARAGONES - PAR",
+     "votes": 7440,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - IU",
+     "votes": 2270,
+     "cera": 25,
+     "seats": 0
+    },
+    {
+     "id": "CHUNTA ARAGONESISTA - CHA",
+     "votes": 2029,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 388,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - L.V.",
+     "votes": 170,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 113,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 93,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE-JONS",
+     "votes": 55,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 49,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CIUDADANOS UNIDOS DE ARAGON - pCUA",
+     "votes": 43,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 34,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA-FEDERACION DE LOS INDEPENDIENTES DE ARAGON - PSD-FIA",
+     "votes": 30,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 30,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 21,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 18,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 17,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 16,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 13,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CENTRISTA - PCTR",
+     "votes": 10,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 45,
+   "name": "Toledo",
+   "seats": 6,
+   "electors": 488388,
+   "electors_cer": 482325,
+   "voters": 395559,
+   "valid": 392630,
+   "null": 2929,
+   "blank": 3058,
+   "to_lists": 389572,
+   "seats_official": 6,
+   "electors_cera": 6063,
+   "voters_cera": 1923,
+   "valid_cera": 1899,
+   "null_cera": 24,
+   "blank_cera": 6,
+   "to_lists_cera": 1893,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 201166,
+     "cera": 504,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 168649,
+     "cera": 1226,
+     "seats": 3
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - IU",
+     "votes": 11626,
+     "cera": 66,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 3775,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 1004,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 763,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 336,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "TIERRA COMUNERA - TC",
+     "votes": 250,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - Cenb",
+     "votes": 241,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 227,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 218,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 217,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 215,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 162,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "FAMILIA Y VIDA - PFyV",
+     "votes": 158,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 127,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CENTRO DEMOCRATICO ESPAÑOL - CDEs",
+     "votes": 110,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - FA",
+     "votes": 88,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 79,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 76,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 44,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CENTRISTA - PCTR",
+     "votes": 41,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 46,
+   "name": "Valencia/València",
+   "seats": 16,
+   "electors": 1899263,
+   "electors_cer": 1866026,
+   "voters": 1502871,
+   "valid": 1492553,
+   "null": 10318,
+   "blank": 12279,
+   "to_lists": 1480274,
+   "seats_official": 16,
+   "electors_cera": 33237,
+   "voters_cera": 9287,
+   "valid_cera": 9202,
+   "null_cera": 85,
+   "blank_cera": 18,
+   "to_lists_cera": 9184,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR/PARTIT POPULAR - PP",
+     "votes": 770413,
+     "cera": 2797,
+     "seats": 9
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 599954,
+     "cera": 5392,
+     "seats": 7
+    },
+    {
+     "id": "ESQUERRA UNIDA DEL PAIS VALENCIA-IZQUIERDA REPUBLICANA:ESQUERRA UNIDA I REPUBLICANA - EUPV-IR",
+     "votes": 46683,
+     "cera": 245,
+     "seats": 0
+    },
+    {
+     "id": "BLOC-INICIATIVA-VERDS - BLOC-IdPV-EV-EE",
+     "votes": 19826,
+     "cera": 57,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 10890,
+     "cera": 68,
+     "seats": 0
+    },
+    {
+     "id": "COALICIO VALENCIANA - CVa",
+     "votes": 4906,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "ELS VERDS-LOS VERDES - EV-LV",
+     "votes": 3869,
+     "cera": 80,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DEL PAIS VALENCIA-PAIS VALENCIA SI - ESQUERRA-PV",
+     "votes": 3602,
+     "cera": 39,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 2987,
+     "cera": 75,
+     "seats": 0
+    },
+    {
+     "id": "REPRESENTACION CANNABICA NAVARRA - RCN-NOK",
+     "votes": 2489,
+     "cera": 12,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT ANTITAURI CONTRA EL MALTRACTAMENT ANIMAL - P.A.C.M.A.",
+     "votes": 2257,
+     "cera": 84,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 2220,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 1512,
+     "cera": 51,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 1177,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "OPCIO NACIONALISTA VALENCIANA - ONV",
+     "votes": 1077,
+     "cera": 18,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 1006,
+     "cera": 40,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 749,
+     "cera": 36,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CenB",
+     "votes": 729,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 525,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 511,
+     "cera": 25,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE-JONS",
+     "votes": 502,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA - POSI",
+     "votes": 478,
+     "cera": 29,
+     "seats": 0
+    },
+    {
+     "id": "PER LA REPUBLICA VALENCIANA - PLRV",
+     "votes": 429,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 390,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "IDENTITAT REGNE DE VALENCIA - IRV",
+     "votes": 387,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 250,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 230,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 226,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 47,
+   "name": "Valladolid",
+   "seats": 5,
+   "electors": 433204,
+   "electors_cer": 425308,
+   "voters": 350959,
+   "valid": 349226,
+   "null": 1733,
+   "blank": 3795,
+   "to_lists": 345431,
+   "seats_official": 5,
+   "electors_cera": 7896,
+   "voters_cera": 2625,
+   "valid_cera": 2613,
+   "null_cera": 12,
+   "blank_cera": 11,
+   "to_lists_cera": 2602,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - P.P.",
+     "votes": 172085,
+     "cera": 897,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - P.S.O.E.",
+     "votes": 148878,
+     "cera": 1417,
+     "seats": 2
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - IU",
+     "votes": 11065,
+     "cera": 77,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 6858,
+     "cera": 35,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES - VERDES",
+     "votes": 892,
+     "cera": 19,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 788,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 656,
+     "cera": 11,
+     "seats": 0
+    },
+    {
+     "id": "TIERRA COMUNERA - TC",
+     "votes": 656,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 535,
+     "cera": 20,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 471,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "UNIDAD REGIONALISTA DE CASTILLA Y LEON - U.R.C.L.",
+     "votes": 423,
+     "cera": 27,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CASTELLANO-PCPE - PCPE",
+     "votes": 386,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 334,
+     "cera": 16,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - CENB",
+     "votes": 283,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 248,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 243,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "SOLIDARIDAD Y AUTOGESTION INTERNACIONALISTA - SAIn",
+     "votes": 198,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 138,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 118,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 89,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 87,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 48,
+   "name": "Bizkaia",
+   "seats": 8,
+   "electors": 956709,
+   "electors_cer": 933940,
+   "voters": 637094,
+   "valid": 630917,
+   "null": 6177,
+   "blank": 10581,
+   "to_lists": 620336,
+   "seats_official": 8,
+   "electors_cera": 22769,
+   "voters_cera": 6412,
+   "valid_cera": 6355,
+   "null_cera": 57,
+   "blank_cera": 49,
+   "to_lists_cera": 6306,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE) - PSE-EE (PSOE)",
+     "votes": 233371,
+     "cera": 2624,
+     "seats": 4
+    },
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - EAJ-PNV",
+     "votes": 196242,
+     "cera": 1713,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 116110,
+     "cera": 1312,
+     "seats": 1
+    },
+    {
+     "id": "EZKER BATUA-BERDEAK-ALTERNATIVA - EB-B",
+     "votes": 27471,
+     "cera": 97,
+     "seats": 0
+    },
+    {
+     "id": "EUSKO ALKARTASUNA - EA",
+     "votes": 19605,
+     "cera": 109,
+     "seats": 0
+    },
+    {
+     "id": "ARALAR - aralar",
+     "votes": 9740,
+     "cera": 53,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 5997,
+     "cera": 79,
+     "seats": 0
+    },
+    {
+     "id": "BERDEAK-LOS VERDES - B-LV",
+     "votes": 3351,
+     "cera": 63,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 2343,
+     "cera": 80,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 1466,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO OBRERO SOCIALISTA INTERNACIONALISTA - POSI",
+     "votes": 998,
+     "cera": 30,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - P.C.P.E.-E.K.",
+     "votes": 799,
+     "cera": 23,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA MOTOR Y DEPORTE - A.M.D.",
+     "votes": 617,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 589,
+     "cera": 25,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 435,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 426,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 219,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 191,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA DE EUSKALERRIA-PARTIDO CARLISTA - EKA-PC.",
+     "votes": 166,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 113,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 87,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 49,
+   "name": "Zamora",
+   "seats": 3,
+   "electors": 179355,
+   "electors_cer": 166946,
+   "voters": 134297,
+   "valid": 132771,
+   "null": 1526,
+   "blank": 1580,
+   "to_lists": 131191,
+   "seats_official": 3,
+   "electors_cera": 12409,
+   "voters_cera": 5425,
+   "valid_cera": 5041,
+   "null_cera": 384,
+   "blank_cera": 72,
+   "to_lists_cera": 4969,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 68276,
+     "cera": 1574,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 56793,
+     "cera": 3068,
+     "seats": 1
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - IU",
+     "votes": 3002,
+     "cera": 39,
+     "seats": 0
+    },
+    {
+     "id": "UNION, PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 1234,
+     "cera": 25,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO REGIONALISTA DEL PAIS LEONES - PREPAL",
+     "votes": 491,
+     "cera": 32,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES DE EUROPA - LVE",
+     "votes": 381,
+     "cera": 38,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 211,
+     "cera": 64,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 152,
+     "cera": 39,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 92,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DEL PUEBLO CASTELLANO - PCPE",
+     "votes": 90,
+     "cera": 17,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 89,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 80,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "UNION CENTRISTA LIBERAL - UCL",
+     "votes": 80,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 76,
+     "cera": 14,
+     "seats": 0
+    },
+    {
+     "id": "TIERRA COMUNERA - TC",
+     "votes": 68,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CENTRISTAS - PCTR",
+     "votes": 40,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 36,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 50,
+   "name": "Zaragoza",
+   "seats": 7,
+   "electors": 725943,
+   "electors_cer": 712632,
+   "voters": 551149,
+   "valid": 548439,
+   "null": 2710,
+   "blank": 6917,
+   "to_lists": 541522,
+   "seats_official": 7,
+   "electors_cera": 13311,
+   "voters_cera": 4443,
+   "valid_cera": 4434,
+   "null_cera": 9,
+   "blank_cera": 20,
+   "to_lists_cera": 4414,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 254479,
+     "cera": 2598,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 199934,
+     "cera": 1224,
+     "seats": 3
+    },
+    {
+     "id": "CHUNTA ARAGONESISTA - CHA",
+     "votes": 32281,
+     "cera": 126,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ARAGONES - PAR",
+     "votes": 25949,
+     "cera": 105,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA-ALTERNATIVA - IU",
+     "votes": 15731,
+     "cera": 121,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 6621,
+     "cera": 51,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV",
+     "votes": 1758,
+     "cera": 74,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - PACMA",
+     "votes": 958,
+     "cera": 34,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 755,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CIUDADANOS UNIDOS DE ARAGON - pCUA",
+     "votes": 380,
+     "cera": 5,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS EN BLANCO - Cenb",
+     "votes": 376,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 372,
+     "cera": 15,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIA NACIONAL - DN",
+     "votes": 323,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA-FEDERACION DE LOS INDEPENDIENTES DE ARAGON - PSD-FIA",
+     "votes": 286,
+     "cera": 8,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO FAMILIA Y VIDA - PFyV",
+     "votes": 262,
+     "cera": 13,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 236,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS PUEBLOS DE ESPAÑA - PCPE",
+     "votes": 200,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE AUTENTICA - F.A.",
+     "votes": 135,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA NACIONAL - AuN",
+     "votes": 133,
+     "cera": 6,
+     "seats": 0
+    },
+    {
+     "id": "FRENTE ESPAÑOL - F.E",
+     "votes": 113,
+     "cera": 1,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO HUMANISTA - PH",
+     "votes": 91,
+     "cera": 7,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 76,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "ESPAÑA 2000 - E-2000",
+     "votes": 73,
+     "cera": 4,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 51,
+   "name": "Ceuta",
+   "seats": 1,
+   "electors": 57805,
+   "electors_cer": 55803,
+   "voters": 36605,
+   "valid": 36364,
+   "null": 241,
+   "blank": 342,
+   "to_lists": 36022,
+   "seats_official": 1,
+   "electors_cera": 2002,
+   "voters_cera": 470,
+   "valid_cera": 465,
+   "null_cera": 5,
+   "blank_cera": 1,
+   "to_lists_cera": 464,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 20040,
+     "cera": 138,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 14716,
+     "cera": 287,
+     "seats": 0
+    },
+    {
+     "id": "UNION, PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 481,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA UNIDA DE CEUTA - I.U.",
+     "votes": 244,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 220,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANTITAURINO CONTRA EL MALTRATO ANIMAL - P.A.C.M.A.",
+     "votes": 104,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 67,
+     "cera": 10,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS - FE de las JONS",
+     "votes": 58,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 42,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 32,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALTERNATIVA ESPAÑOLA - AES",
+     "votes": 18,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 52,
+   "name": "Melilla",
+   "seats": 1,
+   "electors": 50711,
+   "electors_cer": 47655,
+   "voters": 32295,
+   "valid": 32055,
+   "null": 240,
+   "blank": 285,
+   "to_lists": 31770,
+   "seats_official": 1,
+   "electors_cera": 3056,
+   "voters_cera": 561,
+   "valid_cera": 549,
+   "null_cera": 12,
+   "blank_cera": 4,
+   "to_lists_cera": 545,
+   "lists": [
+    {
+     "id": "PARTIDO POPULAR - PP",
+     "votes": 15717,
+     "cera": 207,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 15420,
+     "cera": 314,
+     "seats": 0
+    },
+    {
+     "id": "UNION PROGRESO Y DEMOCRACIA - UPyD",
+     "votes": 367,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "LOS VERDES-GRUPO VERDE - LV-GV",
+     "votes": 77,
+     "cera": 9,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SOCIAL DEMOCRATA - PSD",
+     "votes": 73,
+     "cera": 3,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS J.O.N.S. - FE de las JONS",
+     "votes": 44,
+     "cera": 4,
+     "seats": 0
+    },
+    {
+     "id": "CIUDADANOS-PARTIDO DE LA CIUDADANIA - C's",
+     "votes": 39,
+     "cera": 2,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO POR UN MUNDO MAS JUSTO - PUM+J",
+     "votes": 33,
+     "cera": 3,
+     "seats": 0
+    }
+   ]
+  }
+ ]
+}

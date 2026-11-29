@@ -1,0 +1,5638 @@
+{
+ "id": "1979",
+ "date": "1979-03-01",
+ "chamber": "congreso",
+ "source": "Ministerio del Interior, datos.gob.es E00003801 (CC BY 4.0)",
+ "parties": {
+  "AGRUPACION INDEPENDIENTE DERECHAS - AID": {
+   "name": "AGRUPACION INDEPENDIENTE DERECHAS",
+   "siglas": "AID",
+   "national_seats_official": 0,
+   "family": "other:AID"
+  },
+  "ACCION REPUBLICANA DEMOCRATICA ESPAÑOLA - ARDE": {
+   "name": "ACCION REPUBLICANA DEMOCRATICA ESPAÑOLA",
+   "siglas": "ARDE",
+   "national_seats_official": 0,
+   "family": "other:ARDE"
+  },
+  "BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL - BEAN": {
+   "name": "BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL",
+   "siglas": "BEAN",
+   "national_seats_official": 0,
+   "family": "other:BEAN"
+  },
+  "BLOQUE NACIONAL POPULAR GALLEGO - BNPG": {
+   "name": "BLOQUE NACIONAL POPULAR GALLEGO",
+   "siglas": "BNPG",
+   "national_seats_official": 0,
+   "family": "bng"
+  },
+  "UNION DEL PUEBLO CANARIO - C-UPC": {
+   "name": "UNION DEL PUEBLO CANARIO",
+   "siglas": "C-UPC",
+   "national_seats_official": 1,
+   "family": "other:C-UPC"
+  },
+  "CENTRISTES DE CATALUNYA - CC-UCD": {
+   "name": "CENTRISTES DE CATALUNYA",
+   "siglas": "CC-UCD",
+   "national_seats_official": 12,
+   "family": "ucd"
+  },
+  "COALICION DEMOCRATICA - CD": {
+   "name": "COALICION DEMOCRATICA",
+   "siglas": "CD",
+   "national_seats_official": 9,
+   "family": "pp"
+  },
+  "CANDIDATURA INDEPENDIENTE DEL CAMPO - CIC": {
+   "name": "CANDIDATURA INDEPENDIENTE DEL CAMPO",
+   "siglas": "CIC",
+   "national_seats_official": 0,
+   "family": "other:CIC"
+  },
+  "CANDIDATOS INDEPENDIENTES - CIME": {
+   "name": "CANDIDATOS INDEPENDIENTES",
+   "siglas": "CIME",
+   "national_seats_official": 0,
+   "family": "other:CIME"
+  },
+  "COALICION CONVERGENCIA Y UNIO - CIU": {
+   "name": "COALICION CONVERGENCIA Y UNIO",
+   "siglas": "CIU",
+   "national_seats_official": 8,
+   "family": "ciu"
+  },
+  "CONCEYU NACIONALISTA ASTUR - CNA": {
+   "name": "CONCEYU NACIONALISTA ASTUR",
+   "siglas": "CNA",
+   "national_seats_official": 0,
+   "family": "other:CNA"
+  },
+  "DEMOCRACIAL SOCIAL CRISTIANA DE CATALUÑA - DSCC": {
+   "name": "DEMOCRACIAL SOCIAL CRISTIANA DE CATALUÑA",
+   "siglas": "DSCC",
+   "national_seats_official": 0,
+   "family": "other:DSCC"
+  },
+  "EUSKADIKO EZKERRA - EE": {
+   "name": "EUSKADIKO EZKERRA",
+   "siglas": "EE",
+   "national_seats_official": 1,
+   "family": "ee"
+  },
+  "ESTAT CATALA - E CATALA": {
+   "name": "ESTAT CATALA",
+   "siglas": "E CATALA",
+   "national_seats_official": 0,
+   "family": "other:ECATALA"
+  },
+  "ESQUERRA REPUBLICANA DE CATALUNYA - FRONT NACIONAL - ERFN": {
+   "name": "ESQUERRA REPUBLICANA DE CATALUNYA - FRONT NACIONAL",
+   "siglas": "ERFN",
+   "national_seats_official": 1,
+   "family": "erc"
+  },
+  "FALANGE ESPAÑOLA - UNIDAD FALANGISTA - FE-UF": {
+   "name": "FALANGE ESPAÑOLA - UNIDAD FALANGISTA",
+   "siglas": "FE-UF",
+   "national_seats_official": 0,
+   "family": "other:FE-UF"
+  },
+  "FALANGE ESPAÑOLA AUTENTICA - FEA": {
+   "name": "FALANGE ESPAÑOLA AUTENTICA",
+   "siglas": "FEA",
+   "national_seats_official": 0,
+   "family": "other:FEA"
+  },
+  "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA": {
+   "name": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA",
+   "siglas": "FJONSA",
+   "national_seats_official": 0,
+   "family": "other:FJONSA"
+  },
+  "HERRI BATASUNA - HB": {
+   "name": "HERRI BATASUNA",
+   "siglas": "HB",
+   "national_seats_official": 3,
+   "family": "bildu"
+  },
+  "IZQUIERDA REPUBLICANA - IR": {
+   "name": "IZQUIERDA REPUBLICANA",
+   "siglas": "IR",
+   "national_seats_official": 0,
+   "family": "other:IR"
+  },
+  "IZQUIERDA REPUBLICANA DE EUSKADI - IR-E": {
+   "name": "IZQUIERDA REPUBLICANA DE EUSKADI",
+   "siglas": "IR-E",
+   "national_seats_official": 0,
+   "family": "other:IR-E"
+  },
+  "ALIANZA REPUBLICANA - FRONT VALENCIA - IRA-ARDE": {
+   "name": "ALIANZA REPUBLICANA - FRONT VALENCIA",
+   "siglas": "IRA-ARDE",
+   "national_seats_official": 0,
+   "family": "other:IRA-ARDE"
+  },
+  "LIGA COMUNISTA - LC": {
+   "name": "LIGA COMUNISTA",
+   "siglas": "LC",
+   "national_seats_official": 0,
+   "family": "other:LC"
+  },
+  "LIGA COMUNISTA REVOLUCIONARIA - LCR": {
+   "name": "LIGA COMUNISTA REVOLUCIONARIA",
+   "siglas": "LCR",
+   "national_seats_official": 0,
+   "family": "other:LCR"
+  },
+  "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC": {
+   "name": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA",
+   "siglas": "MC-OIC",
+   "national_seats_official": 0,
+   "family": "other:MC-OIC"
+  },
+  "COALICION MCG (MC-OIC) - MCG-OIC": {
+   "name": "COALICION MCG (MC-OIC)",
+   "siglas": "MCG-OIC",
+   "national_seats_official": 0,
+   "family": "other:MCG-OIC"
+  },
+  "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MCPV-OIC": {
+   "name": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA",
+   "siglas": "MCPV-OIC",
+   "national_seats_official": 0,
+   "family": "other:MCPV-OIC"
+  },
+  "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR": {
+   "name": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA",
+   "siglas": "OCE-BR",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA - OCEBR-UCE": {
+   "name": "ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA",
+   "siglas": "OCEBR-UCE",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT": {
+   "name": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES",
+   "siglas": "ORT",
+   "national_seats_official": 0,
+   "family": "other:ORT"
+  },
+  "PARTIDO CANTONAL - P-CANT": {
+   "name": "PARTIDO CANTONAL",
+   "siglas": "P-CANT",
+   "national_seats_official": 0,
+   "family": "other:P-CANT"
+  },
+  "PARTIDO NACIONALISTA DE CASTILLA Y LEON - PANCAL": {
+   "name": "PARTIDO NACIONALISTA DE CASTILLA Y LEON",
+   "siglas": "PANCAL",
+   "national_seats_official": 0,
+   "family": "other:PANCAL"
+  },
+  "PARTIDO ARAGONES REGIONALISTA - PAR": {
+   "name": "PARTIDO ARAGONES REGIONALISTA",
+   "siglas": "PAR",
+   "national_seats_official": 1,
+   "family": "par"
+  },
+  "PARTIDO CARLISTA - PCARL": {
+   "name": "PARTIDO CARLISTA",
+   "siglas": "PCARL",
+   "national_seats_official": 0,
+   "family": "other:PCARL"
+  },
+  "PARTIDO COMUNISTA DE CANARIAS-P.C.E. - PCC-PCE": {
+   "name": "PARTIDO COMUNISTA DE CANARIAS-P.C.E.",
+   "siglas": "PCC-PCE",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "PARTIDO COMUNISTA DE ESPAÑA - PCE": {
+   "name": "PARTIDO COMUNISTA DE ESPAÑA",
+   "siglas": "PCE",
+   "national_seats_official": 15,
+   "family": "pce_iu"
+  },
+  "PARTIDO COMUNISTA DE EUSKADI-EUSKADIKO P. KOMUNI. - PCE-EPK": {
+   "name": "PARTIDO COMUNISTA DE EUSKADI-EUSKADIKO P. KOMUNI.",
+   "siglas": "PCE-EPK",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT": {
+   "name": "PARTIDO COMUNISTA DE LOS TRABAJADORES",
+   "siglas": "PCT",
+   "national_seats_official": 0,
+   "family": "other:PCT"
+  },
+  "PARTIDO DEL PAIS CANARIO - PDPCAN": {
+   "name": "PARTIDO DEL PAIS CANARIO",
+   "siglas": "PDPCAN",
+   "national_seats_official": 0,
+   "family": "other:PDPCAN"
+  },
+  "UNIDADE GALEGA - PG-POG-PSG": {
+   "name": "UNIDADE GALEGA",
+   "siglas": "PG-POG-PSG",
+   "national_seats_official": 0,
+   "family": "other:PG-POG-PSG"
+  },
+  "PARTIDO INDEPENDIENTE PRO POLITICA AUSTERA - PIPPA": {
+   "name": "PARTIDO INDEPENDIENTE PRO POLITICA AUSTERA",
+   "siglas": "PIPPA",
+   "national_seats_official": 0,
+   "family": "other:PIPPA"
+  },
+  "PARTIDO LIBERAL DE CATALUÑA - PLC": {
+   "name": "PARTIDO LIBERAL DE CATALUÑA",
+   "siglas": "PLC",
+   "national_seats_official": 0,
+   "family": "other:PLC"
+  },
+  "PARTIDO LIBERAL - PLIB": {
+   "name": "PARTIDO LIBERAL",
+   "siglas": "PLIB",
+   "national_seats_official": 0,
+   "family": "other:PLIB"
+  },
+  "PARTIT NACIONALISTA DEL PAIS VALENCIA - PNPV": {
+   "name": "PARTIT NACIONALISTA DEL PAIS VALENCIA",
+   "siglas": "PNPV",
+   "national_seats_official": 0,
+   "family": "other:PNPV"
+  },
+  "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - PNV": {
+   "name": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
+   "siglas": "PNV",
+   "national_seats_official": 7,
+   "family": "pnv"
+  },
+  "PARTIDO OBRERO Y CAMPESINO - POC": {
+   "name": "PARTIDO OBRERO Y CAMPESINO",
+   "siglas": "POC",
+   "national_seats_official": 0,
+   "family": "other:POC"
+  },
+  "PARTIDO PROVERISTA - PPROV": {
+   "name": "PARTIDO PROVERISTA",
+   "siglas": "PPROV",
+   "national_seats_official": 0,
+   "family": "other:PPROV"
+  },
+  "PARTIDO RURALISTA ESPAÑOL - PRE": {
+   "name": "PARTIDO RURALISTA ESPAÑOL",
+   "siglas": "PRE",
+   "national_seats_official": 0,
+   "family": "other:PRE"
+  },
+  "PARTIDO ANDALUCISTA - PSA-PA": {
+   "name": "PARTIDO ANDALUCISTA",
+   "siglas": "PSA-PA",
+   "national_seats_official": 5,
+   "family": "pa"
+  },
+  "COALICION POR ARAGON - PSAR - PSDA": {
+   "name": "COALICION POR ARAGON - PSAR",
+   "siglas": "PSDA",
+   "national_seats_official": 0,
+   "family": "other:PSDA"
+  },
+  "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE": {
+   "name": "PARTIT DELS SOCIALISTES DE CATALUNYA",
+   "siglas": "PSC-PSOE",
+   "national_seats_official": 17,
+   "family": "psoe"
+  },
+  "PARTIDO SOCIALISTA DE EUSKADI - PSE-PSOE": {
+   "name": "PARTIDO SOCIALISTA DE EUSKADI",
+   "siglas": "PSE-PSOE",
+   "national_seats_official": 5,
+   "family": "psoe"
+  },
+  "PARTIDO SINDICALISTA - PSIN": {
+   "name": "PARTIDO SINDICALISTA",
+   "siglas": "PSIN",
+   "national_seats_official": 0,
+   "family": "other:PSIN"
+  },
+  "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE": {
+   "name": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+   "siglas": "PSOE",
+   "national_seats_official": 99,
+   "family": "psoe"
+  },
+  "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H": {
+   "name": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO)",
+   "siglas": "PSOE-H",
+   "national_seats_official": 0,
+   "family": "other:PSOE-H"
+  },
+  "PARTIT SOCIALIST UNIFICAT DE CATALUNYA - PSUC-PCE": {
+   "name": "PARTIT SOCIALIST UNIFICAT DE CATALUNYA",
+   "siglas": "PSUC-PCE",
+   "national_seats_official": 8,
+   "family": "pce_iu"
+  },
+  "PARTIT DEL TREBALL DE CATALUNYA - PTC-PTE": {
+   "name": "PARTIT DEL TREBALL DE CATALUNYA",
+   "siglas": "PTC-PTE",
+   "national_seats_official": 0,
+   "family": "other:PTC-PTE"
+  },
+  "PARTIDO DEL TRABAJO DE ESPAÑA - PTE": {
+   "name": "PARTIDO DEL TRABAJO DE ESPAÑA",
+   "siglas": "PTE",
+   "national_seats_official": 0,
+   "family": "other:PTE"
+  },
+  "SOCIALISTAS DE MALLORCA I MENORCA - SMIM": {
+   "name": "SOCIALISTAS DE MALLORCA I MENORCA",
+   "siglas": "SMIM",
+   "national_seats_official": 0,
+   "family": "other:SMIM"
+  },
+  "UNION DE CENTRO DEMOCRATICO - UCD": {
+   "name": "UNION DE CENTRO DEMOCRATICO",
+   "siglas": "UCD",
+   "national_seats_official": 156,
+   "family": "ucd"
+  },
+  "UNIFICACION COMUNISTA DE ESPAÑA - UCE": {
+   "name": "UNIFICACION COMUNISTA DE ESPAÑA",
+   "siglas": "UCE",
+   "national_seats_official": 0,
+   "family": "pce_iu"
+  },
+  "FALANGE ESPAÑOLA INDEPENDIENTE-UNIDAD FALANGISTA - UF-FI-AT": {
+   "name": "FALANGE ESPAÑOLA INDEPENDIENTE-UNIDAD FALANGISTA",
+   "siglas": "UF-FI-AT",
+   "national_seats_official": 0,
+   "family": "other:UF-FI-AT"
+  },
+  "UNION FORAL PAIS VASCO - UFV": {
+   "name": "UNION FORAL PAIS VASCO",
+   "siglas": "UFV",
+   "national_seats_official": 0,
+   "family": "other:UFV"
+  },
+  "UNION PARA LA LIBERTAD DE EXPRESION - ULE": {
+   "name": "UNION PARA LA LIBERTAD DE EXPRESION",
+   "siglas": "ULE",
+   "national_seats_official": 0,
+   "family": "other:ULE"
+  },
+  "PARTIDO UNION NACIONAL - UN": {
+   "name": "PARTIDO UNION NACIONAL",
+   "siglas": "UN",
+   "national_seats_official": 1,
+   "family": "other:UN"
+  },
+  "UNION NAVARRA DE IZQUIERDA - UNAI": {
+   "name": "UNION NAVARRA DE IZQUIERDA",
+   "siglas": "UNAI",
+   "national_seats_official": 0,
+   "family": "other:UNAI"
+  },
+  "UNION DEL PUEBLO NAVARRO - UPN": {
+   "name": "UNION DEL PUEBLO NAVARRO",
+   "siglas": "UPN",
+   "national_seats_official": 1,
+   "family": "other:UPN"
+  },
+  "UNIO REGIONAL VALENCIANISTA - URV": {
+   "name": "UNIO REGIONAL VALENCIANISTA",
+   "siglas": "URV",
+   "national_seats_official": 0,
+   "family": "other:URV"
+  }
+ },
+ "provinces": [
+  {
+   "code": 1,
+   "name": "Araba/Álava",
+   "seats": 4,
+   "electors": 174145,
+   "electors_cer": 174145,
+   "voters": 119892,
+   "valid": 116601,
+   "null": 3291,
+   "blank": 481,
+   "to_lists": 116120,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 29625,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - PNV",
+     "votes": 26722,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI - PSE-PSOE",
+     "votes": 24891,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "HERRI BATASUNA - HB",
+     "votes": 11594,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION FORAL PAIS VASCO - UFV",
+     "votes": 7205,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "EUSKADIKO EZKERRA - EE",
+     "votes": 5442,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE EUSKADI-EUSKADIKO P. KOMUNI. - PCE-EPK",
+     "votes": 3877,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 1246,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1218,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 1061,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 972,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 777,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 683,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 601,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO PROVERISTA - PPROV",
+     "votes": 199,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 7,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 2,
+   "name": "Albacete",
+   "seats": 4,
+   "electors": 238682,
+   "electors_cer": 238682,
+   "voters": 170678,
+   "valid": 169109,
+   "null": 1569,
+   "blank": 359,
+   "to_lists": 168750,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 65883,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 65465,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 20945,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 8224,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 3753,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 2205,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 455,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 338,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 311,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIFICACION COMUNISTA DE ESPAÑA - UCE",
+     "votes": 286,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 284,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 241,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 195,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 165,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 3,
+   "name": "Alicante/Alacant",
+   "seats": 9,
+   "electors": 762982,
+   "electors_cer": 762982,
+   "voters": 560714,
+   "valid": 553932,
+   "null": 6782,
+   "blank": 1110,
+   "to_lists": 552822,
+   "seats_official": 9,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 218137,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 207570,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 62018,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 28917,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 10759,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 5196,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 3538,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 3123,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL - BEAN",
+     "votes": 2568,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MCPV-OIC",
+     "votes": 2534,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 2439,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1628,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1531,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 1017,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 925,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA - OCEBR-UCE",
+     "votes": 922,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 4,
+   "name": "Almería",
+   "seats": 5,
+   "electors": 278280,
+   "electors_cer": 278280,
+   "voters": 184489,
+   "valid": 182899,
+   "null": 1590,
+   "blank": 360,
+   "to_lists": 182539,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 80854,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 67782,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 13534,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 8067,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PSA-PA",
+     "votes": 5074,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 3097,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO LIBERAL - PLIB",
+     "votes": 1484,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 872,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 731,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 413,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 302,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION PARA LA LIBERTAD DE EXPRESION - ULE",
+     "votes": 185,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 144,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 5,
+   "name": "Ávila",
+   "seats": 3,
+   "electors": 146183,
+   "electors_cer": 146183,
+   "voters": 103007,
+   "valid": 101805,
+   "null": 1202,
+   "blank": 499,
+   "to_lists": 101306,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 67001,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 20341,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 6995,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 3661,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 1599,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 429,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 278,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 271,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 265,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 232,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 125,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 109,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 6,
+   "name": "Badajoz",
+   "seats": 7,
+   "electors": 461577,
+   "electors_cer": 461577,
+   "voters": 332132,
+   "valid": 328892,
+   "null": 3240,
+   "blank": 573,
+   "to_lists": 328319,
+   "seats_official": 7,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 146699,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 122680,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 30873,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 11194,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 6220,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 4779,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 3183,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1852,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 470,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 369,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 7,
+   "name": "Balears, Illes",
+   "seats": 6,
+   "electors": 452061,
+   "electors_cer": 452061,
+   "voters": 314850,
+   "valid": 300331,
+   "null": 14519,
+   "blank": 1134,
+   "to_lists": 299197,
+   "seats_official": 6,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 146927,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 88232,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 27554,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 14757,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "SOCIALISTAS DE MALLORCA I MENORCA - SMIM",
+     "votes": 10022,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 3165,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1793,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 1544,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 1257,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 1179,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1070,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 893,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION PARA LA LIBERTAD DE EXPRESION - ULE",
+     "votes": 804,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 8,
+   "name": "Barcelona",
+   "seats": 33,
+   "electors": 3466533,
+   "electors_cer": 3466533,
+   "voters": 2337309,
+   "valid": 2294556,
+   "null": 42753,
+   "blank": 9714,
+   "to_lists": 2284842,
+   "seats_official": 33,
+   "lists": [
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 694847,
+     "cera": 0,
+     "seats": 12
+    },
+    {
+     "id": "PARTIT SOCIALIST UNIFICAT DE CATALUNYA - PSUC-PCE",
+     "votes": 436908,
+     "cera": 0,
+     "seats": 7
+    },
+    {
+     "id": "CENTRISTES DE CATALUNYA - CC-UCD",
+     "votes": 387543,
+     "cera": 0,
+     "seats": 6
+    },
+    {
+     "id": "COALICION CONVERGENCIA Y UNIO - CIU",
+     "votes": 362427,
+     "cera": 0,
+     "seats": 6
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA - FRONT NACIONAL - ERFN",
+     "votes": 88770,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 84195,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL - BEAN",
+     "votes": 41430,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT DEL TREBALL DE CATALUNYA - PTC-PTE",
+     "votes": 36001,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 29868,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 20743,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 15019,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 11122,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 10714,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 10022,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 8120,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIFICACION COMUNISTA DE ESPAÑA - UCE",
+     "votes": 6515,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SINDICALISTA - PSIN",
+     "votes": 5932,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 5775,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ESTAT CATALA - E CATALA",
+     "votes": 5767,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "DEMOCRACIAL SOCIAL CRISTIANA DE CATALUÑA - DSCC",
+     "votes": 4976,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 3908,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO LIBERAL DE CATALUÑA - PLC",
+     "votes": 3267,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 2554,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "EUSKADIKO EZKERRA - EE",
+     "votes": 2550,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO INDEPENDIENTE PRO POLITICA AUSTERA - PIPPA",
+     "votes": 2409,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION PARA LA LIBERTAD DE EXPRESION - ULE",
+     "votes": 1838,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO PROVERISTA - PPROV",
+     "votes": 1622,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 9,
+   "name": "Burgos",
+   "seats": 4,
+   "electors": 269771,
+   "electors_cer": 269771,
+   "voters": 183336,
+   "valid": 180249,
+   "null": 3087,
+   "blank": 1026,
+   "to_lists": 179223,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 95425,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 41394,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 14759,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 7189,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 6900,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO NACIONALISTA DE CASTILLA Y LEON - PANCAL",
+     "votes": 2636,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 2288,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 2250,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 2215,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 1139,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO RURALISTA ESPAÑOL - PRE",
+     "votes": 963,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 837,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 729,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 499,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 10,
+   "name": "Cáceres",
+   "seats": 5,
+   "electors": 311681,
+   "electors_cer": 311681,
+   "voters": 209735,
+   "valid": 207007,
+   "null": 2728,
+   "blank": 456,
+   "to_lists": 206551,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 97592,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 78670,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 10777,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 8490,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 5656,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1503,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1427,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 974,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 746,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA AUTENTICA - FEA",
+     "votes": 716,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 11,
+   "name": "Cádiz",
+   "seats": 8,
+   "electors": 643731,
+   "electors_cer": 643731,
+   "voters": 422011,
+   "valid": 413958,
+   "null": 8053,
+   "blank": 972,
+   "to_lists": 412986,
+   "seats_official": 8,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 124693,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 121800,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PSA-PA",
+     "votes": 81598,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 43824,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 13465,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 13254,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 4538,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 1732,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 1458,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 1133,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 1040,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 970,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 767,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 729,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ACCION REPUBLICANA DEMOCRATICA ESPAÑOLA - ARDE",
+     "votes": 707,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 661,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 617,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 12,
+   "name": "Castellón/Castelló",
+   "seats": 5,
+   "electors": 309494,
+   "electors_cer": 309494,
+   "voters": 243601,
+   "valid": 240299,
+   "null": 3302,
+   "blank": 791,
+   "to_lists": 239508,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 111359,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 85727,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 17361,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 8382,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 5033,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 2913,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 1275,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL - BEAN",
+     "votes": 1060,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1012,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 962,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 957,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MCPV-OIC",
+     "votes": 921,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 887,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 480,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 421,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO OBRERO Y CAMPESINO - POC",
+     "votes": 417,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 341,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 13,
+   "name": "Ciudad Real",
+   "seats": 5,
+   "electors": 360747,
+   "electors_cer": 360747,
+   "voters": 246203,
+   "valid": 243851,
+   "null": 2352,
+   "blank": 453,
+   "to_lists": 243398,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 100896,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 95996,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 19171,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 11659,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 10004,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 2238,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1296,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 910,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 840,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 388,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 14,
+   "name": "Córdoba",
+   "seats": 7,
+   "electors": 512633,
+   "electors_cer": 512633,
+   "voters": 373627,
+   "valid": 369849,
+   "null": 3778,
+   "blank": 568,
+   "to_lists": 369281,
+   "seats_official": 7,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 111237,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 110734,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 70554,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PSA-PA",
+     "votes": 36826,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 20909,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 7427,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 4080,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 3168,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 1078,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 1063,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 634,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 581,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 523,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 467,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 15,
+   "name": "A Coruña",
+   "seats": 9,
+   "electors": 820874,
+   "electors_cer": 820874,
+   "voters": 437702,
+   "valid": 429383,
+   "null": 8319,
+   "blank": 402,
+   "to_lists": 428981,
+   "seats_official": 9,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 200120,
+     "cera": 0,
+     "seats": 6
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 76873,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 50588,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "UNIDADE GALEGA - PG-POG-PSG",
+     "votes": 28136,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "BLOQUE NACIONAL POPULAR GALLEGO - BNPG",
+     "votes": 23247,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 20213,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 12368,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 4285,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 3043,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 2271,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION MCG (MC-OIC) - MCG-OIC",
+     "votes": 2254,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 1490,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 1446,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1423,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 1224,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 16,
+   "name": "Cuenca",
+   "seats": 4,
+   "electors": 167946,
+   "electors_cer": 167946,
+   "voters": 124450,
+   "valid": 122718,
+   "null": 1732,
+   "blank": 518,
+   "to_lists": 122200,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 64273,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 38654,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 10049,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 7388,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA AUTENTICA - FEA",
+     "votes": 698,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 319,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 265,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 196,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 181,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 177,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 17,
+   "name": "Girona",
+   "seats": 5,
+   "electors": 336539,
+   "electors_cer": 336539,
+   "voters": 240636,
+   "valid": 236594,
+   "null": 4042,
+   "blank": 728,
+   "to_lists": 235866,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 66328,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "CENTRISTES DE CATALUNYA - CC-UCD",
+     "votes": 58939,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "COALICION CONVERGENCIA Y UNIO - CIU",
+     "votes": 58735,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIT SOCIALIST UNIFICAT DE CATALUNYA - PSUC-PCE",
+     "votes": 22261,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA - FRONT NACIONAL - ERFN",
+     "votes": 9964,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 7927,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 2372,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL - BEAN",
+     "votes": 1939,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 1455,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 1440,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 1374,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT DEL TREBALL DE CATALUNYA - PTC-PTE",
+     "votes": 1229,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 517,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 513,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 457,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 416,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 18,
+   "name": "Granada",
+   "seats": 7,
+   "electors": 524797,
+   "electors_cer": 524797,
+   "voters": 360733,
+   "valid": 358073,
+   "null": 2660,
+   "blank": 440,
+   "to_lists": 357633,
+   "seats_official": 7,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 131107,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 128002,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 45384,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PSA-PA",
+     "votes": 22136,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 16958,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 4381,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 3161,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 2123,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 1066,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIFICACION COMUNISTA DE ESPAÑA - UCE",
+     "votes": 820,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 592,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 430,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO OBRERO Y CAMPESINO - POC",
+     "votes": 418,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 390,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 304,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION PARA LA LIBERTAD DE EXPRESION - ULE",
+     "votes": 187,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 174,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 19,
+   "name": "Guadalajara",
+   "seats": 3,
+   "electors": 108095,
+   "electors_cer": 108095,
+   "voters": 78357,
+   "valid": 77458,
+   "null": 899,
+   "blank": 286,
+   "to_lists": 77172,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 36361,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 18155,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 8416,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 6699,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 5131,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 666,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 513,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 421,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 301,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA AUTENTICA - FEA",
+     "votes": 246,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 156,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 107,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 20,
+   "name": "Gipuzkoa",
+   "seats": 7,
+   "electors": 507142,
+   "electors_cer": 507142,
+   "voters": 334773,
+   "valid": 328647,
+   "null": 6126,
+   "blank": 761,
+   "to_lists": 327886,
+   "seats_official": 7,
+   "lists": [
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - PNV",
+     "votes": 87090,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI - PSE-PSOE",
+     "votes": 59863,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "HERRI BATASUNA - HB",
+     "votes": 57811,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 50551,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "EUSKADIKO EZKERRA - EE",
+     "votes": 42293,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE EUSKADI-EUSKADIKO P. KOMUNI. - PCE-EPK",
+     "votes": 10034,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 4754,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 4124,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION FORAL PAIS VASCO - UFV",
+     "votes": 3419,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 2765,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 2397,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 2000,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA DE EUSKADI - IR-E",
+     "votes": 498,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 287,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 21,
+   "name": "Huelva",
+   "seats": 5,
+   "electors": 282075,
+   "electors_cer": 282075,
+   "voters": 186498,
+   "valid": 184404,
+   "null": 2094,
+   "blank": 332,
+   "to_lists": 184072,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 68756,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 65302,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PSA-PA",
+     "votes": 17720,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 12913,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 6080,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 4330,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 3010,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 2009,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1099,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 718,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 539,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 505,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 393,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 375,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 314,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION PARA LA LIBERTAD DE EXPRESION - ULE",
+     "votes": 9,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 22,
+   "name": "Huesca",
+   "seats": 3,
+   "electors": 168014,
+   "electors_cer": 168014,
+   "voters": 119654,
+   "valid": 117782,
+   "null": 1872,
+   "blank": 462,
+   "to_lists": 117320,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 56449,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 40885,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 7724,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 5280,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION POR ARAGON - PSAR - PSDA",
+     "votes": 1363,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 1308,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 1017,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 900,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 665,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 629,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 263,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 247,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 247,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 177,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 166,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 23,
+   "name": "Jaén",
+   "seats": 7,
+   "electors": 464993,
+   "electors_cer": 464993,
+   "voters": 332326,
+   "valid": 329075,
+   "null": 3251,
+   "blank": 357,
+   "to_lists": 328718,
+   "seats_official": 7,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 137861,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 111209,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 42466,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 11752,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PSA-PA",
+     "votes": 11335,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 9294,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1388,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 1088,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 579,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 528,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 422,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 398,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 398,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 24,
+   "name": "León",
+   "seats": 6,
+   "electors": 410142,
+   "electors_cer": 410142,
+   "voters": 261085,
+   "valid": 257471,
+   "null": 3614,
+   "blank": 1075,
+   "to_lists": 256396,
+   "seats_official": 6,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 129085,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 71533,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 29313,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 15157,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 3029,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 1408,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1405,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO RURALISTA ESPAÑOL - PRE",
+     "votes": 1379,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1262,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1227,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 630,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 515,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 335,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION PARA LA LIBERTAD DE EXPRESION - ULE",
+     "votes": 118,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 25,
+   "name": "Lleida",
+   "seats": 4,
+   "electors": 267584,
+   "electors_cer": 267584,
+   "voters": 174656,
+   "valid": 172170,
+   "null": 2486,
+   "blank": 679,
+   "to_lists": 171491,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "CENTRISTES DE CATALUNYA - CC-UCD",
+     "votes": 54540,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 42937,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION CONVERGENCIA Y UNIO - CIU",
+     "votes": 27399,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIT SOCIALIST UNIFICAT DE CATALUNYA - PSUC-PCE",
+     "votes": 18340,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA - FRONT NACIONAL - ERFN",
+     "votes": 13336,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 5509,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT DEL TREBALL DE CATALUNYA - PTC-PTE",
+     "votes": 1914,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 1875,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL - BEAN",
+     "votes": 1476,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 1066,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 618,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 562,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ESTAT CATALA - E CATALA",
+     "votes": 561,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 461,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 371,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 355,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION PARA LA LIBERTAD DE EXPRESION - ULE",
+     "votes": 171,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 26,
+   "name": "La Rioja",
+   "seats": 4,
+   "electors": 186097,
+   "electors_cer": 186097,
+   "voters": 136419,
+   "valid": 134739,
+   "null": 1680,
+   "blank": 646,
+   "to_lists": 134093,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 64735,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 39245,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 18686,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 4810,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 1569,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1546,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1053,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 982,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 583,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 462,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 274,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO PROVERISTA - PPROV",
+     "votes": 148,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 27,
+   "name": "Lugo",
+   "seats": 5,
+   "electors": 328638,
+   "electors_cer": 328638,
+   "voters": 161880,
+   "valid": 159620,
+   "null": 2260,
+   "blank": 500,
+   "to_lists": 159120,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 79964,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 30731,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 27920,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "BLOQUE NACIONAL POPULAR GALLEGO - BNPG",
+     "votes": 11834,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIDADE GALEGA - PG-POG-PSG",
+     "votes": 2911,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 2441,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 816,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 658,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 407,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 286,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION MCG (MC-OIC) - MCG-OIC",
+     "votes": 264,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA - LC",
+     "votes": 249,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 228,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA - UNIDAD FALANGISTA - FE-UF",
+     "votes": 216,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO PROVERISTA - PPROV",
+     "votes": 195,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 28,
+   "name": "Madrid",
+   "seats": 32,
+   "electors": 3177732,
+   "electors_cer": 3177732,
+   "voters": 2328229,
+   "valid": 2307644,
+   "null": 20585,
+   "blank": 8691,
+   "to_lists": 2298953,
+   "seats_official": 32,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 769328,
+     "cera": 0,
+     "seats": 12
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 764830,
+     "cera": 0,
+     "seats": 12
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 310496,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 198345,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 110730,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 48354,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 25832,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 13322,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 9095,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 7950,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIFICACION COMUNISTA DE ESPAÑA - UCE",
+     "votes": 6680,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 5264,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO LIBERAL - PLIB",
+     "votes": 4873,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 4691,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 4675,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO SINDICALISTA - PSIN",
+     "votes": 3845,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "EUSKADIKO EZKERRA - EE",
+     "votes": 3029,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA - LC",
+     "votes": 2705,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION PARA LA LIBERTAD DE EXPRESION - ULE",
+     "votes": 1716,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 1683,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO PROVERISTA - PPROV",
+     "votes": 1510,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 29,
+   "name": "Málaga",
+   "seats": 8,
+   "electors": 651876,
+   "electors_cer": 651876,
+   "voters": 419157,
+   "valid": 413179,
+   "null": 5978,
+   "blank": 877,
+   "to_lists": 412302,
+   "seats_official": 8,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 148497,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 120201,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 53036,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PSA-PA",
+     "votes": 49552,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 16304,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 7338,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 6948,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 4628,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 1408,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 1174,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 953,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 932,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 605,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 466,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION PARA LA LIBERTAD DE EXPRESION - ULE",
+     "votes": 260,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 30,
+   "name": "Murcia",
+   "seats": 8,
+   "electors": 635376,
+   "electors_cer": 635376,
+   "voters": 461971,
+   "valid": 456209,
+   "null": 5762,
+   "blank": 2082,
+   "to_lists": 454127,
+   "seats_official": 8,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 178621,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 178229,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 36090,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 25903,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 7784,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 6925,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CANTONAL - P-CANT",
+     "votes": 6290,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 4715,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 1847,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1841,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIFICACION COMUNISTA DE ESPAÑA - UCE",
+     "votes": 1684,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1469,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 1157,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 1050,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 522,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 31,
+   "name": "Navarra",
+   "seats": 5,
+   "electors": 363713,
+   "electors_cer": 363713,
+   "voters": 257005,
+   "valid": 252992,
+   "null": 4013,
+   "blank": 821,
+   "to_lists": 252171,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 83302,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 55399,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "UNION DEL PUEBLO NAVARRO - UPN",
+     "votes": 28248,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "HERRI BATASUNA - HB",
+     "votes": 22425,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - PNV",
+     "votes": 21305,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 19522,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION NAVARRA DE IZQUIERDA - UNAI",
+     "votes": 10970,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE EUSKADI-EUSKADIKO P. KOMUNI. - PCE-EPK",
+     "votes": 5619,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 2962,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 1040,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA - LC",
+     "votes": 660,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 514,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO PROVERISTA - PPROV",
+     "votes": 205,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 32,
+   "name": "Ourense",
+   "seats": 5,
+   "electors": 346660,
+   "electors_cer": 346660,
+   "voters": 143391,
+   "valid": 143391,
+   "null": 0,
+   "blank": 0,
+   "to_lists": 143391,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 75271,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 26901,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 23292,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "BLOQUE NACIONAL POPULAR GALLEGO - BNPG",
+     "votes": 7899,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 3829,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIDADE GALEGA - PG-POG-PSG",
+     "votes": 3348,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 741,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION MCG (MC-OIC) - MCG-OIC",
+     "votes": 622,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 606,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 465,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 417,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 33,
+   "name": "Asturias",
+   "seats": 10,
+   "electors": 868893,
+   "electors_cer": 868893,
+   "voters": 545179,
+   "valid": 537364,
+   "null": 7815,
+   "blank": 1196,
+   "to_lists": 536168,
+   "seats_official": 10,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 200346,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 177459,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 73744,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 46365,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 11178,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 6003,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 3102,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 3101,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CONCEYU NACIONALISTA ASTUR - CNA",
+     "votes": 3049,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 2518,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 1740,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1623,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1489,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 1312,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA INDEPENDIENTE-UNIDAD FALANGISTA - UF-FI-AT",
+     "votes": 1188,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIFICACION COMUNISTA DE ESPAÑA - UCE",
+     "votes": 1149,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION PARA LA LIBERTAD DE EXPRESION - ULE",
+     "votes": 802,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 34,
+   "name": "Palencia",
+   "seats": 3,
+   "electors": 141783,
+   "electors_cer": 141783,
+   "voters": 100877,
+   "valid": 99290,
+   "null": 1587,
+   "blank": 648,
+   "to_lists": 98642,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 51069,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 25888,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 9351,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 4517,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 3746,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1033,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 571,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO OBRERO Y CAMPESINO - POC",
+     "votes": 493,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO RURALISTA ESPAÑOL - PRE",
+     "votes": 466,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 367,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 325,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 302,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 244,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 153,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO PROVERISTA - PPROV",
+     "votes": 117,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 35,
+   "name": "Las Palmas",
+   "seats": 6,
+   "electors": 421003,
+   "electors_cer": 421003,
+   "voters": 296783,
+   "valid": 287790,
+   "null": 8993,
+   "blank": 1024,
+   "to_lists": 286766,
+   "seats_official": 6,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 171842,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 41616,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "UNION DEL PUEBLO CANARIO - C-UPC",
+     "votes": 38304,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO DEL PAIS CANARIO - PDPCAN",
+     "votes": 10099,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 8607,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE CANARIAS-P.C.E. - PCC-PCE",
+     "votes": 8245,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 2218,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1315,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1165,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 1019,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 826,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 774,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION PARA LA LIBERTAD DE EXPRESION - ULE",
+     "votes": 736,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 36,
+   "name": "Pontevedra",
+   "seats": 8,
+   "electors": 617127,
+   "electors_cer": 617127,
+   "voters": 296770,
+   "valid": 291182,
+   "null": 5588,
+   "blank": 884,
+   "to_lists": 290298,
+   "seats_official": 8,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 137769,
+     "cera": 0,
+     "seats": 5
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 49213,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 37046,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "UNIDADE GALEGA - PG-POG-PSG",
+     "votes": 21160,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "BLOQUE NACIONAL POPULAR GALLEGO - BNPG",
+     "votes": 17909,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 16111,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 2733,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 2637,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION MCG (MC-OIC) - MCG-OIC",
+     "votes": 1693,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 1099,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1081,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 970,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 877,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 37,
+   "name": "Salamanca",
+   "seats": 4,
+   "electors": 277145,
+   "electors_cer": 277145,
+   "voters": 198518,
+   "valid": 195098,
+   "null": 3420,
+   "blank": 1210,
+   "to_lists": 193888,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 104328,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 51866,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 14992,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 7837,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CANDIDATURA INDEPENDIENTE DEL CAMPO - CIC",
+     "votes": 6115,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 2642,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 1946,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1133,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 831,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 692,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 587,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 487,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 432,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 38,
+   "name": "Santa Cruz de Tenerife",
+   "seats": 7,
+   "electors": 474841,
+   "electors_cer": 474841,
+   "voters": 250940,
+   "valid": 246409,
+   "null": 4531,
+   "blank": 669,
+   "to_lists": 245740,
+   "seats_official": 7,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 139908,
+     "cera": 0,
+     "seats": 5
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 53604,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "UNION DEL PUEBLO CANARIO - C-UPC",
+     "votes": 20649,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE CANARIAS-P.C.E. - PCC-PCE",
+     "votes": 11560,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 11204,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 3482,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1796,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1644,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 1041,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 852,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 39,
+   "name": "Cantabria",
+   "seats": 5,
+   "electors": 375666,
+   "electors_cer": 375666,
+   "voters": 264658,
+   "valid": 259307,
+   "null": 5351,
+   "blank": 1175,
+   "to_lists": 258132,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 108552,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 78512,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "AGRUPACION INDEPENDIENTE DERECHAS - AID",
+     "votes": 26707,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 17140,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 10106,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 4014,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 3735,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 3267,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1387,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 1013,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 872,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 772,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 752,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA - UNIDAD FALANGISTA - FE-UF",
+     "votes": 660,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 643,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 40,
+   "name": "Segovia",
+   "seats": 3,
+   "electors": 111360,
+   "electors_cer": 111360,
+   "voters": 84286,
+   "valid": 83258,
+   "null": 1028,
+   "blank": 567,
+   "to_lists": 82691,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 49375,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 19216,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 5458,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 3450,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO RURALISTA ESPAÑOL - PRE",
+     "votes": 2912,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 948,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 532,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 306,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 299,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 195,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 41,
+   "name": "Sevilla",
+   "seats": 12,
+   "electors": 978772,
+   "electors_cer": 978772,
+   "voters": 698818,
+   "valid": 692141,
+   "null": 6677,
+   "blank": 1051,
+   "to_lists": 691090,
+   "seats_official": 12,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 203468,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 191099,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 110731,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO ANDALUCISTA - PSA-PA",
+     "votes": 101601,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 32428,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 27337,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 9225,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 3706,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIFICACION COMUNISTA DE ESPAÑA - UCE",
+     "votes": 2226,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 2045,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 1134,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1086,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 1031,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1029,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO OBRERO Y CAMPESINO - POC",
+     "votes": 986,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 774,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 741,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO PROVERISTA - PPROV",
+     "votes": 443,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 42,
+   "name": "Soria",
+   "seats": 3,
+   "electors": 81764,
+   "electors_cer": 81764,
+   "voters": 56946,
+   "valid": 55520,
+   "null": 1426,
+   "blank": 588,
+   "to_lists": 54932,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 31756,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 14187,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 5567,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 1550,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 664,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 341,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 320,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 301,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 246,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 43,
+   "name": "Tarragona",
+   "seats": 5,
+   "electors": 372005,
+   "electors_cer": 372005,
+   "voters": 251500,
+   "valid": 247815,
+   "null": 3685,
+   "blank": 591,
+   "to_lists": 247224,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "PARTIT DELS SOCIALISTES DE CATALUNYA - PSC-PSOE",
+     "votes": 71417,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "CENTRISTES DE CATALUNYA - CC-UCD",
+     "votes": 69926,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIT SOCIALIST UNIFICAT DE CATALUNYA - PSUC-PCE",
+     "votes": 35283,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION CONVERGENCIA Y UNIO - CIU",
+     "votes": 34792,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ESQUERRA REPUBLICANA DE CATALUNYA - FRONT NACIONAL - ERFN",
+     "votes": 11382,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 9998,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 2311,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL - BEAN",
+     "votes": 2117,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 1746,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 1622,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 1295,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT DEL TREBALL DE CATALUNYA - PTC-PTE",
+     "votes": 1201,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 1099,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1038,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 921,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 410,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 375,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION PARA LA LIBERTAD DE EXPRESION - ULE",
+     "votes": 291,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 44,
+   "name": "Teruel",
+   "seats": 3,
+   "electors": 122441,
+   "electors_cer": 122441,
+   "voters": 85295,
+   "valid": 84350,
+   "null": 945,
+   "blank": 448,
+   "to_lists": 83902,
+   "seats_official": 3,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 46775,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 22886,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 6971,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 2737,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 2000,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION POR ARAGON - PSAR - PSDA",
+     "votes": 615,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 475,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 322,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 247,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 246,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 197,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 152,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 151,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 128,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 45,
+   "name": "Toledo",
+   "seats": 5,
+   "electors": 345126,
+   "electors_cer": 345126,
+   "voters": 268645,
+   "valid": 265700,
+   "null": 2945,
+   "blank": 499,
+   "to_lists": 265201,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 110700,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 85288,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 28961,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 19383,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 14933,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 1753,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 1692,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1421,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 637,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA AUTENTICA - FEA",
+     "votes": 433,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 46,
+   "name": "Valencia/València",
+   "seats": 15,
+   "electors": 1460284,
+   "electors_cer": 1460284,
+   "voters": 1092469,
+   "valid": 1078478,
+   "null": 13991,
+   "blank": 3308,
+   "to_lists": 1075170,
+   "seats_official": 15,
+   "lists": [
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 394813,
+     "cera": 0,
+     "seats": 7
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 364175,
+     "cera": 0,
+     "seats": 6
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 145141,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 47017,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 27447,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNIO REGIONAL VALENCIANISTA - URV",
+     "votes": 15694,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIT NACIONALISTA DEL PAIS VALENCIA - PNPV",
+     "votes": 13828,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 11774,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MCPV-OIC",
+     "votes": 8900,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 6657,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 6636,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 6350,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "BLOC D'ESQUERRAD'ALLIBERAMENT NACIONAL - BEAN",
+     "votes": 5992,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 5076,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ALIANZA REPUBLICANA - FRONT VALENCIA - IRA-ARDE",
+     "votes": 4119,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO LIBERAL - PLIB",
+     "votes": 2947,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 2329,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 2324,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 2119,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZ. COMUNISTA DE ESPAÑA B.R.-UNIF.COMUNISTA - OCEBR-UCE",
+     "votes": 1832,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 47,
+   "name": "Valladolid",
+   "seats": 5,
+   "electors": 334363,
+   "electors_cer": 334363,
+   "voters": 247117,
+   "valid": 244744,
+   "null": 2373,
+   "blank": 1438,
+   "to_lists": 243306,
+   "seats_official": 5,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 93062,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 71230,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 19706,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 18229,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO NACIONALISTA DE CASTILLA Y LEON - PANCAL",
+     "votes": 13380,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 8931,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO RURALISTA ESPAÑOL - PRE",
+     "votes": 3528,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 3117,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 2802,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 1755,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 1570,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 1164,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 1045,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 1032,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO LIBERAL - PLIB",
+     "votes": 745,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 740,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA AUTENTICA - FEA",
+     "votes": 643,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 627,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 48,
+   "name": "Bizkaia",
+   "seats": 10,
+   "electors": 866185,
+   "electors_cer": 866185,
+   "voters": 565885,
+   "valid": 553407,
+   "null": 12478,
+   "blank": 1127,
+   "to_lists": 552280,
+   "seats_official": 10,
+   "lists": [
+    {
+     "id": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO - PNV",
+     "votes": 161480,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO SOCIALISTA DE EUSKADI - PSE-PSOE",
+     "votes": 105481,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 88431,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "HERRI BATASUNA - HB",
+     "votes": 80280,
+     "cera": 0,
+     "seats": 2
+    },
+    {
+     "id": "EUSKADIKO EZKERRA - EE",
+     "votes": 32363,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE EUSKADI-EUSKADIKO P. KOMUNI. - PCE-EPK",
+     "votes": 31942,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION FORAL PAIS VASCO - UFV",
+     "votes": 23484,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 7521,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 7292,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 4131,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 3039,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 2932,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 1380,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA DE EUSKADI - IR-E",
+     "votes": 1229,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 795,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO PROVERISTA - PPROV",
+     "votes": 500,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 49,
+   "name": "Zamora",
+   "seats": 4,
+   "electors": 179653,
+   "electors_cer": 179653,
+   "voters": 123173,
+   "valid": 120680,
+   "null": 2493,
+   "blank": 881,
+   "to_lists": 119799,
+   "seats_official": 4,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 61025,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 27143,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 19603,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 3506,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO LIBERAL - PLIB",
+     "votes": 2458,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 2111,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO RURALISTA ESPAÑOL - PRE",
+     "votes": 1076,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 591,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 563,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 488,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 463,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 400,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 372,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 50,
+   "name": "Zaragoza",
+   "seats": 8,
+   "electors": 609306,
+   "electors_cer": 609306,
+   "voters": 431657,
+   "valid": 424731,
+   "null": 6926,
+   "blank": 1635,
+   "to_lists": 423096,
+   "seats_official": 8,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 153457,
+     "cera": 0,
+     "seats": 4
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 113600,
+     "cera": 0,
+     "seats": 3
+    },
+    {
+     "id": "PARTIDO ARAGONES REGIONALISTA - PAR",
+     "votes": 38042,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 34000,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 22969,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 19883,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION POR ARAGON - PSAR - PSDA",
+     "votes": 17242,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 7843,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PART. SOCIALISTA OBRERO ESPAÑOL(SECTOR HISTORICO) - PSOE-H",
+     "votes": 4022,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 2780,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 2432,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "IZQUIERDA REPUBLICANA - IR",
+     "votes": 2086,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE LOS TRABAJADORES - PCT",
+     "votes": 1416,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "FALANGE ESPAÑOLA DE LAS JONS AUTENTICA - FJONSA",
+     "votes": 908,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 872,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "LIGA COMUNISTA REVOLUCIONARIA - LCR",
+     "votes": 788,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION COMUNISTA DE ESPAÑA BANDERA ROJA - OCE-BR",
+     "votes": 756,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 51,
+   "name": "Ceuta",
+   "seats": 1,
+   "electors": 32831,
+   "electors_cer": 32831,
+   "voters": 21484,
+   "valid": 21244,
+   "null": 240,
+   "blank": 112,
+   "to_lists": 21132,
+   "seats_official": 1,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 11020,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 7502,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 1669,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 735,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 115,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 91,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  },
+  {
+   "code": 52,
+   "name": "Melilla",
+   "seats": 1,
+   "electors": 29149,
+   "electors_cer": 29149,
+   "voters": 17686,
+   "valid": 17520,
+   "null": 166,
+   "blank": 63,
+   "to_lists": 17457,
+   "seats_official": 1,
+   "lists": [
+    {
+     "id": "UNION DE CENTRO DEMOCRATICO - UCD",
+     "votes": 9035,
+     "cera": 0,
+     "seats": 1
+    },
+    {
+     "id": "PARTIDO SOCIALISTA OBRERO ESPAÑOL - PSOE",
+     "votes": 3750,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "CANDIDATOS INDEPENDIENTES - CIME",
+     "votes": 1820,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "COALICION DEMOCRATICA - CD",
+     "votes": 848,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO COMUNISTA DE ESPAÑA - PCE",
+     "votes": 793,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO UNION NACIONAL - UN",
+     "votes": 429,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO DEL TRABAJO DE ESPAÑA - PTE",
+     "votes": 353,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "PARTIDO CARLISTA - PCARL",
+     "votes": 194,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "MOVIMIENTO COMUNISTA-ORGANIZ.IZQUIERDA COMUNISTA - MC-OIC",
+     "votes": 180,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "ORGANIZACION REVOLUCIONARIA DE LOS TRABAJADORES - ORT",
+     "votes": 46,
+     "cera": 0,
+     "seats": 0
+    },
+    {
+     "id": "UNION PARA LA LIBERTAD DE EXPRESION - ULE",
+     "votes": 9,
+     "cera": 0,
+     "seats": 0
+    }
+   ]
+  }
+ ]
+}
