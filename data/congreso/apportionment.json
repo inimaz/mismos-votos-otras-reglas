@@ -1,0 +1,21 @@
+{
+ "_doc": "Population figures used to share the 350 seats between provinces. LOREG art. 162: the election decree uses the latest official population figures in force; INE figures for 1 January of year Y become official in December of Y, so an election called in year C uses 1 January of C-1. population_year null = not available from INE's API (the series starts in 1996). Seats were checked to reproduce the official ones (src/engine/apportion.test.ts).",
+ "elections": {
+  "1977":    {"called": "1977-04", "population_year": null, "rule": "RDL 20/1977: 2 per province + 1 per 144,500 inhabitants or fraction over 70,000"},
+  "1979":    {"called": "1979-01", "population_year": null, "rule": "RDL 20/1977"},
+  "1982":    {"called": "1982-08", "population_year": null, "rule": "RDL 20/1977"},
+  "1986":    {"called": "1986-04", "population_year": null, "rule": "LOREG"},
+  "1989":    {"called": "1989-09", "population_year": null, "rule": "LOREG"},
+  "1993":    {"called": "1993-04", "population_year": null, "rule": "LOREG"},
+  "1996":    {"called": "1996-01", "population_year": 1996, "rule": "LOREG", "note": "Used figures for 1 Jan 1995 are not in the INE API; INE 1 May 1996 figures reproduce the same seats"},
+  "2000":    {"called": "2000-01", "population_year": 1999, "rule": "LOREG"},
+  "2004":    {"called": "2004-01", "population_year": 2003, "rule": "LOREG"},
+  "2008":    {"called": "2008-01", "population_year": 2007, "rule": "LOREG"},
+  "2011":    {"called": "2011-09", "population_year": 2010, "rule": "LOREG"},
+  "2015":    {"called": "2015-10", "population_year": 2014, "rule": "LOREG"},
+  "2016":    {"called": "2016-05", "population_year": 2015, "rule": "LOREG"},
+  "2019-04": {"called": "2019-03", "population_year": 2018, "rule": "LOREG"},
+  "2019-11": {"called": "2019-09", "population_year": 2018, "rule": "LOREG"},
+  "2023":    {"called": "2023-05", "population_year": 2022, "rule": "LOREG"}
+ }
+}

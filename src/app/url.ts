@@ -18,6 +18,8 @@ export function encodeState(s: AppState): string {
     e: s.election, m: s.scenario.method, d: s.scenario.districts,
     t: String(s.scenario.threshold.pct), ts: s.scenario.threshold.scope, g: s.scenario.grouping,
   });
+  const seats = s.scenario.seats;
+  if (seats) { p.set("p", String(seats.provincial)); p.set("c", String(seats.national)); p.set("min", String(seats.minimum)); }
   return p.toString();
 }
 
@@ -26,6 +28,14 @@ export function decodeState(hash: string): AppState {
   const d = DEFAULT_STATE.scenario;
   const t = Number(p.get("t"));
   const election = p.get("e");
+  const int = (k: string, lo: number, hi: number) => {
+    const v = Number(p.get(k));
+    return p.has(k) && Number.isInteger(v) && v >= lo && v <= hi ? v : undefined;
+  };
+  const provincial = int("p", 0, 400), national = int("c", 0, 400), minimum = int("min", 0, 4);
+  const validSplit = provincial !== undefined && national !== undefined && minimum !== undefined &&
+    provincial !== 1 && provincial + national >= 300 && provincial + national <= 400;
+  const extra = validSplit ? { seats: { provincial, national, minimum } } : {};
   return {
     election: election && /^\d{4}(-\d{2})?$/.test(election) ? election : DEFAULT_STATE.election,
     scenario: {
@@ -36,6 +46,7 @@ export function decodeState(hash: string): AppState {
         scope: oneOf(p.get("ts"), ["district", "national"] as const, d.threshold.scope),
       },
       grouping: oneOf(p.get("g"), ["as-ran", "family"] as const, d.grouping),
+      ...extra,
     },
   };
 }

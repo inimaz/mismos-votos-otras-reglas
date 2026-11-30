@@ -32,3 +32,27 @@ describe("URL state (shareable links)", () => {
     expect(decodeState("#" + encodeState(custom))).toEqual(custom);
   });
 });
+
+describe("URL state: province / national seat split", () => {
+  const base = DEFAULT_STATE;
+  const withSeats = (provincial: number, national: number, minimum = 2): AppState =>
+    ({ ...base, scenario: { ...base.scenario, seats: { provincial, national, minimum } } });
+
+  it("the official chamber adds nothing to the URL", () => {
+    expect(encodeState(base)).not.toMatch(/(^|&)(p|c|min)=/);
+  });
+
+  it("round-trips the split", () => {
+    expect(encodeState(withSeats(300, 50, 1))).toMatch(/p=300&c=50&min=1$/);
+    expect(decodeState(encodeState(withSeats(300, 50, 1)))).toEqual(withSeats(300, 50, 1));
+    expect(decodeState(encodeState(withSeats(0, 350)))).toEqual(withSeats(0, 350));
+  });
+
+  it("the total must stay within the Constitution's 300–400; minimum 0–4", () => {
+    expect(decodeState("p=250&c=40&min=2").scenario.seats).toBeUndefined();   // 290
+    expect(decodeState("p=360&c=50&min=2").scenario.seats).toBeUndefined();   // 410
+    expect(decodeState("p=350&c=50&min=5").scenario.seats).toBeUndefined();
+    expect(decodeState("p=1&c=349&min=0").scenario.seats).toBeUndefined();    // 1 province seat can't exist
+    expect(decodeState("p=350&c=50&min=2").scenario.seats).toEqual({ provincial: 350, national: 50, minimum: 2 });
+  });
+});

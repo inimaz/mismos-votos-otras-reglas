@@ -1,5 +1,6 @@
 import { biggestSwings, majorityThreshold, minimalWinningCoalitions, seatRows, type SeatRow } from "./app/analysis";
-import { hemicycleLayout, seatOrder } from "./app/hemicycle";
+import { effectiveSeats, MAX_TOTAL, MIN_TOTAL, normalizeSeats, seatsOf, withSplit, withTotal } from "./app/chamber";
+import { hemicycleLayout, seatSlots } from "./app/hemicycle";
 import { seatColor, seatLabel, seatLr, type Family } from "./app/labels";
 import { decodeState, encodeState, type AppState } from "./app/url";
 import { CURRENT_SYSTEM, gallagher, nationalVotes, officialSeats, runScenario, type Election, type Scenario } from "./engine/scenario";
@@ -15,16 +16,32 @@ const SVG = "http://www.w3.org/2000/svg";
 const PRESETS: { id: string; title: string; blurb: string; scenario: Omit<Scenario, "grouping"> }[] = [
   { id: "actual", title: "Sistema actual", blurb: "D'Hondt en cada provincia, con un 3 % mínimo.",
     scenario: { method: "dhondt", districts: "province", threshold: { pct: 3, scope: "district" } } },
-  { id: "proporcional", title: "Un voto, un voto", blurb: "Toda España cuenta como una sola circunscripción, sin umbral.",
-    scenario: { method: "hare", districts: "national", threshold: { pct: 0, scope: "national" } } },
-  { id: "proporcional5", title: "Proporcional con 5 %", blurb: "Recuento nacional, pero hace falta un 5 % para entrar.",
-    scenario: { method: "sainte-lague", districts: "national", threshold: { pct: 5, scope: "national" } } },
+  { id: "proporcional", title: "Un voto, un voto", blurb: "Los 350 escaños se reparten con el voto de toda España, sin umbral.",
+    scenario: { method: "dhondt", districts: "province", threshold: { pct: 0, scope: "national" },
+                seats: { provincial: 0, national: 350, minimum: 2 } } },
+  { id: "proporcional5", title: "Proporcional con 5 %", blurb: "Reparto nacional, pero hace falta un 5 % para entrar.",
+    scenario: { method: "dhondt", districts: "province", threshold: { pct: 5, scope: "national" },
+                seats: { provincial: 0, national: 350, minimum: 2 } } },
   { id: "ganador", title: "El ganador se lo lleva todo", blurb: "Quien gana una provincia se queda todos sus escaños.",
     scenario: { method: "winner-takes-all", districts: "province", threshold: { pct: 0, scope: "district" } } },
+  { id: "mixto", title: "Mixto a la alemana", blurb: "300 escaños por provincias y 50 nacionales que compensan.",
+    scenario: { method: "dhondt", districts: "province", threshold: { pct: 3, scope: "district" },
+                seats: { provincial: 300, national: 50, minimum: 2 } } },
 ];
+
+interface PopulationDoc { years: Record<string, Record<string, number>> }
+interface ApportionmentDoc { elections: Record<string, { population_year: number | null }> }
 
 let index: IndexEntry[] = [];
 let families: Record<string, Family> = {};
+let populationDoc: PopulationDoc = { years: {} };
+let apportionmentDoc: ApportionmentDoc = { elections: {} };
+
+/** Official population used for this election's seat apportionment, if we have a verified one. */
+function populationFor(electionId: string): Record<string, number> | undefined {
+  const y = apportionmentDoc.elections[electionId]?.population_year;
+  return y == null ? undefined : populationDoc.years[String(y)];
+}
 const cache = new Map<string, Promise<Election>>();
 let state: AppState = decodeState(location.hash);
 let prevSeatColors: string[] = [];
@@ -46,7 +63,8 @@ function electionLabel(e: IndexEntry): string {
 
 function sameScenario(a: Omit<Scenario, "grouping">, b: Scenario): boolean {
   return a.method === b.method && a.districts === b.districts &&
-    a.threshold.pct === b.threshold.pct && a.threshold.scope === b.threshold.scope;
+    a.threshold.pct === b.threshold.pct && a.threshold.scope === b.threshold.scope &&
+    JSON.stringify(seatsOf(a.seats)) === JSON.stringify(seatsOf(b.seats));
 }
 
 function setState(next: AppState) {
@@ -91,6 +109,7 @@ function bindControls() {
   form.addEventListener("input", () => {
     const f = new FormData(form);
     const pct = Number(f.get("pct"));
+    const minimum = Number(f.get("minimum") ?? seatsOf(state.scenario.seats).minimum);
     (form.elements.namedItem("pctOut") as HTMLOutputElement).textContent = `${nf.format(pct)} %`;
     setState({
       ...state,
@@ -99,8 +118,17 @@ function bindControls() {
         districts: f.get("districts") as Scenario["districts"],
         threshold: { pct, scope: f.get("scope") as Scenario["threshold"]["scope"] },
         grouping: f.get("grouping") as Scenario["grouping"],
+        seats: normalizeSeats({ ...seatsOf(state.scenario.seats), minimum }),
       },
     });
+  });
+  const chamber = $<HTMLFormElement>("#chamber");
+  chamber.addEventListener("submit", (e) => e.preventDefault());
+  chamber.addEventListener("input", (ev) => {
+    const target = ev.target as HTMLInputElement;
+    const current = seatsOf(state.scenario.seats);
+    const next = target.name === "total" ? withTotal(current, Number(target.value)) : withSplit(current, Number(target.value));
+    setState({ ...state, scenario: { ...state.scenario, seats: normalizeSeats(next) } });
   });
   $("#share").addEventListener("click", async () => {
     const url = location.href;
@@ -127,6 +155,26 @@ function syncControls() {
   (form.elements.namedItem("pctOut") as HTMLOutputElement).textContent = `${nf.format(s.threshold.pct)} %`;
   (form.elements.namedItem("scope") as HTMLSelectElement).value = s.threshold.scope;
   (form.elements.namedItem("grouping") as HTMLSelectElement).value = s.grouping;
+  (form.elements.namedItem("minimum") as HTMLSelectElement).value = String(seatsOf(s.seats).minimum);
+  // Chamber block: what the engine will actually use for this election.
+  const hasPop = !!populationFor(state.election);
+  const eff = seatsOf(effectiveSeats(s.seats, hasPop));
+  const total = eff.provincial + eff.national;
+  const lockedProvinces = !hasPop && eff.provincial !== 0;
+  const totalInput = $<HTMLInputElement>("#total"), split = $<HTMLInputElement>("#split");
+  totalInput.min = String(lockedProvinces ? eff.provincial : MIN_TOTAL);
+  totalInput.max = String(MAX_TOTAL);
+  totalInput.value = String(total);
+  $("#chamber output[name=totalOut]").textContent = String(total);
+  split.max = String(total);
+  split.value = String(eff.provincial);
+  split.style.setProperty("--p", `${(100 * eff.provincial) / total}%`);
+  split.disabled = lockedProvinces || s.districts === "national";
+  split.setAttribute("aria-valuetext", `${eff.provincial} de provincias, ${eff.national} nacionales`);
+  $("#provOut").textContent = String(eff.provincial);
+  $("#natOut").textContent = String(eff.national);
+  $("#house-note").hidden = hasPop;
+  (form.elements.namedItem("minimum") as HTMLSelectElement).disabled = !hasPop || s.districts === "national";
   const preset = PRESETS.find((p) => sameScenario(p.scenario, s));
   for (const b of document.querySelectorAll<HTMLElement>(".preset"))
     b.setAttribute("aria-checked", String(b.dataset.id === preset?.id));
@@ -151,24 +199,31 @@ async function render() {
   const label = (id: string) => seatLabel(id, g, year, families, election.parties);
   const color = (id: string) => seatColor(id, g, families, election.parties);
 
-  const result = runScenario(election, state.scenario);
+  const population = populationFor(election.id);
+  // Without verified population the provinces keep their official seats (see chamber.ts).
+  const scenario = { ...state.scenario, seats: effectiveSeats(state.scenario.seats, !!population) };
+  const result = runScenario(election, scenario, population);
   const official = officialSeats(election, g);
   const votes = nationalVotes(election, g);
   const rows = seatRows(result.national, official);
   const quota = majorityThreshold(result.totalSeats);
 
-  renderHeadline(election, rows, label);
-  renderHemicycle(result.national, election, label, color, quota);
-  renderTable(rows, votes, label, color);
+  renderHeadline(election, rows, label, result.totalSeats, result.nationalSeats);
+  renderHemicycle(result.national, result.nationalSeats, election, label, color, quota);
+  renderTable(rows, votes, result.nationalSeats, label, color);
   renderCoalitions(result.national, quota, label, color);
   renderFairness(votes, result.national, official);
 }
 
-function renderHeadline(election: Election, rows: SeatRow[], label: (id: string) => string) {
+function renderHeadline(election: Election, rows: SeatRow[], label: (id: string) => string, totalSeats: number,
+                        nationalSeats: Record<string, number>) {
+  const nat = Object.values(nationalSeats).reduce((a, b) => a + b, 0);
   const d = new Date(election.date);
   const preset = PRESETS.find((p) => sameScenario(p.scenario, state.scenario));
   $("#eyebrow").textContent = `Elecciones generales · ${d.toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric" })}` +
-    ` · ${preset ? preset.title : "Reglas a medida"}`;
+    ` · ${preset ? preset.title : "Reglas a medida"}` +
+    (totalSeats !== 350 || nat > 0 ? ` · ${totalSeats} escaños` : "") +
+    (nat > 0 && nat < totalSeats ? ` (${totalSeats - nat} provinciales + ${nat} nacionales)` : "");
   const { gainer, loser } = biggestSwings(rows);
   const h = $("#headline");
   if (!gainer && !loser) {
@@ -181,11 +236,12 @@ function renderHeadline(election: Election, rows: SeatRow[], label: (id: string)
   h.innerHTML = parts.join("; ") + ".";
 }
 
-function renderHemicycle(seats: Record<string, number>, election: Election, label: (id: string) => string,
-                         color: (id: string) => string, quota: number) {
+function renderHemicycle(seats: Record<string, number>, nationalSeats: Record<string, number>, election: Election,
+                         label: (id: string) => string, color: (id: string) => string, quota: number) {
   const svg = $<SVGSVGElement>("#hemicycle");
   const lr = Object.fromEntries(Object.keys(seats).map((id) => [id, seatLr(id, state.scenario.grouping, families, election.parties)]));
-  const order = seatOrder(seats, lr);
+  const slots = seatSlots(seats, nationalSeats, lr);
+  const order = slots.map((s) => s.id);
   const layout = hemicycleLayout(order.length);
   const pad = layout.seatRadius * 1.6;
   svg.setAttribute("viewBox", `${-1 - pad} ${-1 - pad} ${2 + 2 * pad} ${1 + 2 * pad}`);
@@ -207,12 +263,18 @@ function renderHemicycle(seats: Record<string, number>, election: Election, labe
   order.forEach((id, i) => {
     const c = circles[i]!;
     const col = color(id);
-    c.style.fill = col;
+    const national = slots[i]!.national;
+    // National seats: hollow ring in the party colour
+    c.style.fill = national ? "var(--paper)" : col;
+    c.style.stroke = national ? col : "var(--paper)";
+    c.style.strokeWidth = String(national ? layout.seatRadius * 0.55 : 0.004);
+    c.setAttribute("r", String(national ? layout.seatRadius * 0.72 : layout.seatRadius));
     c.dataset.id = id;
-    c.classList.toggle("changed", prevSeatColors.length > 0 && prevSeatColors[i] !== col);
+    c.classList.toggle("changed", prevSeatColors.length > 0 && prevSeatColors[i] !== col + (national ? "/n" : ""));
     c.onpointerenter = (ev) => {
       tip.hidden = false;
-      tip.textContent = `${label(id)} · ${seats[id]} escaños`;
+      const nat = nationalSeats[id] ?? 0;
+      tip.textContent = `${label(id)} · ${seats[id]} escaños` + (nat ? ` (${nat} nacionales)` : "");
       const box = svg.getBoundingClientRect();
       tip.style.left = `${ev.clientX - box.left}px`;
       tip.style.top = `${ev.clientY - box.top}px`;
@@ -225,7 +287,7 @@ function renderHemicycle(seats: Record<string, number>, election: Election, labe
       for (const o of circles) o.classList.remove("dim");
     };
   });
-  prevSeatColors = order.map(color);
+  prevSeatColors = slots.map((s) => color(s.id) + (s.national ? "/n" : ""));
 
   const top = Object.entries(seats).sort(([, a], [, b]) => b - a)[0];
   const winner = top && top[1] >= quota;
@@ -244,9 +306,16 @@ function renderHemicycle(seats: Record<string, number>, election: Election, labe
     s.innerHTML = `<i style="background:${color(id)}"></i>${label(id)} <b>${seats[id]}</b>`;
     legend.append(s);
   }
+  if (slots.some((x) => x.national)) {
+    const s = document.createElement("span");
+    s.className = "legend-item";
+    s.innerHTML = `<i class="ring"></i>escaño nacional (compensatorio)`;
+    legend.append(s);
+  }
 }
 
-function renderTable(rows: SeatRow[], votes: Record<string, number>, label: (id: string) => string, color: (id: string) => string) {
+function renderTable(rows: SeatRow[], votes: Record<string, number>, nationalSeats: Record<string, number>,
+                     label: (id: string) => string, color: (id: string) => string) {
   const tbody = $("#seat-table tbody");
   const max = Math.max(1, ...rows.map((r) => Math.max(r.seats, r.official)));
   const totalVotes = Object.values(votes).reduce((a, b) => a + b, 0);
@@ -256,7 +325,7 @@ function renderTable(rows: SeatRow[], votes: Record<string, number>, label: (id:
       : `<span class="delta ${r.delta > 0 ? "up" : "down"}">${r.delta > 0 ? "▲ +" : "▼ −"}${Math.abs(r.delta)}</span>`;
     return `<tr>
       <th scope="row"><span class="swatch" style="background:${color(r.id)}"></span>${label(r.id)}<span class="vote-pct">${nf1.format(pct)} % votos</span></th>
-      <td class="num"><span class="bar" style="--w:${(100 * r.seats) / max}%;--c:${color(r.id)}"></span><b>${r.seats}</b></td>
+      <td class="num"><span class="bar" style="--w:${(100 * r.seats) / max}%;--c:${color(r.id)}"></span><b>${r.seats}</b>${nationalSeats[r.id] ? `<span class="nat-count">${nationalSeats[r.id]} nac.</span>` : ""}</td>
       <td class="num muted">${r.official}</td>
       <td class="num">${delta}</td>
     </tr>`;
@@ -301,6 +370,10 @@ async function boot() {
   [index, families] = await Promise.all([
     getJSON<IndexEntry[]>("congreso/index.json"),
     getJSON<Record<string, Family>>("congreso/families.json"),
+  ]);
+  [populationDoc, apportionmentDoc] = await Promise.all([
+    getJSON<PopulationDoc>("population.json"),
+    getJSON<ApportionmentDoc>("congreso/apportionment.json"),
   ]);
   if (!index.some((e) => e.id === state.election)) state = { ...state, election: index[index.length - 1]!.id };
   buildChips();

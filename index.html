@@ -35,6 +35,27 @@
     <section class="rules" aria-labelledby="rules-title">
       <h2 class="section-title" id="rules-title">Elige las reglas</h2>
       <div class="presets" id="presets" role="radiogroup" aria-label="Sistemas electorales"></div>
+
+      <form class="chamber" id="chamber" aria-labelledby="chamber-title">
+        <div class="chamber-head">
+          <label class="chamber-title" id="chamber-title" for="total">Diputados en total</label>
+          <output class="chamber-total" name="totalOut" for="total">350</output>
+        </div>
+        <input type="range" id="total" name="total" min="300" max="400" step="1" aria-describedby="total-hint" />
+        <p class="hint" id="total-hint">La Constitución permite entre 300 y 400.</p>
+
+        <p class="chamber-title chamber-q">¿De dónde salen?</p>
+        <div class="split-wrap">
+          <input type="range" class="split" id="split" name="split" min="0" step="1" aria-label="Escaños elegidos en las provincias" />
+          <div class="split-labels">
+            <span><i class="sw sw-prov"></i>Provincias · <b id="provOut">350</b></span>
+            <span>Nacionales · <b id="natOut">0</b><i class="sw sw-nat"></i></span>
+          </div>
+          <div class="split-ends" aria-hidden="true"><span>← Todo por provincias (hoy)</span><span>Todo nacional →</span></div>
+        </div>
+        <p class="hint">Los escaños nacionales se reparten para que el total de cada partido se parezca a su voto en toda España.</p>
+        <p class="hint" id="house-note" hidden>Antes de 1996 no hay cifras oficiales de población en abierto que reproduzcan el reparto real: las provincias mantienen sus 350 escaños y los nacionales se suman encima.</p>
+      </form>
       <details class="tweak" id="tweak">
         <summary>Ajustar a mano</summary>
         <form class="controls" id="controls">
@@ -60,6 +81,15 @@
             <select name="scope">
               <option value="district">Cada circunscripción</option>
               <option value="national">Toda España</option>
+            </select>
+          </label>
+          <label>Mínimo de escaños por provincia
+            <select name="minimum">
+              <option value="0">0 (solo población)</option>
+              <option value="1">1</option>
+              <option value="2">2 (actual)</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
             </select>
           </label>
           <label>Partidos
@@ -99,7 +129,7 @@
     Datos: <a href="https://datos.gob.es/es/catalogo/e00003801-resultados-electorales">Ministerio del Interior, Resultados Electorales</a>
     (<a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, actualizados el 1 de enero de 2024), datos modificados.
     Elecciones generales 1977–2023. Los escenarios son simulaciones, no resultados oficiales. La agrupación de partidos y sus posiciones
-    izquierda–derecha son elaboración propia. Proyecto independiente, sin relación con el Ministerio del Interior.
+    izquierda–derecha son elaboración propia. Población: elaboración propia con datos extraídos del sitio web del INE: <a href="https://www.ine.es">www.ine.es</a> (cifras oficiales del Padrón, 1996–2022). Proyecto independiente, sin relación con el Ministerio del Interior ni con el INE.
   </footer>
   <script type="module" src="/src/main.ts"></script>
 </body>

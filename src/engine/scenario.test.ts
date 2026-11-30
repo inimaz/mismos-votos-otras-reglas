@@ -102,6 +102,23 @@ describe("regression against official data", () => {
   const known: Record<string, string> = JSON.parse(
     readFileSync(new URL("../../pipeline/known_anomalies.json", import.meta.url), "utf8"));
 
+  it.each(index.map((e) => e.id))("%s: 350 province + 50 national seats = 400; all-national 350 = 350", (id) => {
+    const election: Election = JSON.parse(readFileSync(new URL(`${id}.json`, dir), "utf8"));
+    for (const grouping of ["as-ran", "family"] as const) {
+      expect(runScenario(election, { ...CURRENT_SYSTEM, grouping, seats: { provincial: 350, national: 50, minimum: 2 } }).totalSeats).toBe(400);
+      expect(runScenario(election, { ...CURRENT_SYSTEM, grouping, threshold: { pct: 0, scope: "national" },
+                                     seats: { provincial: 0, national: 350, minimum: 2 } }).totalSeats).toBe(350);
+    }
+  });
+
+  it("2023: 300 province + 50 national seats keeps 350 deputies (re-apportioned with INE population)", () => {
+    const election: Election = JSON.parse(readFileSync(new URL("2023.json", dir), "utf8"));
+    const pop = JSON.parse(readFileSync(new URL("../population.json", dir), "utf8")).years["2022"];
+    const r = runScenario(election, { ...CURRENT_SYSTEM, grouping: "family", seats: { provincial: 300, national: 50, minimum: 2 } }, pop);
+    expect(r.totalSeats).toBe(350);
+    expect(r.districts.filter((d) => d.code !== "compensation").reduce((a, d) => a + d.seatsAvailable, 0)).toBe(300);
+  });
+
   it.each(index.map((e) => e.id))("%s: current system reproduces the official seats per province", (id) => {
     const election: Election = JSON.parse(readFileSync(new URL(`${id}.json`, dir), "utf8"));
     const r = runScenario(election, CURRENT_SYSTEM);
@@ -111,5 +128,85 @@ describe("regression against official data", () => {
       const official = Object.fromEntries(p.lists.filter((l) => l.seats > 0).map((l) => [l.id, l.seats]));
       expect(r.districts[i]!.seats, p.name).toEqual(official);
     }
+  });
+});
+
+describe("seats: split between province seats and national (compensatory) seats", () => {
+  const population = { "1": 300, "2": 100 };
+  const split = (provincial: number, national: number, minimum = 2) => ({ provincial, national, minimum });
+
+  it("official province seats + national seats tops each party up to its Sainte-Laguë share", () => {
+    // provincial 5 = official (P1 3, P2 2) → districts psoe 3, pp 2 · votes psoe 95, pp 75, X 30 · 3 national → 8
+    // SL 8: 95 ps, 75 pp, 31.7 ps, 30 X, 25 pp, 19 ps, 15 pp, 13.6 ps → psoe 4, pp 3, X 1
+    const r = runScenario(TINY, { ...CURRENT_SYSTEM, grouping: "family", seats: split(5, 3) });
+    expect(r.national).toEqual({ psoe: 4, pp: 3, "other:X": 1 });
+    expect(r.totalSeats).toBe(8);
+    expect(r.districts.at(-1)).toMatchObject({ code: "compensation", seats: { psoe: 1, pp: 1, "other:X": 1 } });
+  });
+
+  it("all seats national: pure Sainte-Laguë over national votes, no provinces", () => {
+    // SL 5: 95 ps, 75 pp, 31.7 ps, 30 X, 25 pp → psoe 2, pp 2, X 1
+    const r = runScenario(TINY, { ...CURRENT_SYSTEM, grouping: "family", seats: split(0, 5) });
+    expect(r.national).toEqual({ psoe: 2, pp: 2, "other:X": 1 });
+    expect(r.districts.map((d) => d.code)).toEqual(["compensation"]);
+  });
+
+  it("province seats different from the official total are re-apportioned by population", () => {
+    // 6 province seats, minimum 1 → 4 by population (quota 100): P1 4, P2 2 · D'Hondt → psoe 3, pp 3
+    const r = runScenario(TINY, { ...CURRENT_SYSTEM, grouping: "family", seats: split(6, 0, 1) }, population);
+    expect(r.districts.map((d) => d.seatsAvailable)).toEqual([4, 2]);
+    expect(r.national).toEqual({ psoe: 3, pp: 3 });
+  });
+
+  it("the minimum shrinks when there aren't enough province seats for it", () => {
+    // 3 seats over 2 provinces can't give 2 each → minimum 1: P1 1+1, P2 1+0
+    const r = runScenario(TINY, { ...CURRENT_SYSTEM, seats: split(3, 0, 2) }, population);
+    expect(r.districts.map((d) => d.seatsAvailable)).toEqual([2, 1]);
+  });
+
+  it("re-apportioning without population data throws", () => {
+    expect(() => runScenario(TINY, { ...CURRENT_SYSTEM, seats: split(4, 1) })).toThrow(/population/i);
+  });
+
+  it("a national district uses provincial + national as its size", () => {
+    // D'Hondt 10 over psoe 95, pp 75, X 30 → psoe 5, pp 4, X 1
+    const r = runScenario(TINY, { ...CURRENT_SYSTEM, districts: "national", grouping: "family", seats: split(7, 3) });
+    expect(r.national).toEqual({ psoe: 5, pp: 4, "other:X": 1 });
+  });
+
+  it("an overhang party keeps its district seats; the top-ups go to the others", () => {
+    // winner-takes-all: psoe 5. Share of 8 would be 4 → overhang. 3 left among pp/X: 75 pp, 30 X, 25 pp
+    const r = runScenario(TINY, { ...CURRENT_SYSTEM, method: "winner-takes-all", grouping: "family", seats: split(5, 3) });
+    expect(r.national).toEqual({ psoe: 5, pp: 2, "other:X": 1 });
+    expect(r.totalSeats).toBe(8);
+  });
+
+  it("a party under the national threshold keeps its district seats, and they leave the pool (regression)", () => {
+    // P1 (3): A 60, B 40 → A 2, B 1 · P2 (1): R 15, A 5 → R 1. National A 65, B 40, R 15 (12.5%).
+    // 15%: R keeps 1 seat, no top-ups. Pool 4 + 2 − 1 = 5 by SL: 65 A, 40 B, 21.7 A, 13.3 B, 13 A → A 3, B 2
+    const REGIONAL: Election = {
+      id: "regional", date: "2000-01-01",
+      parties: { A: { name: "A", siglas: "A", family: "a" }, B: { name: "B", siglas: "B", family: "b" },
+                 R: { name: "R", siglas: "R", family: "r" } },
+      provinces: [
+        { code: 1, name: "P1", seats: 3, valid: 100, lists: [{ id: "A", votes: 60, seats: 2 }, { id: "B", votes: 40, seats: 1 }] },
+        { code: 2, name: "P2", seats: 1, valid: 20, lists: [{ id: "R", votes: 15, seats: 1 }, { id: "A", votes: 5, seats: 0 }] },
+      ],
+    };
+    const r = runScenario(REGIONAL, { ...CURRENT_SYSTEM, threshold: { pct: 15, scope: "district" }, seats: split(4, 2) });
+    expect(r.national).toEqual({ A: 3, B: 2, R: 1 });
+    expect(r.totalSeats).toBe(6);
+  });
+
+  it("the national threshold for top-ups is the scenario's threshold %", () => {
+    const r = runScenario(TINY, { ...CURRENT_SYSTEM, grouping: "family", threshold: { pct: 16, scope: "district" }, seats: split(5, 3) });
+    expect(r.national["other:X"]).toBeUndefined();
+    expect(r.totalSeats).toBe(8);
+  });
+
+  it("reports which seats are national, per party", () => {
+    const r = runScenario(TINY, { ...CURRENT_SYSTEM, grouping: "family", seats: split(5, 3) });
+    expect(r.nationalSeats).toEqual({ psoe: 1, pp: 1, "other:X": 1 });
+    expect(runScenario(TINY, CURRENT_SYSTEM).nationalSeats).toEqual({});
   });
 });

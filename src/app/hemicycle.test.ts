@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { hemicycleLayout, seatOrder } from "./hemicycle";
+import { hemicycleLayout, seatOrder, seatSlots } from "./hemicycle";
 
 describe("hemicycleLayout", () => {
   it.each([1, 5, 176, 350, 400])("places exactly %i seats", (n) => {
@@ -37,5 +37,25 @@ describe("seatOrder", () => {
 
   it("equal lr: more seats first, then id", () => {
     expect(seatOrder({ b: 1, a: 1, c: 2 }, { a: 5, b: 5, c: 5 })).toEqual(["c", "c", "a", "b"]);
+  });
+});
+
+describe("seatSlots", () => {
+  it("marks national seats; each party's national seats come last in its block", () => {
+    expect(seatSlots({ psoe: 3, pp: 2 }, { psoe: 1 }, { psoe: 4, pp: 8 })).toEqual([
+      { id: "psoe", national: false }, { id: "psoe", national: false }, { id: "psoe", national: true },
+      { id: "pp", national: false }, { id: "pp", national: false },
+    ]);
+  });
+
+  it("in a mixed chamber, a party with only national seats is all hollow", () => {
+    expect(seatSlots({ x: 2, y: 1 }, { x: 2 }, { x: 1, y: 5 })).toEqual([
+      { id: "x", national: true }, { id: "x", national: true }, { id: "y", national: false }]);
+  });
+});
+
+describe("seatSlots: rings only make sense next to province seats", () => {
+  it("when every seat is national, none is drawn as national", () => {
+    expect(seatSlots({ x: 2, y: 1 }, { x: 2, y: 1 }, { x: 1, y: 2 }).every((s) => !s.national)).toBe(true);
   });
 });

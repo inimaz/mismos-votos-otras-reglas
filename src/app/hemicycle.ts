@@ -48,3 +48,18 @@ export function seatOrder(seats: Record<string, number>, lr: Record<string, numb
     .sort(([a, x], [b, y]) => (lr[a] ?? 5) - (lr[b] ?? 5) || y - x || (a < b ? -1 : 1))
     .flatMap(([id, n]) => Array<string>(n).fill(id));
 }
+
+export interface SeatSlot { id: string; national: boolean }
+
+/** Like seatOrder, but flags each party's national (compensatory) seats, placed last in its block. */
+export function seatSlots(seats: Record<string, number>, nationalSeats: Record<string, number>,
+                          lr: Record<string, number>): SeatSlot[] {
+  const seen: Record<string, number> = {};
+  const total = Object.values(seats).reduce((a, b) => a + b, 0);
+  const nationalTotal = Object.values(nationalSeats).reduce((a, b) => a + b, 0);
+  if (nationalTotal >= total) nationalSeats = {}; // all national: nothing to tell apart, draw them solid
+  return seatOrder(seats, lr).map((id) => {
+    const i = (seen[id] = (seen[id] ?? 0) + 1);
+    return { id, national: i > seats[id]! - (nationalSeats[id] ?? 0) };
+  });
+}
