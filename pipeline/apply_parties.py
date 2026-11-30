@@ -59,7 +59,7 @@ def main():
             fam = classify(p["name"], p["siglas"], year)
             if fam is None:
                 fam = "other:" + norm(p["siglas"], strip_spaces=True)
-                families.setdefault(fam, {"name": p["siglas"], "color": "#9E9E9E", "other": True})
+                families.setdefault(fam, {"name": p["siglas"], "color": "#9E9E9E", "lr": 5, "other": True})
             elif fam not in families:
                 raise ValueError(f"Rule points to unknown family {fam!r}")
             p["family"] = fam

@@ -10,35 +10,35 @@
 # Judgement calls are marked NOTE.
 
 families:
-  psoe:    {name: PSOE, color: "#E30613"}
-  pp:      {name: "PP (AP/CD/CP)", color: "#1D84CE"}
-  ucd:     {name: UCD, color: "#3F9A3C"}
-  pce_iu:  {name: "PCE / IU", color: "#A3201D"}
-  podemos: {name: Podemos, color: "#6C2E7E"}
-  up:      {name: Unidas Podemos, color: "#7B3F96"}
-  sumar:   {name: Sumar, color: "#E51C55"}
-  cs:      {name: Ciudadanos, color: "#EB6109"}
-  vox:     {name: VOX, color: "#5AC035"}
-  upyd:    {name: UPyD, color: "#E5007E"}
-  cds:     {name: CDS, color: "#9ACD32"}
-  ciu:     {name: "CiU / Junts", color: "#00C3B2"}
-  erc:     {name: ERC, color: "#FFB232"}
-  pnv:     {name: PNV, color: "#4A7D2E"}
-  bildu:   {name: "HB / EH Bildu", color: "#B5CF18"}
-  bng:     {name: BNG, color: "#76B3DD"}
-  cc:      {name: Coalición Canaria, color: "#FFD700"}
-  pa:      {name: Partido Andalucista, color: "#00A651"}
-  par:     {name: PAR, color: "#F5C400"}
-  cha:     {name: CHA, color: "#008E4F"}
-  uv:      {name: Unió Valenciana, color: "#1F6FB5"}
-  prc:     {name: PRC, color: "#C2CE0C"}
-  ea:      {name: Eusko Alkartasuna, color: "#77AC3B"}
-  ee:      {name: Euskadiko Ezkerra, color: "#D04D4D"}
-  compromis: {name: Compromís, color: "#E8853C"}
-  mas_pais:  {name: Más País, color: "#0FDEC4"}
-  cup:     {name: CUP, color: "#FFED00"}
-  pacma:   {name: PACMA, color: "#ADBE18"}
-  nabai:   {name: "Na-Bai / Geroa Bai", color: "#F4B6C2"}
+  psoe:    {name: PSOE, color: "#E30613", lr: 4}
+  pp:      {name: PP, color: "#1D84CE", lr: 8, era: {"1977": AP, "1979": CD, "1982": AP-PDP, "1986": CP, "1989": PP}}
+  ucd:     {name: UCD, color: "#3F9A3C", lr: 6}
+  pce_iu:  {name: "PCE / IU", color: "#A3201D", lr: 1.5, era: {"1977": PCE, "1986": IU}}
+  podemos: {name: Podemos, color: "#6C2E7E", lr: 1.8}
+  up:      {name: Unidas Podemos, color: "#7B3F96", lr: 1.8, era: {"2016": Unidos Podemos, "2019": Unidas Podemos}}
+  sumar:   {name: Sumar, color: "#E51C55", lr: 2.2}
+  cs:      {name: Ciudadanos, color: "#EB6109", lr: 6.2}
+  vox:     {name: VOX, color: "#5AC035", lr: 9.5}
+  upyd:    {name: UPyD, color: "#E5007E", lr: 6}
+  cds:     {name: CDS, color: "#9ACD32", lr: 5.5}
+  ciu:     {name: "CiU / Junts", color: "#00C3B2", lr: 6.5, era: {"1977": PDPC, "1979": CiU, "2015": DL, "2016": CDC, "2019": JxCat, "2023": Junts}}
+  erc:     {name: ERC, color: "#FFB232", lr: 3}
+  pnv:     {name: PNV, color: "#4A7D2E", lr: 6.3}
+  bildu:   {name: "HB / EH Bildu", color: "#B5CF18", lr: 1, era: {"1979": HB, "2011": Amaiur, "2015": EH Bildu}}
+  bng:     {name: BNG, color: "#76B3DD", lr: 2, era: {"1979": BNPG, "1982": BNG}}
+  cc:      {name: Coalición Canaria, color: "#FFD700", lr: 5.8, era: {"1986": AIC, "1993": CC}}
+  pa:      {name: Partido Andalucista, color: "#00A651", lr: 4.5, era: {"1979": PSA, "1986": PA}}
+  par:     {name: PAR, color: "#F5C400", lr: 6.5}
+  cha:     {name: CHA, color: "#008E4F", lr: 3}
+  uv:      {name: Unió Valenciana, color: "#1F6FB5", lr: 7}
+  prc:     {name: PRC, color: "#C2CE0C", lr: 5.8}
+  ea:      {name: Eusko Alkartasuna, color: "#77AC3B", lr: 3.5}
+  ee:      {name: Euskadiko Ezkerra, color: "#D04D4D", lr: 3}
+  compromis: {name: Compromís, color: "#E8853C", lr: 3.2}
+  mas_pais:  {name: Más País, color: "#0FDEC4", lr: 2.8}
+  cup:     {name: CUP, color: "#FFED00", lr: 0.5}
+  pacma:   {name: PACMA, color: "#ADBE18", lr: 4.5}
+  nabai:   {name: "Na-Bai / Geroa Bai", color: "#F4B6C2", lr: 3.5}
 
 rules:
   # --- guards (false positives) ---

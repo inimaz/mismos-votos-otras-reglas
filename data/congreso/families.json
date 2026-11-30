@@ -1,3263 +1,3961 @@
 {
  "psoe": {
   "name": "PSOE",
-  "color": "#E30613"
+  "color": "#E30613",
+  "lr": 4
  },
  "pp": {
-  "name": "PP (AP/CD/CP)",
-  "color": "#1D84CE"
+  "name": "PP",
+  "color": "#1D84CE",
+  "lr": 8,
+  "era": {
+   "1977": "AP",
+   "1979": "CD",
+   "1982": "AP-PDP",
+   "1986": "CP",
+   "1989": "PP"
+  }
  },
  "ucd": {
   "name": "UCD",
-  "color": "#3F9A3C"
+  "color": "#3F9A3C",
+  "lr": 6
  },
  "pce_iu": {
   "name": "PCE / IU",
-  "color": "#A3201D"
+  "color": "#A3201D",
+  "lr": 1.5,
+  "era": {
+   "1977": "PCE",
+   "1986": "IU"
+  }
  },
  "podemos": {
   "name": "Podemos",
-  "color": "#6C2E7E"
+  "color": "#6C2E7E",
+  "lr": 1.8
  },
  "up": {
   "name": "Unidas Podemos",
-  "color": "#7B3F96"
+  "color": "#7B3F96",
+  "lr": 1.8,
+  "era": {
+   "2016": "Unidos Podemos",
+   "2019": "Unidas Podemos"
+  }
  },
  "sumar": {
   "name": "Sumar",
-  "color": "#E51C55"
+  "color": "#E51C55",
+  "lr": 2.2
  },
  "cs": {
   "name": "Ciudadanos",
-  "color": "#EB6109"
+  "color": "#EB6109",
+  "lr": 6.2
  },
  "vox": {
   "name": "VOX",
-  "color": "#5AC035"
+  "color": "#5AC035",
+  "lr": 9.5
  },
  "upyd": {
   "name": "UPyD",
-  "color": "#E5007E"
+  "color": "#E5007E",
+  "lr": 6
  },
  "cds": {
   "name": "CDS",
-  "color": "#9ACD32"
+  "color": "#9ACD32",
+  "lr": 5.5
  },
  "ciu": {
   "name": "CiU / Junts",
-  "color": "#00C3B2"
+  "color": "#00C3B2",
+  "lr": 6.5,
+  "era": {
+   "1977": "PDPC",
+   "1979": "CiU",
+   "2015": "DL",
+   "2016": "CDC",
+   "2019": "JxCat",
+   "2023": "Junts"
+  }
  },
  "erc": {
   "name": "ERC",
-  "color": "#FFB232"
+  "color": "#FFB232",
+  "lr": 3
  },
  "pnv": {
   "name": "PNV",
-  "color": "#4A7D2E"
+  "color": "#4A7D2E",
+  "lr": 6.3
  },
  "bildu": {
   "name": "HB / EH Bildu",
-  "color": "#B5CF18"
+  "color": "#B5CF18",
+  "lr": 1,
+  "era": {
+   "1979": "HB",
+   "2011": "Amaiur",
+   "2015": "EH Bildu"
+  }
  },
  "bng": {
   "name": "BNG",
-  "color": "#76B3DD"
+  "color": "#76B3DD",
+  "lr": 2,
+  "era": {
+   "1979": "BNPG",
+   "1982": "BNG"
+  }
  },
  "cc": {
   "name": "Coalición Canaria",
-  "color": "#FFD700"
+  "color": "#FFD700",
+  "lr": 5.8,
+  "era": {
+   "1986": "AIC",
+   "1993": "CC"
+  }
  },
  "pa": {
   "name": "Partido Andalucista",
-  "color": "#00A651"
+  "color": "#00A651",
+  "lr": 4.5,
+  "era": {
+   "1979": "PSA",
+   "1986": "PA"
+  }
  },
  "par": {
   "name": "PAR",
-  "color": "#F5C400"
+  "color": "#F5C400",
+  "lr": 6.5
  },
  "cha": {
   "name": "CHA",
-  "color": "#008E4F"
+  "color": "#008E4F",
+  "lr": 3
  },
  "uv": {
   "name": "Unió Valenciana",
-  "color": "#1F6FB5"
+  "color": "#1F6FB5",
+  "lr": 7
  },
  "prc": {
   "name": "PRC",
-  "color": "#C2CE0C"
+  "color": "#C2CE0C",
+  "lr": 5.8
  },
  "ea": {
   "name": "Eusko Alkartasuna",
-  "color": "#77AC3B"
+  "color": "#77AC3B",
+  "lr": 3.5
  },
  "ee": {
   "name": "Euskadiko Ezkerra",
-  "color": "#D04D4D"
+  "color": "#D04D4D",
+  "lr": 3
  },
  "compromis": {
   "name": "Compromís",
-  "color": "#E8853C"
+  "color": "#E8853C",
+  "lr": 3.2
  },
  "mas_pais": {
   "name": "Más País",
-  "color": "#0FDEC4"
+  "color": "#0FDEC4",
+  "lr": 2.8
  },
  "cup": {
   "name": "CUP",
-  "color": "#FFED00"
+  "color": "#FFED00",
+  "lr": 0.5
  },
  "pacma": {
   "name": "PACMA",
-  "color": "#ADBE18"
+  "color": "#ADBE18",
+  "lr": 4.5
  },
  "nabai": {
   "name": "Na-Bai / Geroa Bai",
-  "color": "#F4B6C2"
+  "color": "#F4B6C2",
+  "lr": 3.5
  },
  "other:ADC": {
   "name": "ADC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ADEC": {
   "name": "ADEC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AEICYU": {
   "name": "AEICYU",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AET": {
   "name": "AET",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AFN": {
   "name": "AFN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ANEPA-CP": {
   "name": "ANEPA-CP",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ANV": {
   "name": "ANV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AN18": {
   "name": "AN18",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:APC": {
   "name": "APC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ASA": {
   "name": "ASA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ASDCI": {
   "name": "ASDCI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:BAI": {
   "name": "BAI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CAIC": {
   "name": "CAIC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CCIA": {
   "name": "CCIA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CIPYE": {
   "name": "CIPYE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CJA": {
   "name": "CJA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CUIR": {
   "name": "CUIR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CUP": {
   "name": "CUP",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CUPS": {
   "name": "CUPS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:DCAR": {
   "name": "DCAR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:DCV": {
   "name": "DCV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:DIV": {
   "name": "DIV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:DSCC": {
   "name": "DSCC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ESB": {
   "name": "ESB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FAA": {
   "name": "FAA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FDC-EDC": {
   "name": "FDC-EDC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FDI": {
   "name": "FDI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FEI": {
   "name": "FEI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FJONS": {
   "name": "FJONS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FJONSA": {
   "name": "FJONSA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FL": {
   "name": "FL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FN": {
   "name": "FN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FNI": {
   "name": "FNI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FUT": {
   "name": "FUT",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:GU": {
   "name": "GU",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ICU": {
   "name": "ICU",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:INDEP": {
   "name": "INDEP",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LLIGA": {
   "name": "LLIGA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MFA": {
   "name": "MFA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MS": {
   "name": "MS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MSA": {
   "name": "MSA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PAE": {
   "name": "PAE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCU": {
   "name": "PCU",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PDG": {
   "name": "PDG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PIM": {
   "name": "PIM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PLI": {
   "name": "PLI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PPCAN": {
   "name": "PPCAN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PPROV": {
   "name": "PPROV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRSV": {
   "name": "PRSV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSCAN": {
   "name": "PSCAN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSDE": {
   "name": "PSDE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSG": {
   "name": "PSG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSOE-H": {
   "name": "PSOE-H",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSP-US": {
   "name": "PSP-US",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSPV": {
   "name": "PSPV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:RSC": {
   "name": "RSC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:RSE": {
   "name": "RSE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UAB": {
   "name": "UAB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UAN": {
   "name": "UAN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UDC-IDCC": {
   "name": "UDC-IDCC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UDIB": {
   "name": "UDIB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UNAI": {
   "name": "UNAI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:URA": {
   "name": "URA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:URAS": {
   "name": "URAS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AID": {
   "name": "AID",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ARDE": {
   "name": "ARDE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:BEAN": {
   "name": "BEAN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:C-UPC": {
   "name": "C-UPC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CIC": {
   "name": "CIC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CIME": {
   "name": "CIME",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CNA": {
   "name": "CNA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ECATALA": {
   "name": "E CATALA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FE-UF": {
   "name": "FE-UF",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FEA": {
   "name": "FEA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IR": {
   "name": "IR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IR-E": {
   "name": "IR-E",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IRA-ARDE": {
   "name": "IRA-ARDE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LC": {
   "name": "LC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LCR": {
   "name": "LCR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MC-OIC": {
   "name": "MC-OIC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MCG-OIC": {
   "name": "MCG-OIC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MCPV-OIC": {
   "name": "MCPV-OIC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ORT": {
   "name": "ORT",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:P-CANT": {
   "name": "P-CANT",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PANCAL": {
   "name": "PANCAL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCARL": {
   "name": "PCARL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCT": {
   "name": "PCT",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PDPCAN": {
   "name": "PDPCAN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PG-POG-PSG": {
   "name": "PG-POG-PSG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PIPPA": {
   "name": "PIPPA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PLC": {
   "name": "PLC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PLIB": {
   "name": "PLIB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PNPV": {
   "name": "PNPV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:POC": {
   "name": "POC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRE": {
   "name": "PRE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSDA": {
   "name": "PSDA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSIN": {
   "name": "PSIN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PTC-PTE": {
   "name": "PTC-PTE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PTE": {
   "name": "PTE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SMIM": {
   "name": "SMIM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UF-FI-AT": {
   "name": "UF-FI-AT",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UFV": {
   "name": "UFV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ULE": {
   "name": "ULE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UN": {
   "name": "UN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UPN": {
   "name": "UPN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:URV": {
   "name": "URV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AC-CC": {
   "name": "AC-CC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ACI": {
   "name": "ACI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AEBA": {
   "name": "AEBA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AEGI": {
   "name": "AEGI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ASDC": {
   "name": "ASDC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:B-PSG": {
   "name": "B-PSG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CC": {
   "name": "CC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CE-FCC": {
   "name": "CE-FCC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CUC": {
   "name": "CUC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EG": {
   "name": "EG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ENV-URV": {
   "name": "ENV-URV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EU": {
   "name": "EU",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FA": {
   "name": "FA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FE-I": {
   "name": "FE-I",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FE-JONS": {
   "name": "FE-JONS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FIC": {
   "name": "FIC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IDG": {
   "name": "IDG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LC(COSI)": {
   "name": "LC (COSI)",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LCR-MC": {
   "name": "LCR-MC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LKI": {
   "name": "LKI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MCATE": {
   "name": "M.CAT.E",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MC": {
   "name": "MC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MC-C-L": {
   "name": "MC-C-L",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MCE": {
   "name": "MCE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MFE": {
   "name": "MFE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:NE": {
   "name": "NE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PADL": {
   "name": "PADL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PC": {
   "name": "PC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCA-PCE": {
   "name": "PCA-PCE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCC": {
   "name": "PCC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCE-PCG": {
   "name": "PCE-PCG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCOC": {
   "name": "PCOC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCOE": {
   "name": "PCOE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PDB": {
   "name": "PDB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PNC": {
   "name": "PNC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PREPAL": {
   "name": "PREPAL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PS": {
   "name": "PS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSA": {
   "name": "PSA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSM": {
   "name": "PSM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PST": {
   "name": "PST",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SE": {
   "name": "SE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UFM-MFE": {
   "name": "UFM-MFE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UPC": {
   "name": "UPC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UPV": {
   "name": "UPV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AC-INC": {
   "name": "AC-INC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ADEI": {
   "name": "ADEI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AE-AIC": {
   "name": "AE-AIC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AV": {
   "name": "AV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CA": {
   "name": "CA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CG": {
   "name": "CG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CN": {
   "name": "CN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CUN": {
   "name": "CUN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LOC": {
   "name": "LOC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LV": {
   "name": "LV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MUC": {
   "name": "MUC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PAEC": {
   "name": "PAEC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PEC-VERDE": {
   "name": "PEC-VERDE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PED": {
   "name": "PED",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PMCN": {
   "name": "PMCN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PORE": {
   "name": "PORE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:POSI": {
   "name": "POSI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PPC": {
   "name": "PPC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRD": {
   "name": "PRD",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRM": {
   "name": "PRM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSDC": {
   "name": "PSDC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSG-EG": {
   "name": "PSG-EG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSM-EN": {
   "name": "PSM-EN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSPA": {
   "name": "PSPA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UPR": {
   "name": "UPR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:VERDE": {
   "name": "VERDE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PTE-UC": {
   "name": "PTE-UC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCPE": {
   "name": "PCPE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:RUIZ-MATEOS": {
   "name": "RUIZ-MATEOS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CSD": {
   "name": "CSD",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AR": {
   "name": "AR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PH": {
   "name": "PH",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LV-LV": {
   "name": "LV-LV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LVE": {
   "name": "LVE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCPA": {
   "name": "PCPA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PPR": {
   "name": "P.PR.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PAS": {
   "name": "PAS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UNA": {
   "name": "UNA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSM-ENE": {
   "name": "PSM-ENE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UB": {
   "name": "UB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRB": {
   "name": "PRB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EV-LV": {
   "name": "EV-LV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCPC": {
   "name": "PCPC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:TAGOROR": {
   "name": "TAGOROR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ACN": {
   "name": "ACN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SEV": {
   "name": "SEV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IGC": {
   "name": "IGC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:RXC": {
   "name": "R. X C.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRGU": {
   "name": "PRGU",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PHC": {
   "name": "PHC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EVE": {
   "name": "EVE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AV-MEC": {
   "name": "AV-MEC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EXU": {
   "name": "EX.U.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PNG-PG": {
   "name": "PNG-PG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FPG": {
   "name": "FPG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:GRM": {
   "name": "GRM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PAM": {
   "name": "PAM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CSDYL": {
   "name": "CSD Y L",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FE(I)": {
   "name": "FE (I)",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PNV-NV": {
   "name": "PNV-NV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PTE/UC": {
   "name": "PTE/UC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PEE-(LV)": {
   "name": "PEE-(LV)",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:COA": {
   "name": "COA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MV": {
   "name": "MV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CEU": {
   "name": "CEU",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PNEM": {
   "name": "PNEM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCPG": {
   "name": "PCPG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PHA": {
   "name": "PHA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ARM-ADE": {
   "name": "ARM-ADE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LE": {
   "name": "LE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PLN": {
   "name": "PLN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UC": {
   "name": "UC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MCES": {
   "name": "MCES",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PREX": {
   "name": "PREX",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:GIL": {
   "name": "GIL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UMMP": {
   "name": "UMMP",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:POR": {
   "name": "POR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CONCEYU": {
   "name": "CONCEYU",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UA": {
   "name": "UA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PTAGOROR": {
   "name": "P. TAGOROR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LG": {
   "name": "LG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ATF": {
   "name": "ATF",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UPCA": {
   "name": "UPCA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:URCL": {
   "name": "URCL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PGC": {
   "name": "PGC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:VERDES": {
   "name": "VERDES",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AIGRANC": {
   "name": "AIGRANC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EV": {
   "name": "EV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ENV": {
   "name": "ENV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ARCOIRIS": {
   "name": "ARCOIRIS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SEES": {
   "name": "SEES",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:OS": {
   "name": "OS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UDLA": {
   "name": "UDLA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRIM": {
   "name": "PRIM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:TC-PNC": {
   "name": "TC-PNC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FE(A)": {
   "name": "FE (A)",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FPE": {
   "name": "FPE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PITRCG": {
   "name": "PITRCG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CNG": {
   "name": "CNG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AG": {
   "name": "AG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PAP": {
   "name": "PAP",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IF": {
   "name": "IF",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRIOJANO": {
   "name": "P. RIOJANO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UNIDA": {
   "name": "UNI.D.A",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:INCE": {
   "name": "INCE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSPC": {
   "name": "PSPC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ABE": {
   "name": "ABE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PB": {
   "name": "PB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PIAP": {
   "name": "PIAP",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UPL": {
   "name": "UPL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:US": {
   "name": "US",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:APP": {
   "name": "APP",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AA": {
   "name": "AA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:OV": {
   "name": "OV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EVIB": {
   "name": "EVIB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PVPA": {
   "name": "PVPA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:NPS": {
   "name": "NPS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ARM-PAI-MAS": {
   "name": "ARM-PAI-MAS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EV-CEC": {
   "name": "EV-CEC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ARM": {
   "name": "ARM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:BERDEAK-LV": {
   "name": "BERDEAK-LV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:HUMANISTA": {
   "name": "HUMANISTA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ECO-VERDE": {
   "name": "ECO-VERDE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ECOLOGISTAS": {
   "name": "ECOLOGISTAS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:VG": {
   "name": "VG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ADE": {
   "name": "ADE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCV": {
   "name": "PCV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ABA": {
   "name": "ABA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ALAS": {
   "name": "ALAS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AUN": {
   "name": "AUN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CEX": {
   "name": "CEX",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CR": {
   "name": "CR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:DSA": {
   "name": "DSA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EVE-AEC": {
   "name": "EVE-AEC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FREPIC": {
   "name": "FREPIC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ICV-GORORDO": {
   "name": "ICV-GORORDO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IZEGZAWEN": {
   "name": "IZEGZAWEN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LAE": {
   "name": "LAE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LOSVERDES": {
   "name": "LOS VERDES",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LV-GV": {
   "name": "LV-GV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:N": {
   "name": "N",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:NA": {
   "name": "NA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:NR": {
   "name": "NR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCN": {
   "name": "PCN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PEC": {
   "name": "PEC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PICC": {
   "name": "PICC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PIZ": {
   "name": "PIZ",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PNM": {
   "name": "PNM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRCM": {
   "name": "PRCM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRT": {
   "name": "PRT",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRV": {
   "name": "PRV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SIEX": {
   "name": "SIEX",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SOS": {
   "name": "SOS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UAD": {
   "name": "UAD",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UM": {
   "name": "UM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UPRA": {
   "name": "UPRA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UPV-BN": {
   "name": "UPV-BN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:VDPA": {
   "name": "VDPA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:VE-EHB": {
   "name": "VE-EHB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:VE-VG": {
   "name": "VE-VG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:A": {
   "name": "A",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AN": {
   "name": "AN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AUTONOMO": {
   "name": "AU.TO.NO.MO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:B-LV": {
   "name": "B-LV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:BIA": {
   "name": "BIA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:BLM": {
   "name": "BLM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:BLOC-VERDS": {
   "name": "BLOC-VERDS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CIVES": {
   "name": "CIVES",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CNC": {
   "name": "CNC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CSD-L": {
   "name": "CSD-L",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:DG": {
   "name": "DG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EC": {
   "name": "EC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EKA": {
   "name": "EKA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EL-PAPI": {
   "name": "EL-PAPI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ES2000": {
   "name": "ES2000",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EV-AV": {
   "name": "EV-AV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EV-GV": {
   "name": "EV-GV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FE": {
   "name": "FE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FEI-FE2000": {
   "name": "FEI-FE 2000",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FRONT-ERC": {
   "name": "FRONT-ERC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IA": {
   "name": "IA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:II": {
   "name": "II",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:INAR": {
   "name": "INAR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IR-PRE": {
   "name": "IR-PRE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LF": {
   "name": "LF",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LI(LIT-CI)": {
   "name": "LI (LIT-CI)",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LV-CM": {
   "name": "LV-CM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LVRM": {
   "name": "LVRM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MASH": {
   "name": "MASH",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PADE": {
   "name": "PADE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PE2000": {
   "name": "PE2000",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PAVIEL": {
   "name": "PAVIEL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCL": {
   "name": "PCL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PDEP": {
   "name": "PDEP",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PEDA": {
   "name": "PEDA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PF": {
   "name": "PF",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PIL": {
   "name": "PIL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PKD": {
   "name": "PKD",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PNCA": {
   "name": "PNCA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PPCR": {
   "name": "PPCR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PREX-CREX": {
   "name": "PREX-CREX",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRIB": {
   "name": "PRIB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PLA-ESP2000": {
   "name": "PLA-ESP2000",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:TD": {
   "name": "TD",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:TPC": {
   "name": "TPC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UM-INME": {
   "name": "UM-INME",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UNIB": {
   "name": "UNIB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UP-CAN": {
   "name": "UP-CAN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UPB": {
   "name": "UPB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UPZ": {
   "name": "UPZ",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:URAL": {
   "name": "URAL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:USI": {
   "name": "USI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EKA-PC": {
   "name": "EKA-PC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PLATES": {
   "name": "PLAT. ES.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LAFALANGE": {
   "name": "LA FALANGE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IAN": {
   "name": "IAN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:A-IZ": {
   "name": "A-IZ",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ADN": {
   "name": "ADN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AMAGA": {
   "name": "AMAGA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:APCA": {
   "name": "APCa",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ARALAR-ZUTIK": {
   "name": "ARALAR-ZUTIK",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ASI": {
   "name": "ASI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AXGC": {
   "name": "AxGC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:BLOC-EV": {
   "name": "BLOC-EV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CI": {
   "name": "CI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:DN": {
   "name": "DN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ESPANA2000": {
   "name": "ESPAÑA 2000",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EV-AE": {
   "name": "EV-AE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EI": {
   "name": "Ei",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FDE": {
   "name": "FDE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FEDELASJONS": {
   "name": "FE de las JONS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:GPHAE": {
   "name": "GPHAE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:GVE": {
   "name": "GVE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IDES": {
   "name": "I.DE.S.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IAS": {
   "name": "IAS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IR-ERG": {
   "name": "IR-ERG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IRV": {
   "name": "IRV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FYV": {
   "name": "FyV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LV-E": {
   "name": "LV-E",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LVCM": {
   "name": "LVCM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MSR": {
   "name": "MSR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:OTRADEM": {
   "name": "OtraDem",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCANNABIS": {
   "name": "P.CANNABIS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCPC-PCPE": {
   "name": "PCPC-PCPE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCDEC": {
   "name": "PCdeC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PDN": {
   "name": "PDN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PFIV": {
   "name": "PFiV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PFYV": {
   "name": "PFyV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PMAR": {
   "name": "PMAR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCA": {
   "name": "PCA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PNT": {
   "name": "PNT",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRF": {
   "name": "PRF",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSICV": {
   "name": "PSICV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PTPRE": {
   "name": "PTPRE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UDCA": {
   "name": "Ud Ca",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UCL": {
   "name": "UCL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UCM": {
   "name": "UCM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UPSA": {
   "name": "UPSa",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ZU": {
   "name": "ZU",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AGRUCI": {
   "name": "AGRUCI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AXB": {
   "name": "AxB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ABLA": {
   "name": "ABLA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AES": {
   "name": "AES",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AMD": {
   "name": "A.M.D.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ANC": {
   "name": "ANC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ARALAR": {
   "name": "aralar",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AVE": {
   "name": "AVE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:BLOC-IDPV-EV-EE": {
   "name": "BLOC-IDPV-EV-EE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CDES": {
   "name": "C.D.Es.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CDL": {
   "name": "C.D.L.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CDS": {
   "name": "C.D.S.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CVA": {
   "name": "CVa",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CTC": {
   "name": "C.T.C.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EI-ADD": {
   "name": "EI-ADD",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:E-2000": {
   "name": "E-2000",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EXTREMADURAUNIDA": {
   "name": "EXTREMADURA UNIDA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FRENTE": {
   "name": "FRENTE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PB-UB": {
   "name": "PB-UB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IXC": {
   "name": "ixC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ICBUR": {
   "name": "I.C.Bur",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IMC": {
   "name": "I.M.C.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LI-LITCI": {
   "name": "LI-LITCI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LVCM-LVE": {
   "name": "LVCM-LVE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LOSVERDESDEEUROPA": {
   "name": "LOS VERDES DE EUROPA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LV-EV": {
   "name": "LV-EV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MUPC": {
   "name": "MUPC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:NSOM": {
   "name": "N som",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:NC-CCN": {
   "name": "NC-CCN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ONV": {
   "name": "O.N.V.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PACMA": {
   "name": "P.A.C.M.A",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PARTIDOCARLISTA": {
   "name": "PARTIDO CARLISTA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PARTIDOCARLISTA-EKA": {
   "name": "PARTIDO CARLISTA-EKA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCTR": {
   "name": "PCTR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CENTRISTASPCTR": {
   "name": "Centristas PCTR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCUA": {
   "name": "pCUA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCPE-EK": {
   "name": "P.C.P.E.-E.K.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EK": {
   "name": "EK",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PAIE": {
   "name": "PAIE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PDEAL": {
   "name": "PdeAL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PLCI": {
   "name": "PLCI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PNF(NO-FUMADORES)": {
   "name": "PNF (NO-FUMADORES)",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PDLPEA": {
   "name": "PDLPEA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PLEVE": {
   "name": "P.L.E.V.E.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PUM+J": {
   "name": "PUM+J",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PARTIDORIOJANO": {
   "name": "PARTIDO RIOJANO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSD": {
   "name": "P.S.D.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PSD-FIA": {
   "name": "PSD-FIA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SAIN": {
   "name": "SAIN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PUEDE": {
   "name": "P.U.E.D.E.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCAC": {
   "name": "PCaC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PIIB": {
   "name": "PIIB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PXCAT": {
   "name": "PxCat",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:RC": {
   "name": "RC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PLRV": {
   "name": "PLRV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:RCN-NOK": {
   "name": "RCN-NOK",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:TC": {
   "name": "TC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UNIDADDELPUEBLO": {
   "name": "UNIDAD DEL PUEBLO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UCPIC": {
   "name": "UCPIC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ULEG": {
   "name": "ULEG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UPYD": {
   "name": "UPyD",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UNITATPERLESILLES": {
   "name": "UNITAT PER LES ILLES",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:(LI(LIT-CI))": {
   "name": "(LI(LIT-CI))",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ACIMA": {
   "name": "ACIMA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ANDECHA": {
   "name": "ANDECHA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ANTICAPITAL": {
   "name": "ANTICAPITAL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:BASTAYA": {
   "name": "BASTA YA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IUC-CXI": {
   "name": "IUC-CxI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CABALLAS": {
   "name": "Caballas",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CXXI": {
   "name": "C.XXI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:DEC": {
   "name": "DeC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EQUO": {
   "name": "eQuo",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EB": {
   "name": "Eb",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FEDELASJ": {
   "name": "FE de las J",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CYD": {
   "name": "CYD",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FAC": {
   "name": "FAC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:HARTOSORG": {
   "name": "HARTOS.ORG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:HD": {
   "name": "H.D.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IZQUIERDA-E": {
   "name": "IZQUIERDA-E",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:+MAS+": {
   "name": "+MAS+",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCAS": {
   "name": "PCAS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCAL": {
   "name": "PCAL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:INTERNET": {
   "name": "INTERNET",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:P-LIB": {
   "name": "P-LIB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PDYC": {
   "name": "PDYC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRDE": {
   "name": "P.R.D.E.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PIRATA": {
   "name": "PIRATA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRAO": {
   "name": "PRAO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PRE-R": {
   "name": "PRE-R",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PIRATACAT": {
   "name": "PIRATA.CAT",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PXC": {
   "name": "PxC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:RPS": {
   "name": "RPS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SSP-SXTF-EQ": {
   "name": "SSP-SxTF-EQ",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SXT": {
   "name": "SXT",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UNIDADDEL": {
   "name": "UNIDAD DEL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UCIT": {
   "name": "U.C.I.T.",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UXV": {
   "name": "UxV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CANARIASDE": {
   "name": "CANARIAS DE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UNIOCAT": {
   "name": "unio.cat",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ARAPV": {
   "name": "ARAPV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SOMVAL": {
   "name": "SOMVAL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ARA,PV": {
   "name": "ARA, PV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:RECORTESCE": {
   "name": "RECORTES CE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PT": {
   "name": "PT",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ELPI": {
   "name": "EL PI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AZ": {
   "name": "AZ",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IFEM": {
   "name": "IFem",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EU-EX": {
   "name": "EU-eX",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AJU": {
   "name": "AJU",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:XLAIZQUIE": {
   "name": "X LA IZQUIE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EB-AZ": {
   "name": "EB-AZ",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LN": {
   "name": "Ln",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CENTROMODE": {
   "name": "CENTRO MODE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:JS,PC": {
   "name": "JS,PC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MES": {
   "name": "MÉS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MLGXSI": {
   "name": "mlgXSÍ",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:INDEPENDIEN": {
   "name": "Independien",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AVANT": {
   "name": "AVANT",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:OE": {
   "name": "OE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FDEE": {
   "name": "FDEE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EZKERRA": {
   "name": "EZKERRA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PLD": {
   "name": "PLD",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SOLUCIONA": {
   "name": "SOLUCIONA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:XESQ": {
   "name": "X ESQ",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ENPOSITIU": {
   "name": "EN POSITIU",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ALCD": {
   "name": "ALCD",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AND": {
   "name": "AND",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CENTROMODERADO": {
   "name": "CENTRO MODERADO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ENTABAN": {
   "name": "ENTABAN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FME": {
   "name": "FME",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:HRTS-LN": {
   "name": "HRTS-Ln",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IZAR": {
   "name": "IZAR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:JXC": {
   "name": "JXC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MAS": {
   "name": "MAS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:RECORTESCERO-GRUPOVERDE": {
   "name": "RECORTES CERO-GRUPO VERDE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:REPO": {
   "name": "REPO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SI": {
   "name": "SI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UDT": {
   "name": "UDT",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AHORACANARIAS": {
   "name": "AHORA CANARIAS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ANDECHAASTUR": {
   "name": "ANDECHA ASTUR",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ARA-MES-ESQUERRA": {
   "name": "ARA-MES-ESQUERRA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AVANTADELANTELOSVERDES": {
   "name": "AVANT ADELANTE LOS VERDES",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AVANT-LOSVERDES": {
   "name": "AVANT-LOS VERDES",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AXSI": {
   "name": "AxSI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:C21": {
   "name": "C 21",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CENTRADOS": {
   "name": "centrados",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CEX-CREX": {
   "name": "C.Ex-C.R.Ex",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CNV": {
   "name": "CNV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CPM": {
   "name": "CpM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:DP": {
   "name": "DP",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:DPL": {
   "name": "DPL",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ELAK/PCTE": {
   "name": "ELAK/PCTE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:F8": {
   "name": "F8",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FIA": {
   "name": "FIA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FRONTREPUB": {
   "name": "FRONT REPUB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:IZQP": {
   "name": "IZQP",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:\"JF\"": {
   "name": "\"JF\"",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:NCA": {
   "name": "NCa",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PACT": {
   "name": "PACT",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCTC": {
   "name": "PCTC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCTE": {
   "name": "PCTE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCTE/ELAK": {
   "name": "PCTE/ELAK",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PCTG": {
   "name": "PCTG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PDSJE-UDEC": {
   "name": "PDSJE-UDEC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PPSO": {
   "name": "PPSO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PR+": {
   "name": "PR+",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PYLN": {
   "name": "PYLN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:RECORTESCERO-GV": {
   "name": "RECORTES CERO-GV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:RECORTESCERO-GV-PCAS-TC": {
   "name": "RECORTES CERO-GV-PCAS-TC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:RISA": {
   "name": "RISA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SOLIDARIA": {
   "name": "SOLIDARIA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SOMOSREGIO": {
   "name": "SOMOS REGIÓ",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UIG-SOM-CUIDES": {
   "name": "UIG-SOM-CUIDES",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UNIONREGIO": {
   "name": "UNIÓN REGIO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:VOU": {
   "name": "VOU",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AUNACV": {
   "name": "AUNACV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AVANTLOSVERDES": {
   "name": "AVANT LOS VERDES",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CONTIGO": {
   "name": "CONTIGO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MDYC": {
   "name": "MDyC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:MES-ESQUERRA": {
   "name": "MÉS-ESQUERRA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PDSJE": {
   "name": "PDSJE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SOMOSREGION": {
   "name": "SOMOS REGIÓN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:¡TERUELEXISTE!": {
   "name": "¡TERUEL EXISTE!",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UNIDOSSI-ACPS-DEF": {
   "name": "UNIDOS SÍ-ACPS-DEf",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UNIONREGIONALISTA": {
   "name": "UNIÓN REGIONALISTA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:XAV": {
   "name": "XAV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FO": {
   "name": "FO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ALM": {
   "name": "ALM",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:LB": {
   "name": "LB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:RECORTESCERO": {
   "name": "RECORTES CERO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ADELANTEANDALUCIA": {
   "name": "ADELANTE ANDALUCÍA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CJ": {
   "name": "CJ",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ESCANOSENBLANCO": {
   "name": "ESCAÑOS EN BLANCO",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:JXG": {
   "name": "JxG",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:XH": {
   "name": "XH",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:JM+": {
   "name": "JM+",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EXISTE": {
   "name": "EXISTE",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ESPANAVACIADA": {
   "name": "ESPAÑA VACIADA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ASTURIASEXISTEEV": {
   "name": "ASTURIAS EXISTE EV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:NC-BC": {
   "name": "NC-bc",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:AHORACANARIAS-PCPC": {
   "name": "AHORA CANARIAS-PCPC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:VB": {
   "name": "VB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EV-PCAS-TC": {
   "name": "EV-PCAS-TC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:VP": {
   "name": "VP",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:GITV": {
   "name": "GITV",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:3E": {
   "name": "3e",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SY": {
   "name": "SY",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:FUERZACIVICA": {
   "name": "FUERZA CÍVICA",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ZSI": {
   "name": "Zsi",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PDECAT-E-CIU": {
   "name": "PDeCAT-E-CiU",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:ESCONSENBLANC": {
   "name": "ESCONS EN BLANC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EVC": {
   "name": "EVC",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:UNIDOSSI": {
   "name": "UNIDOS SI",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:BQEX": {
   "name": "BQEX",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:SOMOSCC": {
   "name": "Somos Cc",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:CCD": {
   "name": "CCD",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:+RDS+": {
   "name": "+RDS+",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PORMIREGION": {
   "name": "POR MI REGIÓN",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:PARTIDOAUTONOMOS": {
   "name": "PARTIDO AUTÓNOMOS",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  },
  "other:EVB": {
   "name": "EVB",
   "color": "#9E9E9E",
+  "lr": 5,
   "other": true
  }
 }

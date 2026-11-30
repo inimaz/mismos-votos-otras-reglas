@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { gallagher, officialSeats, runScenario, CURRENT_SYSTEM, type Election } from "./scenario";
+import { gallagher, nationalVotes, officialSeats, runScenario, CURRENT_SYSTEM, type Election } from "./scenario";
 
 /**
  * Tiny hand-made election: two provinces, three lists. PSC and PSOE are separate lists of the same family.
@@ -71,6 +71,13 @@ describe("runScenario", () => {
   it("officialSeats returns the real result in the same shape", () => {
     expect(officialSeats(TINY, "as-ran")).toEqual({ PSOE: 2, PP: 2, PSC: 1 });
     expect(officialSeats(TINY, "family")).toEqual({ psoe: 3, pp: 2 });
+  });
+});
+
+describe("nationalVotes", () => {
+  it("sums votes across provinces by list or by family", () => {
+    expect(nationalVotes(TINY, "as-ran")).toEqual({ PSOE: 50, PP: 75, X: 30, PSC: 45 });
+    expect(nationalVotes(TINY, "family")).toEqual({ psoe: 95, pp: 75, "other:X": 30 });
   });
 });
 

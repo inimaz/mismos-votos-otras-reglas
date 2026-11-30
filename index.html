@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>¿Y si…? Mismos votos, otras reglas</title>
+  <meta name="description" content="Cambia las reglas electorales y mira cómo habría quedado el Congreso en cada elección desde 1977." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header class="top">
+    <h1 class="brand">¿Y si<span class="brand-dots">…</span>?</h1>
+    <p class="tagline">Mismos votos, otras reglas.</p>
+  </header>
+
+  <nav class="elections" aria-label="Elección">
+    <div class="chips" id="elections" role="radiogroup"></div>
+  </nav>
+
+  <main class="stage">
+    <section class="hero" aria-labelledby="headline">
+      <p class="eyebrow" id="eyebrow"></p>
+      <h2 class="headline" id="headline">Cargando…</h2>
+      <figure class="hemicycle-wrap">
+        <svg id="hemicycle" class="hemicycle" role="img" aria-labelledby="hemi-desc"></svg>
+        <figcaption id="hemi-desc" class="hemi-centre"></figcaption>
+        <div class="tooltip" id="tooltip" role="status" hidden></div>
+      </figure>
+      <div class="legend" id="legend"></div>
+    </section>
+
+    <section class="rules" aria-labelledby="rules-title">
+      <h2 class="section-title" id="rules-title">Elige las reglas</h2>
+      <div class="presets" id="presets" role="radiogroup" aria-label="Sistemas electorales"></div>
+      <details class="tweak" id="tweak">
+        <summary>Ajustar a mano</summary>
+        <form class="controls" id="controls">
+          <label>Reparto
+            <select name="method">
+              <option value="dhondt">D'Hondt</option>
+              <option value="sainte-lague">Sainte-Laguë</option>
+              <option value="hare">Resto mayor (Hare)</option>
+              <option value="droop">Resto mayor (Droop)</option>
+              <option value="winner-takes-all">El ganador se lo lleva todo</option>
+            </select>
+          </label>
+          <label>Circunscripción
+            <select name="districts">
+              <option value="province">Cada provincia</option>
+              <option value="national">Toda España</option>
+            </select>
+          </label>
+          <label>Umbral mínimo: <output name="pctOut">3 %</output>
+            <input type="range" name="pct" min="0" max="15" step="0.5" />
+          </label>
+          <label>Umbral calculado sobre
+            <select name="scope">
+              <option value="district">Cada circunscripción</option>
+              <option value="national">Toda España</option>
+            </select>
+          </label>
+          <label>Partidos
+            <select name="grouping">
+              <option value="family">Agrupados (PSOE + PSC…)</option>
+              <option value="as-ran">Tal como se presentaron</option>
+            </select>
+          </label>
+        </form>
+      </details>
+      <button class="share" id="share" type="button">Compartir este escenario</button>
+      <p class="toast" id="toast" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="results" aria-labelledby="results-title">
+      <h2 class="section-title" id="results-title">Escaños</h2>
+      <table class="seat-table" id="seat-table">
+        <thead><tr><th scope="col">Partido</th><th scope="col">Escenario</th><th scope="col">Real</th><th scope="col">Cambio</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="govern" aria-labelledby="govern-title">
+      <h2 class="section-title" id="govern-title">¿Quién podría gobernar?</h2>
+      <p class="note" id="govern-note"></p>
+      <ol class="coalitions" id="coalitions"></ol>
+    </section>
+
+    <section class="fair" aria-labelledby="fair-title">
+      <h2 class="section-title" id="fair-title">¿Cuánto se parecen escaños y votos?</h2>
+      <div class="fair-grid" id="fair"></div>
+      <p class="note">Índice de Gallagher: 0 sería un Congreso idéntico al reparto de votos. Cuanto más alto, más se aleja.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    Datos: <a href="https://datos.gob.es/es/catalogo/e00003801-resultados-electorales">Ministerio del Interior, Resultados Electorales</a>
+    (<a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, actualizados el 1 de enero de 2024), datos modificados.
+    Elecciones generales 1977–2023. Los escenarios son simulaciones, no resultados oficiales. La agrupación de partidos y sus posiciones
+    izquierda–derecha son elaboración propia. Proyecto independiente, sin relación con el Ministerio del Interior.
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

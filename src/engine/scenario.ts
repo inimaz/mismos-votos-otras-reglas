@@ -76,6 +76,11 @@ export function runScenario(election: Election, s: Scenario): ScenarioResult {
   return { districts, national, totalSeats };
 }
 
+/** National vote totals per list or family. */
+export function nationalVotes(election: Election, grouping: Grouping): Votes {
+  return votesBy(election, election.provinces, grouping);
+}
+
 /** The real result, keyed the same way as a scenario result. */
 export function officialSeats(election: Election, grouping: Grouping): Seats {
   const out: Seats = {};
