@@ -1,6 +1,6 @@
 import { biggestSwings, majorityThreshold, minimalWinningCoalitions, seatRows, type SeatRow } from "./app/analysis";
 import { effectiveSeats, MAX_TOTAL, MIN_TOTAL, normalizeSeats, seatsOf, withSplit, withTotal } from "./app/chamber";
-import { hemicycleLayout, seatSlots } from "./app/hemicycle";
+import { hemicycleLayout, seatSlots, seatsToAnimate } from "./app/hemicycle";
 import { seatColor, seatLabel, seatLr, type Family } from "./app/labels";
 import { decodeState, encodeState, type AppState } from "./app/url";
 import { CURRENT_SYSTEM, gallagher, nationalVotes, officialSeats, runScenario, type Election, type Scenario } from "./engine/scenario";
@@ -12,6 +12,8 @@ const $ = <T extends Element = HTMLElement>(sel: string) => document.querySelect
 const nf = new Intl.NumberFormat("es-ES");
 const nf1 = new Intl.NumberFormat("es-ES", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const SVG = "http://www.w3.org/2000/svg";
+const HEMI_PAD = 0.06;
+const HEMI_VIEWBOX = `${-1 - HEMI_PAD} ${-1 - HEMI_PAD} ${2 + 2 * HEMI_PAD} ${1 + 2 * HEMI_PAD}`;
 
 const PRESETS: { id: string; title: string; blurb: string; scenario: Omit<Scenario, "grouping"> }[] = [
   { id: "actual", title: "Sistema actual", blurb: "D'Hondt en cada provincia, con un 3 % mínimo.",
@@ -36,6 +38,7 @@ let index: IndexEntry[] = [];
 let families: Record<string, Family> = {};
 let populationDoc: PopulationDoc = { years: {} };
 let apportionmentDoc: ApportionmentDoc = { elections: {} };
+let dataReady = false;
 
 /** Official population used for this election's seat apportionment, if we have a verified one. */
 function populationFor(electionId: string): Record<string, number> | undefined {
@@ -44,7 +47,7 @@ function populationFor(electionId: string): Record<string, number> | undefined {
 }
 const cache = new Map<string, Promise<Election>>();
 let state: AppState = decodeState(location.hash);
-let prevSeatColors: string[] = [];
+let prevSeatKeys: string[] | null = null;
 
 const getJSON = <T>(path: string): Promise<T> => fetch(`${BASE}${path}`).then((r) => {
   if (!r.ok) throw new Error(`${path}: ${r.status}`);
@@ -67,10 +70,28 @@ function sameScenario(a: Omit<Scenario, "grouping">, b: Scenario): boolean {
     JSON.stringify(seatsOf(a.seats)) === JSON.stringify(seatsOf(b.seats));
 }
 
-function setState(next: AppState) {
+/**
+ * Deliberate changes (preset, election, dropdown) animate the seats; dragging a slider doesn't.
+ * Renders are coalesced to one per frame, however many input events arrive.
+ */
+let renderQueued = false;
+let animateQueued = false;
+function scheduleRender(animate: boolean) {
+  animateQueued ||= animate;
+  if (renderQueued) return;
+  renderQueued = true;
+  requestAnimationFrame(() => {
+    renderQueued = false;
+    const a = animateQueued;
+    animateQueued = false;
+    void render(a);
+  });
+}
+
+function setState(next: AppState, animate = true) {
   state = next;
   history.replaceState(null, "", `#${encodeState(state)}`);
-  void render();
+  scheduleRender(animate);
 }
 
 // ---------- static controls ----------
@@ -90,23 +111,19 @@ function buildChips() {
   }
 }
 
+/** The preset buttons are static in index.html (no layout jump on load); attach their behaviour here. */
 function buildPresets() {
-  const box = $("#presets");
   for (const p of PRESETS) {
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = "preset";
-    b.dataset.id = p.id;
-    b.setAttribute("role", "radio");
-    b.innerHTML = `<span class="preset-title">${p.title}</span><span class="preset-blurb">${p.blurb}</span>`;
+    const b = document.querySelector<HTMLButtonElement>(`.preset[data-id="${p.id}"]`);
+    if (!b) throw new Error(`Preset button "${p.id}" missing from index.html`);
     b.addEventListener("click", () => setState({ ...state, scenario: { ...p.scenario, grouping: state.scenario.grouping } }));
-    box.append(b);
   }
 }
 
 function bindControls() {
   const form = $<HTMLFormElement>("#controls");
-  form.addEventListener("input", () => {
+  form.addEventListener("input", (ev) => {
+    const animate = (ev.target as HTMLElement).tagName === "SELECT";
     const f = new FormData(form);
     const pct = Number(f.get("pct"));
     const minimum = Number(f.get("minimum") ?? seatsOf(state.scenario.seats).minimum);
@@ -120,7 +137,7 @@ function bindControls() {
         grouping: f.get("grouping") as Scenario["grouping"],
         seats: normalizeSeats({ ...seatsOf(state.scenario.seats), minimum }),
       },
-    });
+    }, animate);
   });
   const chamber = $<HTMLFormElement>("#chamber");
   chamber.addEventListener("submit", (e) => e.preventDefault());
@@ -128,7 +145,7 @@ function bindControls() {
     const target = ev.target as HTMLInputElement;
     const current = seatsOf(state.scenario.seats);
     const next = target.name === "total" ? withTotal(current, Number(target.value)) : withSplit(current, Number(target.value));
-    setState({ ...state, scenario: { ...state.scenario, seats: normalizeSeats(next) } });
+    setState({ ...state, scenario: { ...state.scenario, seats: normalizeSeats(next) } }, false);
   });
   $("#share").addEventListener("click", async () => {
     const url = location.href;
@@ -157,7 +174,8 @@ function syncControls() {
   (form.elements.namedItem("grouping") as HTMLSelectElement).value = s.grouping;
   (form.elements.namedItem("minimum") as HTMLSelectElement).value = String(seatsOf(s.seats).minimum);
   // Chamber block: what the engine will actually use for this election.
-  const hasPop = !!populationFor(state.election);
+  // Until the data arrives, don't lock anything: assume population exists.
+  const hasPop = !dataReady || !!populationFor(state.election);
   const eff = seatsOf(effectiveSeats(s.seats, hasPop));
   const total = eff.provincial + eff.national;
   const lockedProvinces = !hasPop && eff.provincial !== 0;
@@ -185,7 +203,7 @@ function syncControls() {
 
 // ---------- render ----------
 
-async function render() {
+async function render(animate = false) {
   syncControls();
   let election: Election;
   try {
@@ -209,7 +227,7 @@ async function render() {
   const quota = majorityThreshold(result.totalSeats);
 
   renderHeadline(election, rows, label, result.totalSeats, result.nationalSeats);
-  renderHemicycle(result.national, result.nationalSeats, election, label, color, quota);
+  renderHemicycle(result.national, result.nationalSeats, election, label, color, quota, animate);
   renderTable(rows, votes, result.nationalSeats, label, color);
   renderCoalitions(result.national, quota, label, color);
   renderFairness(votes, result.national, official);
@@ -220,45 +238,58 @@ function renderHeadline(election: Election, rows: SeatRow[], label: (id: string)
   const nat = Object.values(nationalSeats).reduce((a, b) => a + b, 0);
   const d = new Date(election.date);
   const preset = PRESETS.find((p) => sameScenario(p.scenario, state.scenario));
-  $("#eyebrow").textContent = `Elecciones generales · ${d.toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric" })}` +
-    ` · ${preset ? preset.title : "Reglas a medida"}` +
-    (totalSeats !== 350 || nat > 0 ? ` · ${totalSeats} escaños` : "") +
-    (nat > 0 && nat < totalSeats ? ` (${totalSeats - nat} provinciales + ${nat} nacionales)` : "");
+  void nat;
+  $("#eyebrow").textContent = `${d.toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric" })}` +
+    ` · ${preset ? preset.title : "Reglas a medida"}` + (totalSeats !== 350 ? ` · ${totalSeats} escaños` : "");
   const { gainer, loser } = biggestSwings(rows);
   const h = $("#headline");
   if (!gainer && !loser) {
-    h.textContent = sameScenario(CURRENT_SYSTEM, state.scenario) ? "Así quedó el Congreso." : "Con estas reglas, nada cambiaría.";
+    h.innerHTML = `<span>${sameScenario(CURRENT_SYSTEM, state.scenario) ? "Así quedó el Congreso." : "Con estas reglas, nada cambiaría."}</span>`;
     return;
   }
   const parts: string[] = [];
   if (gainer) parts.push(`<mark>${label(gainer.id)}</mark> ganaría ${gainer.delta} ${gainer.delta === 1 ? "escaño" : "escaños"}`);
   if (loser) parts.push(`<mark>${label(loser.id)}</mark> perdería ${-loser.delta}`);
-  h.innerHTML = parts.join("; ") + ".";
+  h.innerHTML = `<span>${parts.join("; ")}.</span>`;
 }
 
 function renderHemicycle(seats: Record<string, number>, nationalSeats: Record<string, number>, election: Election,
-                         label: (id: string) => string, color: (id: string) => string, quota: number) {
+                         label: (id: string) => string, color: (id: string) => string, quota: number,
+                         animate: boolean) {
   const svg = $<SVGSVGElement>("#hemicycle");
   const lr = Object.fromEntries(Object.keys(seats).map((id) => [id, seatLr(id, state.scenario.grouping, families, election.parties)]));
   const slots = seatSlots(seats, nationalSeats, lr);
   const order = slots.map((s) => s.id);
   const layout = hemicycleLayout(order.length);
-  const pad = layout.seatRadius * 1.6;
-  svg.setAttribute("viewBox", `${-1 - pad} ${-1 - pad} ${2 + 2 * pad} ${1 + 2 * pad}`);
-  let circles = [...svg.querySelectorAll<SVGCircleElement>("circle")];
-  if (circles.length !== order.length) {
-    svg.innerHTML = "";
-    circles = layout.seats.map((p, i) => {
-      const c = document.createElementNS(SVG, "circle");
-      c.setAttribute("cx", String(p.x));
-      c.setAttribute("cy", String(p.y));
-      c.setAttribute("r", String(layout.seatRadius));
-      c.style.setProperty("--i", String(i));
-      svg.append(c);
-      return c;
-    });
-    prevSeatColors = [];
+  svg.setAttribute("viewBox", HEMI_VIEWBOX); // constant, so the page never moves when the seat count changes
+  // Reuse circles: add or remove only the difference, then move them into place.
+  const circles = [...svg.querySelectorAll<SVGCircleElement>("circle")];
+  while (circles.length > order.length) circles.pop()!.remove();
+  while (circles.length < order.length) {
+    const c = document.createElementNS(SVG, "circle");
+    svg.append(c);
+    circles.push(c);
   }
+  layout.seats.forEach((pt, i) => {
+    circles[i]!.setAttribute("cx", String(pt.x));
+    circles[i]!.setAttribute("cy", String(pt.y));
+  });
+  const keys = slots.map((x) => `${x.id}${x.national ? "/n" : ""}`);
+  const changed = seatsToAnimate(prevSeatKeys, keys, animate);
+  prevSeatKeys = keys;
+  const rank = new Map(changed.map((i, k) => [i, k]));
+  const step = Math.min(1.2, 300 / Math.max(1, changed.length)); // whole wave ≤ 0.3 s
+  // Pass 1: arm the colour transition on seats that change (others switch instantly), then flush styles once.
+  circles.forEach((c, i) => {
+    const k = rank.get(i);
+    if (k === undefined) c.classList.remove("changed");
+    else {
+      c.style.setProperty("--delay", `${k * step}ms`);
+      c.classList.add("changed");
+    }
+  });
+  if (changed.length) void svg.getBoundingClientRect();
+  // Pass 2: apply colours (and hover behaviour).
   const tip = $("#tooltip");
   order.forEach((id, i) => {
     const c = circles[i]!;
@@ -270,7 +301,6 @@ function renderHemicycle(seats: Record<string, number>, nationalSeats: Record<st
     c.style.strokeWidth = String(national ? layout.seatRadius * 0.55 : 0.004);
     c.setAttribute("r", String(national ? layout.seatRadius * 0.72 : layout.seatRadius));
     c.dataset.id = id;
-    c.classList.toggle("changed", prevSeatColors.length > 0 && prevSeatColors[i] !== col + (national ? "/n" : ""));
     c.onpointerenter = (ev) => {
       tip.hidden = false;
       const nat = nationalSeats[id] ?? 0;
@@ -287,7 +317,6 @@ function renderHemicycle(seats: Record<string, number>, nationalSeats: Record<st
       for (const o of circles) o.classList.remove("dim");
     };
   });
-  prevSeatColors = slots.map((s) => color(s.id) + (s.national ? "/n" : ""));
 
   const top = Object.entries(seats).sort(([, a], [, b]) => b - a)[0];
   const winner = top && top[1] >= quota;
@@ -367,6 +396,12 @@ function renderFairness(votes: Record<string, number>, seats: Record<string, num
 // ---------- boot ----------
 
 async function boot() {
+  // Everything that doesn't need data is drawn immediately, so nothing pops in later.
+  buildPresets();
+  bindControls();
+  $<SVGSVGElement>("#hemicycle").setAttribute("viewBox", HEMI_VIEWBOX);
+  syncControls();
+  void loadElection(state.election); // start fetching the election in parallel
   [index, families] = await Promise.all([
     getJSON<IndexEntry[]>("congreso/index.json"),
     getJSON<Record<string, Family>>("congreso/families.json"),
@@ -375,13 +410,12 @@ async function boot() {
     getJSON<PopulationDoc>("population.json"),
     getJSON<ApportionmentDoc>("congreso/apportionment.json"),
   ]);
+  dataReady = true;
   if (!index.some((e) => e.id === state.election)) state = { ...state, election: index[index.length - 1]!.id };
   buildChips();
-  buildPresets();
-  bindControls();
-  window.addEventListener("hashchange", () => { state = decodeState(location.hash); void render(); });
+  window.addEventListener("hashchange", () => { state = decodeState(location.hash); scheduleRender(true); });
   history.replaceState(null, "", `#${encodeState(state)}`);
-  await render();
+  await render(false);
   $(".chip[aria-checked=true]")?.scrollIntoView({ inline: "center", block: "nearest" });
 }
 

@@ -63,3 +63,9 @@ export function seatSlots(seats: Record<string, number>, nationalSeats: Record<s
     return { id, national: i > seats[id]! - (nationalSeats[id] ?? 0) };
   });
 }
+
+/** Indices of seats to animate: only on deliberate changes, and only when the seats stay in place. */
+export function seatsToAnimate(prev: string[] | null, next: string[], animate: boolean): number[] {
+  if (!animate || !prev || prev.length !== next.length) return [];
+  return next.flatMap((id, i) => (prev[i] !== id ? [i] : []));
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { hemicycleLayout, seatOrder, seatSlots } from "./hemicycle";
+import { hemicycleLayout, seatOrder, seatSlots, seatsToAnimate } from "./hemicycle";
 
 describe("hemicycleLayout", () => {
   it.each([1, 5, 176, 350, 400])("places exactly %i seats", (n) => {
@@ -57,5 +57,19 @@ describe("seatSlots", () => {
 describe("seatSlots: rings only make sense next to province seats", () => {
   it("when every seat is national, none is drawn as national", () => {
     expect(seatSlots({ x: 2, y: 1 }, { x: 2, y: 1 }, { x: 1, y: 2 }).every((s) => !s.national)).toBe(true);
+  });
+});
+
+describe("seatsToAnimate: only deliberate changes animate", () => {
+  const a = ["psoe", "psoe", "pp"], b = ["psoe", "pp", "pp"];
+  it("animates the seats that changed party", () => {
+    expect(seatsToAnimate(a, b, true)).toEqual([1]);
+  });
+  it("nothing animates while dragging a slider", () => {
+    expect(seatsToAnimate(a, b, false)).toEqual([]);
+  });
+  it("nothing animates on first render or when the seat count changes", () => {
+    expect(seatsToAnimate(null, b, true)).toEqual([]);
+    expect(seatsToAnimate(a, [...b, "vox"], true)).toEqual([]);
   });
 });

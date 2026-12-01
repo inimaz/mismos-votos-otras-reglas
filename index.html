@@ -7,7 +7,7 @@
   <meta name="description" content="Cambia las reglas electorales y mira cómo habría quedado el Congreso en cada elección desde 1977." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=optional" rel="stylesheet" />
   <link rel="stylesheet" href="/src/style.css" />
 </head>
 <body>
@@ -23,7 +23,7 @@
   <main class="stage">
     <section class="hero" aria-labelledby="headline">
       <p class="eyebrow" id="eyebrow"></p>
-      <h2 class="headline" id="headline">Cargando…</h2>
+      <h2 class="headline" id="headline"><span>&nbsp;</span></h2>
       <figure class="hemicycle-wrap">
         <svg id="hemicycle" class="hemicycle" role="img" aria-labelledby="hemi-desc"></svg>
         <figcaption id="hemi-desc" class="hemi-centre"></figcaption>
@@ -34,19 +34,26 @@
 
     <section class="rules" aria-labelledby="rules-title">
       <h2 class="section-title" id="rules-title">Elige las reglas</h2>
-      <div class="presets" id="presets" role="radiogroup" aria-label="Sistemas electorales"></div>
+      <!-- Static so the layout is complete before any script runs; main.ts wires them up (ids must match PRESETS) -->
+      <div class="presets" id="presets" role="radiogroup" aria-label="Sistemas electorales">
+        <button type="button" class="preset" role="radio" aria-checked="false" data-id="actual"><span class="preset-title">Sistema actual</span><span class="preset-blurb">D'Hondt en cada provincia, con un 3 % mínimo.</span></button>
+        <button type="button" class="preset" role="radio" aria-checked="false" data-id="proporcional"><span class="preset-title">Un voto, un voto</span><span class="preset-blurb">Los 350 escaños se reparten con el voto de toda España, sin umbral.</span></button>
+        <button type="button" class="preset" role="radio" aria-checked="false" data-id="proporcional5"><span class="preset-title">Proporcional con 5 %</span><span class="preset-blurb">Reparto nacional, pero hace falta un 5 % para entrar.</span></button>
+        <button type="button" class="preset" role="radio" aria-checked="false" data-id="ganador"><span class="preset-title">El ganador se lo lleva todo</span><span class="preset-blurb">Quien gana una provincia se queda todos sus escaños.</span></button>
+        <button type="button" class="preset" role="radio" aria-checked="false" data-id="mixto"><span class="preset-title">Mixto a la alemana</span><span class="preset-blurb">300 escaños por provincias y 50 nacionales que compensan.</span></button>
+      </div>
 
       <form class="chamber" id="chamber" aria-labelledby="chamber-title">
         <div class="chamber-head">
           <label class="chamber-title" id="chamber-title" for="total">Diputados en total</label>
           <output class="chamber-total" name="totalOut" for="total">350</output>
         </div>
-        <input type="range" id="total" name="total" min="300" max="400" step="1" aria-describedby="total-hint" />
+        <input type="range" id="total" name="total" min="300" max="400" step="1" value="350" aria-describedby="total-hint" />
         <p class="hint" id="total-hint">La Constitución permite entre 300 y 400.</p>
 
         <p class="chamber-title chamber-q">¿De dónde salen?</p>
         <div class="split-wrap">
-          <input type="range" class="split" id="split" name="split" min="0" step="1" aria-label="Escaños elegidos en las provincias" />
+          <input type="range" class="split" id="split" name="split" min="0" max="350" step="1" value="350" aria-label="Escaños elegidos en las provincias" />
           <div class="split-labels">
             <span><i class="sw sw-prov"></i>Provincias · <b id="provOut">350</b></span>
             <span>Nacionales · <b id="natOut">0</b><i class="sw sw-nat"></i></span>
