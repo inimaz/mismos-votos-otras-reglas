@@ -25,7 +25,9 @@ describe("hemicycleLayout", () => {
     const { seats, seatRadius } = hemicycleLayout(350);
     for (let i = 0; i < seats.length; i++)
       for (let j = i + 1; j < seats.length; j++)
-        expect(Math.hypot(seats[i]!.x - seats[j]!.x, seats[i]!.y - seats[j]!.y)).toBeGreaterThanOrEqual(2 * seatRadius - 1e-6);
+        expect(Math.hypot(seats[i]!.x - seats[j]!.x, seats[i]!.y - seats[j]!.y)).toBeGreaterThanOrEqual(
+          2 * seatRadius - 1e-6,
+        );
   });
 });
 
@@ -43,14 +45,20 @@ describe("seatOrder", () => {
 describe("seatSlots", () => {
   it("marks national seats; each party's national seats come last in its block", () => {
     expect(seatSlots({ psoe: 3, pp: 2 }, { psoe: 1 }, { psoe: 4, pp: 8 })).toEqual([
-      { id: "psoe", national: false }, { id: "psoe", national: false }, { id: "psoe", national: true },
-      { id: "pp", national: false }, { id: "pp", national: false },
+      { id: "psoe", national: false },
+      { id: "psoe", national: false },
+      { id: "psoe", national: true },
+      { id: "pp", national: false },
+      { id: "pp", national: false },
     ]);
   });
 
   it("in a mixed chamber, a party with only national seats is all hollow", () => {
     expect(seatSlots({ x: 2, y: 1 }, { x: 2 }, { x: 1, y: 5 })).toEqual([
-      { id: "x", national: true }, { id: "x", national: true }, { id: "y", national: false }]);
+      { id: "x", national: true },
+      { id: "x", national: true },
+      { id: "y", national: false },
+    ]);
   });
 });
 
@@ -61,7 +69,8 @@ describe("seatSlots: rings only make sense next to province seats", () => {
 });
 
 describe("seatsToAnimate: only deliberate changes animate", () => {
-  const a = ["psoe", "psoe", "pp"], b = ["psoe", "pp", "pp"];
+  const a = ["psoe", "psoe", "pp"],
+    b = ["psoe", "pp", "pp"];
   it("animates the seats that changed party", () => {
     expect(seatsToAnimate(a, b, true)).toEqual([1]);
   });

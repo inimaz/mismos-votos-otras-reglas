@@ -1,13 +1,24 @@
 /** Parliament half-ring geometry. Outer radius 1, centre (0,0), SVG coordinates (up = negative y). */
 
-export interface SeatPoint { x: number; y: number }
-export interface Layout { seats: SeatPoint[]; seatRadius: number; inner: number; outer: number }
+export interface SeatPoint {
+  x: number;
+  y: number;
+}
+export interface Layout {
+  seats: SeatPoint[];
+  seatRadius: number;
+  inner: number;
+  outer: number;
+}
 
 const INNER = 0.4;
 
 export function hemicycleLayout(n: number): Layout {
   // Find the fewest rows whose capacity fits n seats.
-  let rows = 1, d = 0.6, radii = [1], caps = [cap(1, 0.6)];
+  let rows = 1,
+    d = 0.6,
+    radii = [1],
+    caps = [cap(1, 0.6)];
   while (caps.reduce((a, b) => a + b, 0) < n) {
     rows += 1;
     d = (1 - INNER) / (rows - 1);
@@ -22,7 +33,10 @@ export function hemicycleLayout(n: number): Layout {
   const order = exact.map((e, i) => ({ i, r: e - Math.floor(e) })).sort((a, b) => b.r - a.r);
   for (const { i } of order) {
     if (left === 0) break;
-    if (counts[i]! < caps[i]!) { counts[i]! += 1; left -= 1; }
+    if (counts[i]! < caps[i]!) {
+      counts[i]! += 1;
+      left -= 1;
+    }
   }
   const pts: { x: number; y: number; angle: number; r: number }[] = [];
   radii.forEach((r, row) => {
@@ -49,11 +63,17 @@ export function seatOrder(seats: Record<string, number>, lr: Record<string, numb
     .flatMap(([id, n]) => Array<string>(n).fill(id));
 }
 
-export interface SeatSlot { id: string; national: boolean }
+export interface SeatSlot {
+  id: string;
+  national: boolean;
+}
 
 /** Like seatOrder, but flags each party's national (compensatory) seats, placed last in its block. */
-export function seatSlots(seats: Record<string, number>, nationalSeats: Record<string, number>,
-                          lr: Record<string, number>): SeatSlot[] {
+export function seatSlots(
+  seats: Record<string, number>,
+  nationalSeats: Record<string, number>,
+  lr: Record<string, number>,
+): SeatSlot[] {
   const seen: Record<string, number> = {};
   const total = Object.values(seats).reduce((a, b) => a + b, 0);
   const nationalTotal = Object.values(nationalSeats).reduce((a, b) => a + b, 0);

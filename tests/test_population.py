@@ -1,4 +1,5 @@
 """Population per province (INE, official Padrón figures), used to apportion seats between provinces."""
+
 import json
 from pathlib import Path
 

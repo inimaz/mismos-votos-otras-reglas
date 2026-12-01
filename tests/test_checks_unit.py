@@ -1,5 +1,6 @@
 """Unit tests for pipeline/checks.py (pure functions, no data files needed)."""
-from checks import dhondt, eligible_lists, seat_mismatches, national_column_mismatches, match_deputies
+
+from checks import dhondt, eligible_lists, match_deputies, national_column_mismatches, seat_mismatches
 
 
 def test_dhondt_textbook_example():
@@ -26,29 +27,44 @@ def test_threshold_is_3_percent_of_valid_votes_including_blank():
 
 
 def _prov(code, seats, lists, valid=None):
-    return {"code": code, "name": f"P{code}", "seats": seats, "valid": valid or sum(l["votes"] for l in lists),
-            "lists": lists}
+    return {
+        "code": code,
+        "name": f"P{code}",
+        "seats": seats,
+        "valid": valid or sum(l["votes"] for l in lists),
+        "lists": lists,
+    }
 
 
 def test_seat_mismatches_empty_when_dhondt_reproduces_official():
-    doc = {"id": "X", "provinces": [_prov(1, 3, [{"id": "A", "votes": 600, "seats": 2},
-                                                 {"id": "B", "votes": 400, "seats": 1}])]}
+    doc = {
+        "id": "X",
+        "provinces": [_prov(1, 3, [{"id": "A", "votes": 600, "seats": 2}, {"id": "B", "votes": 400, "seats": 1}])],
+    }
     assert seat_mismatches(doc) == []
 
 
 def test_seat_mismatches_reports_province_and_diff():
-    doc = {"id": "X", "provinces": [_prov(1, 3, [{"id": "A", "votes": 600, "seats": 1},
-                                                 {"id": "B", "votes": 400, "seats": 2}])]}
+    doc = {
+        "id": "X",
+        "provinces": [_prov(1, 3, [{"id": "A", "votes": 600, "seats": 1}, {"id": "B", "votes": 400, "seats": 2}])],
+    }
     [m] = seat_mismatches(doc)
     assert m["key"] == "X/1"
     assert m["diff"] == {"A": (2, 1), "B": (1, 2)}  # (computed, official)
 
 
 def test_national_column_mismatches():
-    doc = {"parties": {"A": {"siglas": "A", "national_seats_official": 3},
-                       "B": {"siglas": "B", "national_seats_official": 1}},
-           "provinces": [_prov(1, 2, [{"id": "A", "votes": 9, "seats": 2}, {"id": "B", "votes": 1, "seats": 0}]),
-                         _prov(2, 1, [{"id": "A", "votes": 9, "seats": 1}])]}
+    doc = {
+        "parties": {
+            "A": {"siglas": "A", "national_seats_official": 3},
+            "B": {"siglas": "B", "national_seats_official": 1},
+        },
+        "provinces": [
+            _prov(1, 2, [{"id": "A", "votes": 9, "seats": 2}, {"id": "B", "votes": 1, "seats": 0}]),
+            _prov(2, 1, [{"id": "A", "votes": 9, "seats": 1}]),
+        ],
+    }
     assert national_column_mismatches(doc) == [("B", 1, 0)]
 
 

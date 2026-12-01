@@ -2,10 +2,29 @@
 import { apportion, LOREG } from "./apportion";
 import { allocate, applyThreshold, type Method, type Seats, type Votes } from "./methods";
 
-export interface ListResult { id: string; votes: number; seats: number }
-export interface Province { code: number; name: string; seats: number; valid?: number; lists: ListResult[] }
-export interface Party { name: string; siglas: string; family: string }
-export interface Election { id: string; date: string; parties: Record<string, Party>; provinces: Province[] }
+export interface ListResult {
+  id: string;
+  votes: number;
+  seats: number;
+}
+export interface Province {
+  code: number;
+  name: string;
+  seats: number;
+  valid?: number;
+  lists: ListResult[];
+}
+export interface Party {
+  name: string;
+  siglas: string;
+  family: string;
+}
+export interface Election {
+  id: string;
+  date: string;
+  parties: Record<string, Party>;
+  provinces: Province[];
+}
 
 export type Grouping = "as-ran" | "family";
 
@@ -96,7 +115,9 @@ function compensate(votes: Votes, district: Seats, topUps: number): Seats {
     const share = allocate("sainte-lague", Object.fromEntries(parties.map((k) => [k, votes[k]!])), seats).seats;
     const over = parties.filter((k) => (district[k] ?? 0) > (share[k] ?? 0));
     if (over.length === 0) {
-      return Object.fromEntries(parties.map((k) => [k, (share[k] ?? 0) - (district[k] ?? 0)]).filter(([, n]) => (n as number) > 0));
+      return Object.fromEntries(
+        parties.map((k) => [k, (share[k] ?? 0) - (district[k] ?? 0)]).filter(([, n]) => (n as number) > 0),
+      );
     }
     for (const k of over) seats -= district[k]!;
     parties = parties.filter((k) => !over.includes(k));
@@ -107,21 +128,35 @@ function compensate(votes: Votes, district: Seats, topUps: number): Seats {
 export function runScenario(election: Election, s: Scenario, population?: Record<string, number>): ScenarioResult {
   const nationalVotes = votesBy(election, election.provinces, s.grouping);
   const nationalValid = election.provinces.reduce((a, p) => a + validOf(p), 0);
-  const passedNational = s.threshold.scope === "national"
-    ? new Set(Object.keys(applyThreshold(nationalVotes, nationalValid, s.threshold.pct)))
-    : null;
+  const passedNational =
+    s.threshold.scope === "national"
+      ? new Set(Object.keys(applyThreshold(nationalVotes, nationalValid, s.threshold.pct)))
+      : null;
 
   const nationalDistrict = s.districts === "national";
-  const topUps = nationalDistrict ? 0 : s.seats?.national ?? 0;
+  const topUps = nationalDistrict ? 0 : (s.seats?.national ?? 0);
   const districtInputs = nationalDistrict
-    ? [{ code: "national" as const, name: "España",
-         seats: s.seats ? s.seats.provincial + s.seats.national : election.provinces.reduce((a, p) => a + p.seats, 0),
-         votes: nationalVotes, valid: nationalValid }]
-    : s.seats?.provincial === 0 ? [] : (() => {
-        const perProvince = provinceSeats(election, s, population);
-        return election.provinces.map((p) => ({ code: p.code, name: p.name, seats: perProvince[String(p.code)]!,
-          votes: votesBy(election, [p], s.grouping), valid: validOf(p) }));
-      })();
+    ? [
+        {
+          code: "national" as const,
+          name: "España",
+          seats: s.seats ? s.seats.provincial + s.seats.national : election.provinces.reduce((a, p) => a + p.seats, 0),
+          votes: nationalVotes,
+          valid: nationalValid,
+        },
+      ]
+    : s.seats?.provincial === 0
+      ? []
+      : (() => {
+          const perProvince = provinceSeats(election, s, population);
+          return election.provinces.map((p) => ({
+            code: p.code,
+            name: p.name,
+            seats: perProvince[String(p.code)]!,
+            votes: votesBy(election, [p], s.grouping),
+            valid: validOf(p),
+          }));
+        })();
 
   const districts: DistrictResult[] = [];
   const national: Seats = {};
@@ -129,7 +164,8 @@ export function runScenario(election: Election, s: Scenario, population?: Record
     const eligible = passedNational
       ? Object.fromEntries(Object.entries(d.votes).filter(([k]) => passedNational.has(k)))
       : applyThreshold(d.votes, d.valid, s.threshold.pct);
-    const a = Object.keys(eligible).length > 0 ? allocate(s.method, eligible, d.seats) : { seats: {}, lastSeatTie: false };
+    const a =
+      Object.keys(eligible).length > 0 ? allocate(s.method, eligible, d.seats) : { seats: {}, lastSeatTie: false };
     districts.push({ code: d.code, name: d.name, seatsAvailable: d.seats, seats: a.seats, lastSeatTie: a.lastSeatTie });
     addInto(national, a.seats);
   }
@@ -138,8 +174,13 @@ export function runScenario(election: Election, s: Scenario, population?: Record
   if (topUps > 0) {
     const eligible = applyThreshold(nationalVotes, nationalValid, s.threshold.pct);
     nationalSeats = compensate(eligible, national, topUps);
-    districts.push({ code: "compensation", name: "Escaños nacionales", seatsAvailable: topUps,
-                     seats: nationalSeats, lastSeatTie: false });
+    districts.push({
+      code: "compensation",
+      name: "Escaños nacionales",
+      seatsAvailable: topUps,
+      seats: nationalSeats,
+      lastSeatTie: false,
+    });
     addInto(national, nationalSeats);
   }
   const totalSeats = Object.values(national).reduce((a, b) => a + b, 0);

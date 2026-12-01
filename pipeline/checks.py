@@ -1,12 +1,12 @@
 """Validation helpers used by the test suite (tests/). Pure functions plus one xlsx loader."""
+
 from collections import Counter, defaultdict
 from fractions import Fraction
 
 
 def dhondt(votes, seats):
     """votes: {id: n}. Returns ({id: seats won}, tie) where tie means the last seat was a tie."""
-    quots = sorted(((Fraction(v, d), v, k) for k, v in votes.items() for d in range(1, seats + 1)),
-                   reverse=True)
+    quots = sorted(((Fraction(v, d), v, k) for k, v in votes.items() for d in range(1, seats + 1)), reverse=True)
     won = Counter(k for _, _, k in quots[:seats])
     tie = seats < len(quots) and quots[seats - 1][0] == quots[seats][0]
     return dict(won), tie
@@ -25,8 +25,7 @@ def seat_mismatches(doc):
         got, tie = dhondt(eligible_lists(p["lists"], valid), p["seats"])
         real = {l["id"]: l["seats"] for l in p["lists"] if l["seats"]}
         if got != real:
-            diff = {k: (got.get(k, 0), real.get(k, 0)) for k in set(got) | set(real)
-                    if got.get(k, 0) != real.get(k, 0)}
+            diff = {k: (got.get(k, 0), real.get(k, 0)) for k in set(got) | set(real) if got.get(k, 0) != real.get(k, 0)}
             out.append({"key": f"{doc['id']}/{p['code']}", "province": p["name"], "diff": diff, "tie": tie})
     return out
 
@@ -37,8 +36,11 @@ def national_column_mismatches(doc):
     for p in doc["provinces"]:
         for l in p["lists"]:
             prov_sum[l["id"]] += l["seats"]
-    return [(k, v["national_seats_official"], prov_sum[k]) for k, v in doc["parties"].items()
-            if v["national_seats_official"] != prov_sum[k]]
+    return [
+        (k, v["national_seats_official"], prov_sum[k])
+        for k, v in doc["parties"].items()
+        if v["national_seats_official"] != prov_sum[k]
+    ]
 
 
 def _norm(s):
@@ -71,6 +73,7 @@ def match_deputies(ours, theirs):
 def load_deputies(path, index):
     """Elected-deputies xlsx → Counter{(election id, province code, list name, siglas): n}."""
     import openpyxl
+
     by_date = {e["date"]: e["id"] for e in index}
     out = Counter()
     ws = openpyxl.load_workbook(path, read_only=True).worksheets[0]

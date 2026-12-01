@@ -39,6 +39,9 @@ function snap(s: Seats): Seats {
  */
 export function effectiveSeats(seats: Seats | undefined, hasPopulation: boolean): Seats | undefined {
   if (!seats || hasPopulation || seats.provincial === 0) return seats;
-  return { provincial: OFFICIAL.provincial, national: Math.min(seats.national, MAX_TOTAL - OFFICIAL.provincial),
-           minimum: OFFICIAL.minimum };
+  return {
+    provincial: OFFICIAL.provincial,
+    national: Math.min(seats.national, MAX_TOTAL - OFFICIAL.provincial),
+    minimum: OFFICIAL.minimum,
+  };
 }

@@ -7,6 +7,7 @@
 Prints the lists left unmapped that hold at least 0.5% in some province, plus seats per family.
 Usage: uv run pipeline/apply_parties.py
 """
+
 import json
 import re
 import unicodedata
@@ -29,12 +30,14 @@ def norm(s, strip_spaces=False):
 
 RULES = []
 for r in CFG["rules"]:
-    RULES.append({
-        "name": re.compile(r["name"]) if "name" in r else None,
-        "siglas": re.compile(r["siglas"]) if "siglas" in r else None,
-        "years": r.get("years"),
-        "family": r["family"],
-    })
+    RULES.append(
+        {
+            "name": re.compile(r["name"]) if "name" in r else None,
+            "siglas": re.compile(r["siglas"]) if "siglas" in r else None,
+            "years": r.get("years"),
+            "family": r["family"],
+        }
+    )
 
 
 def classify(name, siglas, year):
@@ -55,7 +58,7 @@ def main():
         path = DATA / f"{e['id']}.json"
         doc = json.loads(path.read_text())
         year = int(e["date"][:4])
-        for label, p in doc["parties"].items():
+        for p in doc["parties"].values():
             fam = classify(p["name"], p["siglas"], year)
             if fam is None:
                 fam = "other:" + norm(p["siglas"], strip_spaces=True)
@@ -71,8 +74,16 @@ def main():
                 seats[fam] += l["seats"]
                 votes[fam] += l["votes"]
                 if fam.startswith("other:") and (l["votes"] >= 0.005 * base or l["seats"]):
-                    unmapped.append((e["id"], prov["name"], doc["parties"][l["id"]]["siglas"],
-                                     doc["parties"][l["id"]]["name"], l["votes"], l["seats"]))
+                    unmapped.append(
+                        (
+                            e["id"],
+                            prov["name"],
+                            doc["parties"][l["id"]]["siglas"],
+                            doc["parties"][l["id"]]["name"],
+                            l["votes"],
+                            l["seats"],
+                        )
+                    )
         path.write_text(json.dumps(doc, ensure_ascii=False, indent=1))
         top = ", ".join(f"{families[f]['name']} {n}" for f, n in seats.most_common() if n)
         print(f"{e['id']}: {top}")
@@ -82,7 +93,9 @@ def main():
     for eid, prov, sig, name, v, s in unmapped:
         k = (eid, sig, name)
         a = seen.setdefault(k, [0, 0, set()])
-        a[0] += v; a[1] += s; a[2].add(prov)
+        a[0] += v
+        a[1] += s
+        a[2].add(prov)
     print(f"\nUnmapped lists with >=0.5% in a province or a seat ({len(seen)}):")
     for (eid, sig, name), (v, s, provs) in sorted(seen.items(), key=lambda x: -x[1][0]):
         print(f"  {eid} {sig:14.14} {v:>8} votes {s} seats  {name[:55]}  [{len(provs)} prov]")

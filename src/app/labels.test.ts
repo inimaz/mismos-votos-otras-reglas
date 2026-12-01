@@ -2,7 +2,12 @@ import { describe, expect, it } from "vitest";
 import { seatLabel, type Family } from "./labels";
 
 const families: Record<string, Family> = {
-  pp: { name: "PP", color: "#1D84CE", lr: 8, era: { "1977": "AP", "1979": "CD", "1982": "AP-PDP", "1986": "CP", "1989": "PP" } },
+  pp: {
+    name: "PP",
+    color: "#1D84CE",
+    lr: 8,
+    era: { "1977": "AP", "1979": "CD", "1982": "AP-PDP", "1986": "CP", "1989": "PP" },
+  },
   psoe: { name: "PSOE", color: "#E30613", lr: 4 },
 };
 const parties = { "PARTIDO POPULAR - PP": { name: "PARTIDO POPULAR", siglas: "P.P.", family: "pp" } };

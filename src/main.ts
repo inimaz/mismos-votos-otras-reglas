@@ -3,9 +3,21 @@ import { effectiveSeats, MAX_TOTAL, MIN_TOTAL, normalizeSeats, seatsOf, withSpli
 import { hemicycleLayout, seatSlots, seatsToAnimate } from "./app/hemicycle";
 import { seatColor, seatLabel, seatLr, type Family } from "./app/labels";
 import { decodeState, encodeState, type AppState } from "./app/url";
-import { CURRENT_SYSTEM, gallagher, nationalVotes, officialSeats, runScenario, type Election, type Scenario } from "./engine/scenario";
+import {
+  CURRENT_SYSTEM,
+  gallagher,
+  nationalVotes,
+  officialSeats,
+  runScenario,
+  type Election,
+  type Scenario,
+} from "./engine/scenario";
 
-interface IndexEntry { id: string; date: string; seats: number }
+interface IndexEntry {
+  id: string;
+  date: string;
+  seats: number;
+}
 
 const BASE = import.meta.env.BASE_URL;
 const $ = <T extends Element = HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -16,23 +28,59 @@ const HEMI_PAD = 0.06;
 const HEMI_VIEWBOX = `${-1 - HEMI_PAD} ${-1 - HEMI_PAD} ${2 + 2 * HEMI_PAD} ${1 + 2 * HEMI_PAD}`;
 
 const PRESETS: { id: string; title: string; blurb: string; scenario: Omit<Scenario, "grouping"> }[] = [
-  { id: "actual", title: "Sistema actual", blurb: "D'Hondt en cada provincia, con un 3 % mínimo.",
-    scenario: { method: "dhondt", districts: "province", threshold: { pct: 3, scope: "district" } } },
-  { id: "proporcional", title: "Un voto, un voto", blurb: "Los 350 escaños se reparten con el voto de toda España, sin umbral.",
-    scenario: { method: "dhondt", districts: "province", threshold: { pct: 0, scope: "national" },
-                seats: { provincial: 0, national: 350, minimum: 2 } } },
-  { id: "proporcional5", title: "Proporcional con 5 %", blurb: "Reparto nacional, pero hace falta un 5 % para entrar.",
-    scenario: { method: "dhondt", districts: "province", threshold: { pct: 5, scope: "national" },
-                seats: { provincial: 0, national: 350, minimum: 2 } } },
-  { id: "ganador", title: "El ganador se lo lleva todo", blurb: "Quien gana una provincia se queda todos sus escaños.",
-    scenario: { method: "winner-takes-all", districts: "province", threshold: { pct: 0, scope: "district" } } },
-  { id: "mixto", title: "Mixto a la alemana", blurb: "300 escaños por provincias y 50 nacionales que compensan.",
-    scenario: { method: "dhondt", districts: "province", threshold: { pct: 3, scope: "district" },
-                seats: { provincial: 300, national: 50, minimum: 2 } } },
+  {
+    id: "actual",
+    title: "Sistema actual",
+    blurb: "D'Hondt en cada provincia, con un 3 % mínimo.",
+    scenario: { method: "dhondt", districts: "province", threshold: { pct: 3, scope: "district" } },
+  },
+  {
+    id: "proporcional",
+    title: "Un voto, un voto",
+    blurb: "Los 350 escaños se reparten con el voto de toda España, sin umbral.",
+    scenario: {
+      method: "dhondt",
+      districts: "province",
+      threshold: { pct: 0, scope: "national" },
+      seats: { provincial: 0, national: 350, minimum: 2 },
+    },
+  },
+  {
+    id: "proporcional5",
+    title: "Proporcional con 5 %",
+    blurb: "Reparto nacional, pero hace falta un 5 % para entrar.",
+    scenario: {
+      method: "dhondt",
+      districts: "province",
+      threshold: { pct: 5, scope: "national" },
+      seats: { provincial: 0, national: 350, minimum: 2 },
+    },
+  },
+  {
+    id: "ganador",
+    title: "El ganador se lo lleva todo",
+    blurb: "Quien gana una provincia se queda todos sus escaños.",
+    scenario: { method: "winner-takes-all", districts: "province", threshold: { pct: 0, scope: "district" } },
+  },
+  {
+    id: "mixto",
+    title: "Mixto a la alemana",
+    blurb: "300 escaños por provincias y 50 nacionales que compensan.",
+    scenario: {
+      method: "dhondt",
+      districts: "province",
+      threshold: { pct: 3, scope: "district" },
+      seats: { provincial: 300, national: 50, minimum: 2 },
+    },
+  },
 ];
 
-interface PopulationDoc { years: Record<string, Record<string, number>> }
-interface ApportionmentDoc { elections: Record<string, { population_year: number | null }> }
+interface PopulationDoc {
+  years: Record<string, Record<string, number>>;
+}
+interface ApportionmentDoc {
+  elections: Record<string, { population_year: number | null }>;
+}
 
 let index: IndexEntry[] = [];
 let families: Record<string, Family> = {};
@@ -49,10 +97,11 @@ const cache = new Map<string, Promise<Election>>();
 let state: AppState = decodeState(location.hash);
 let prevSeatKeys: string[] | null = null;
 
-const getJSON = <T>(path: string): Promise<T> => fetch(`${BASE}${path}`).then((r) => {
-  if (!r.ok) throw new Error(`${path}: ${r.status}`);
-  return r.json() as Promise<T>;
-});
+const getJSON = <T>(path: string): Promise<T> =>
+  fetch(`${BASE}${path}`).then((r) => {
+    if (!r.ok) throw new Error(`${path}: ${r.status}`);
+    return r.json() as Promise<T>;
+  });
 const loadElection = (id: string) => {
   if (!cache.has(id)) cache.set(id, getJSON<Election>(`congreso/${id}.json`));
   return cache.get(id)!;
@@ -65,9 +114,13 @@ function electionLabel(e: IndexEntry): string {
 }
 
 function sameScenario(a: Omit<Scenario, "grouping">, b: Scenario): boolean {
-  return a.method === b.method && a.districts === b.districts &&
-    a.threshold.pct === b.threshold.pct && a.threshold.scope === b.threshold.scope &&
-    JSON.stringify(seatsOf(a.seats)) === JSON.stringify(seatsOf(b.seats));
+  return (
+    a.method === b.method &&
+    a.districts === b.districts &&
+    a.threshold.pct === b.threshold.pct &&
+    a.threshold.scope === b.threshold.scope &&
+    JSON.stringify(seatsOf(a.seats)) === JSON.stringify(seatsOf(b.seats))
+  );
 }
 
 /**
@@ -116,7 +169,9 @@ function buildPresets() {
   for (const p of PRESETS) {
     const b = document.querySelector<HTMLButtonElement>(`.preset[data-id="${p.id}"]`);
     if (!b) throw new Error(`Preset button "${p.id}" missing from index.html`);
-    b.addEventListener("click", () => setState({ ...state, scenario: { ...p.scenario, grouping: state.scenario.grouping } }));
+    b.addEventListener("click", () =>
+      setState({ ...state, scenario: { ...p.scenario, grouping: state.scenario.grouping } }),
+    );
   }
 }
 
@@ -128,31 +183,41 @@ function bindControls() {
     const pct = Number(f.get("pct"));
     const minimum = Number(f.get("minimum") ?? seatsOf(state.scenario.seats).minimum);
     (form.elements.namedItem("pctOut") as HTMLOutputElement).textContent = `${nf.format(pct)} %`;
-    setState({
-      ...state,
-      scenario: {
-        method: f.get("method") as Scenario["method"],
-        districts: f.get("districts") as Scenario["districts"],
-        threshold: { pct, scope: f.get("scope") as Scenario["threshold"]["scope"] },
-        grouping: f.get("grouping") as Scenario["grouping"],
-        seats: normalizeSeats({ ...seatsOf(state.scenario.seats), minimum }),
+    setState(
+      {
+        ...state,
+        scenario: {
+          method: f.get("method") as Scenario["method"],
+          districts: f.get("districts") as Scenario["districts"],
+          threshold: { pct, scope: f.get("scope") as Scenario["threshold"]["scope"] },
+          grouping: f.get("grouping") as Scenario["grouping"],
+          seats: normalizeSeats({ ...seatsOf(state.scenario.seats), minimum }),
+        },
       },
-    }, animate);
+      animate,
+    );
   });
   const chamber = $<HTMLFormElement>("#chamber");
   chamber.addEventListener("submit", (e) => e.preventDefault());
   chamber.addEventListener("input", (ev) => {
     const target = ev.target as HTMLInputElement;
     const current = seatsOf(state.scenario.seats);
-    const next = target.name === "total" ? withTotal(current, Number(target.value)) : withSplit(current, Number(target.value));
+    const next =
+      target.name === "total" ? withTotal(current, Number(target.value)) : withSplit(current, Number(target.value));
     setState({ ...state, scenario: { ...state.scenario, seats: normalizeSeats(next) } }, false);
   });
   $("#share").addEventListener("click", async () => {
     const url = location.href;
     try {
-      if (navigator.share) await navigator.share({ title: document.title, text: $("#headline").textContent ?? "", url });
-      else { await navigator.clipboard.writeText(url); toast("Enlace copiado"); }
-    } catch { /* user cancelled */ }
+      if (navigator.share)
+        await navigator.share({ title: document.title, text: $("#headline").textContent ?? "", url });
+      else {
+        await navigator.clipboard.writeText(url);
+        toast("Enlace copiado");
+      }
+    } catch {
+      /* user cancelled */
+    }
   });
 }
 
@@ -179,7 +244,8 @@ function syncControls() {
   const eff = seatsOf(effectiveSeats(s.seats, hasPop));
   const total = eff.provincial + eff.national;
   const lockedProvinces = !hasPop && eff.provincial !== 0;
-  const totalInput = $<HTMLInputElement>("#total"), split = $<HTMLInputElement>("#split");
+  const totalInput = $<HTMLInputElement>("#total"),
+    split = $<HTMLInputElement>("#split");
   totalInput.min = String(lockedProvinces ? eff.provincial : MIN_TOTAL);
   totalInput.max = String(MAX_TOTAL);
   totalInput.value = String(total);
@@ -234,14 +300,21 @@ async function render(animate = false) {
   renderFairness(votes, result.national, official);
 }
 
-function renderHeadline(election: Election, rows: SeatRow[], label: (id: string) => string, totalSeats: number,
-                        nationalSeats: Record<string, number>) {
+function renderHeadline(
+  election: Election,
+  rows: SeatRow[],
+  label: (id: string) => string,
+  totalSeats: number,
+  nationalSeats: Record<string, number>,
+) {
   const nat = Object.values(nationalSeats).reduce((a, b) => a + b, 0);
   const d = new Date(election.date);
   const preset = PRESETS.find((p) => sameScenario(p.scenario, state.scenario));
   void nat;
-  $("#eyebrow").textContent = `${d.toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric" })}` +
-    ` · ${preset ? preset.title : "Reglas a medida"}` + (totalSeats !== 350 ? ` · ${totalSeats} escaños` : "");
+  $("#eyebrow").textContent =
+    `${d.toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric" })}` +
+    ` · ${preset ? preset.title : "Reglas a medida"}` +
+    (totalSeats !== 350 ? ` · ${totalSeats} escaños` : "");
   const { gainer, loser } = biggestSwings(rows);
   const h = $("#headline");
   if (!gainer && !loser) {
@@ -249,16 +322,25 @@ function renderHeadline(election: Election, rows: SeatRow[], label: (id: string)
     return;
   }
   const parts: string[] = [];
-  if (gainer) parts.push(`<mark>${label(gainer.id)}</mark> ganaría ${gainer.delta} ${gainer.delta === 1 ? "escaño" : "escaños"}`);
+  if (gainer)
+    parts.push(`<mark>${label(gainer.id)}</mark> ganaría ${gainer.delta} ${gainer.delta === 1 ? "escaño" : "escaños"}`);
   if (loser) parts.push(`<mark>${label(loser.id)}</mark> perdería ${-loser.delta}`);
   h.innerHTML = `<span>${parts.join("; ")}.</span>`;
 }
 
-function renderHemicycle(seats: Record<string, number>, nationalSeats: Record<string, number>, election: Election,
-                         label: (id: string) => string, color: (id: string) => string, quota: number,
-                         animate: boolean) {
+function renderHemicycle(
+  seats: Record<string, number>,
+  nationalSeats: Record<string, number>,
+  election: Election,
+  label: (id: string) => string,
+  color: (id: string) => string,
+  quota: number,
+  animate: boolean,
+) {
   const svg = $<SVGSVGElement>("#hemicycle");
-  const lr = Object.fromEntries(Object.keys(seats).map((id) => [id, seatLr(id, state.scenario.grouping, families, election.parties)]));
+  const lr = Object.fromEntries(
+    Object.keys(seats).map((id) => [id, seatLr(id, state.scenario.grouping, families, election.parties)]),
+  );
   const slots = seatSlots(seats, nationalSeats, lr);
   const order = slots.map((s) => s.id);
   const layout = hemicycleLayout(order.length);
@@ -344,26 +426,41 @@ function renderHemicycle(seats: Record<string, number>, nationalSeats: Record<st
   }
 }
 
-function renderTable(rows: SeatRow[], votes: Record<string, number>, nationalSeats: Record<string, number>,
-                     label: (id: string) => string, color: (id: string) => string) {
+function renderTable(
+  rows: SeatRow[],
+  votes: Record<string, number>,
+  nationalSeats: Record<string, number>,
+  label: (id: string) => string,
+  color: (id: string) => string,
+) {
   const tbody = $("#seat-table tbody");
   const max = Math.max(1, ...rows.map((r) => Math.max(r.seats, r.official)));
   const totalVotes = Object.values(votes).reduce((a, b) => a + b, 0);
-  tbody.innerHTML = rows.filter((r) => r.seats || r.official).map((r) => {
-    const pct = totalVotes ? (100 * (votes[r.id] ?? 0)) / totalVotes : 0;
-    const delta = r.delta === 0 ? `<span class="delta zero">=</span>`
-      : `<span class="delta ${r.delta > 0 ? "up" : "down"}">${r.delta > 0 ? "▲ +" : "▼ −"}${Math.abs(r.delta)}</span>`;
-    return `<tr>
+  tbody.innerHTML = rows
+    .filter((r) => r.seats || r.official)
+    .map((r) => {
+      const pct = totalVotes ? (100 * (votes[r.id] ?? 0)) / totalVotes : 0;
+      const delta =
+        r.delta === 0
+          ? `<span class="delta zero">=</span>`
+          : `<span class="delta ${r.delta > 0 ? "up" : "down"}">${r.delta > 0 ? "▲ +" : "▼ −"}${Math.abs(r.delta)}</span>`;
+      return `<tr>
       <th scope="row"><span class="swatch" style="background:${color(r.id)}"></span>${label(r.id)}<span class="vote-pct">${nf1.format(pct)} % votos</span></th>
       <td class="num"><span class="bar" style="--w:${(100 * r.seats) / max}%;--c:${color(r.id)}"></span><b>${r.seats}</b>${nationalSeats[r.id] ? `<span class="nat-count">${nationalSeats[r.id]} nac.</span>` : ""}</td>
       <td class="num muted">${r.official}</td>
       <td class="num">${delta}</td>
     </tr>`;
-  }).join("");
+    })
+    .join("");
 }
 
-function renderCoalitions(seats: Record<string, number>, quota: number, label: (id: string) => string,
-                          color: (id: string) => string, lrOf: (id: string) => number) {
+function renderCoalitions(
+  seats: Record<string, number>,
+  quota: number,
+  label: (id: string) => string,
+  color: (id: string) => string,
+  lrOf: (id: string) => number,
+) {
   const lr = Object.fromEntries(Object.keys(seats).map((id) => [id, lrOf(id)]));
   const all = minimalRangeCoalitions(seats, quota, lr);
   const list = $("#coalitions");
@@ -373,11 +470,15 @@ function renderCoalitions(seats: Record<string, number>, quota: number, label: (
     list.innerHTML = "";
     return;
   }
-  note.textContent = all[0]!.members.length === 1
-    ? `${label(all[0]!.members[0]!)} tendría mayoría absoluta (${quota}).`
-    : `Nadie llega solo a ${quota}. Mayorías en las que todos los socios hacen falta, de las más cercanas en el eje izquierda–derecha a las más lejanas:`;
+  note.textContent =
+    all[0]!.members.length === 1
+      ? `${label(all[0]!.members[0]!)} tendría mayoría absoluta (${quota}).`
+      : `Nadie llega solo a ${quota}. Mayorías en las que todos los socios hacen falta, de las más cercanas en el eje izquierda–derecha a las más lejanas:`;
   const total = Object.values(seats).reduce((a, b) => a + b, 0);
-  list.innerHTML = all.slice(0, 6).map((c) => `<li class="coalition">
+  list.innerHTML = all
+    .slice(0, 6)
+    .map(
+      (c) => `<li class="coalition">
       <div class="coal-bar" aria-hidden="true">
         ${c.members.map((m) => `<span style="flex:${seats[m]};background:${color(m)}"></span>`).join("")}
         <span class="coal-rest" style="flex:${total - c.seats}"></span>
@@ -385,10 +486,16 @@ function renderCoalitions(seats: Record<string, number>, quota: number, label: (
       </div>
       <span class="coal-names">${c.members.map(label).join(" + ")}</span>
       <span class="coal-seats">${c.seats}</span>
-    </li>`).join("");
+    </li>`,
+    )
+    .join("");
 }
 
-function renderFairness(votes: Record<string, number>, seats: Record<string, number>, official: Record<string, number>) {
+function renderFairness(
+  votes: Record<string, number>,
+  seats: Record<string, number>,
+  official: Record<string, number>,
+) {
   const scenario = gallagher(votes, seats);
   const real = gallagher(votes, official);
   $("#fair").innerHTML = `
@@ -416,7 +523,10 @@ async function boot() {
   dataReady = true;
   if (!index.some((e) => e.id === state.election)) state = { ...state, election: index[index.length - 1]!.id };
   buildChips();
-  window.addEventListener("hashchange", () => { state = decodeState(location.hash); scheduleRender(true); });
+  window.addEventListener("hashchange", () => {
+    state = decodeState(location.hash);
+    scheduleRender(true);
+  });
   history.replaceState(null, "", `#${encodeState(state)}`);
   await render(false);
   $(".chip[aria-checked=true]")?.scrollIntoView({ inline: "center", block: "nearest" });

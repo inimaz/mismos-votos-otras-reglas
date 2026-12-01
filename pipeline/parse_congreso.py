@@ -6,6 +6,7 @@
 
 Usage: uv run pipeline/parse_congreso.py [xlsx] [outdir]
 """
+
 import datetime
 import json
 import re
@@ -66,11 +67,13 @@ def main():
             prov_cols.append((i, int(m.group(1)), m.group(2)))
     total_col = header.index("Total Escaños Nacional")
 
-    elections = defaultdict(lambda: {
-        "totals": defaultdict(dict),            # prov code -> key -> value
-        "lists": {},                            # label -> {name, siglas, votes:{}, cera:{}, seats:{}}
-        "national_seats": {},
-    })
+    elections = defaultdict(
+        lambda: {
+            "totals": defaultdict(dict),  # prov code -> key -> value
+            "lists": {},  # label -> {name, siglas, votes:{}, cera:{}, seats:{}}
+            "national_seats": {},
+        }
+    )
     for r in rows:
         if not isinstance(r[0], datetime.datetime):
             continue
@@ -109,17 +112,32 @@ def main():
                 if v or s:
                     lists.append({"id": label, "votes": v, "cera": l["cera"].get(code, 0), "seats": s})
             lists.sort(key=lambda x: -x["votes"])
-            provinces.append({
-                "code": code, "name": pname,
-                "seats": sum(x["seats"] for x in lists),
-                **t, "lists": lists,
-            })
-        parties = {label: {"name": l["name"], "siglas": l["siglas"],
-                           "national_seats_official": e["national_seats"].get(label, 0)} for label, l in e["lists"].items()
-                   if any(l["votes"].values()) or any(l["seats"].values())}
-        doc = {"id": eid, "date": d.isoformat(), "chamber": "congreso",
-               "source": "Ministerio del Interior, datos.gob.es E00003801 (CC BY 4.0)",
-               "parties": parties, "provinces": provinces}
+            provinces.append(
+                {
+                    "code": code,
+                    "name": pname,
+                    "seats": sum(x["seats"] for x in lists),
+                    **t,
+                    "lists": lists,
+                }
+            )
+        parties = {
+            label: {
+                "name": l["name"],
+                "siglas": l["siglas"],
+                "national_seats_official": e["national_seats"].get(label, 0),
+            }
+            for label, l in e["lists"].items()
+            if any(l["votes"].values()) or any(l["seats"].values())
+        }
+        doc = {
+            "id": eid,
+            "date": d.isoformat(),
+            "chamber": "congreso",
+            "source": "Ministerio del Interior, datos.gob.es E00003801 (CC BY 4.0)",
+            "parties": parties,
+            "provinces": provinces,
+        }
         (OUT / f"{eid}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1))
         index.append({"id": eid, "date": d.isoformat(), "seats": sum(p["seats"] for p in provinces)})
     (OUT / "index.json").write_text(json.dumps(index, indent=1))

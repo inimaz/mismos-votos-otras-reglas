@@ -2,7 +2,10 @@
 import type { Method } from "../engine/methods";
 import { CURRENT_SYSTEM, type Scenario } from "../engine/scenario";
 
-export interface AppState { election: string; scenario: Scenario }
+export interface AppState {
+  election: string;
+  scenario: Scenario;
+}
 
 export const DEFAULT_STATE: AppState = {
   election: "2023",
@@ -15,11 +18,19 @@ const oneOf = <T extends string>(v: string | null, allowed: readonly T[], fallba
 
 export function encodeState(s: AppState): string {
   const p = new URLSearchParams({
-    e: s.election, m: s.scenario.method, d: s.scenario.districts,
-    t: String(s.scenario.threshold.pct), ts: s.scenario.threshold.scope, g: s.scenario.grouping,
+    e: s.election,
+    m: s.scenario.method,
+    d: s.scenario.districts,
+    t: String(s.scenario.threshold.pct),
+    ts: s.scenario.threshold.scope,
+    g: s.scenario.grouping,
   });
   const seats = s.scenario.seats;
-  if (seats) { p.set("p", String(seats.provincial)); p.set("c", String(seats.national)); p.set("min", String(seats.minimum)); }
+  if (seats) {
+    p.set("p", String(seats.provincial));
+    p.set("c", String(seats.national));
+    p.set("min", String(seats.minimum));
+  }
   return p.toString();
 }
 
@@ -32,9 +43,16 @@ export function decodeState(hash: string): AppState {
     const v = Number(p.get(k));
     return p.has(k) && Number.isInteger(v) && v >= lo && v <= hi ? v : undefined;
   };
-  const provincial = int("p", 0, 400), national = int("c", 0, 400), minimum = int("min", 0, 4);
-  const validSplit = provincial !== undefined && national !== undefined && minimum !== undefined &&
-    provincial !== 1 && provincial + national >= 300 && provincial + national <= 400;
+  const provincial = int("p", 0, 400),
+    national = int("c", 0, 400),
+    minimum = int("min", 0, 4);
+  const validSplit =
+    provincial !== undefined &&
+    national !== undefined &&
+    minimum !== undefined &&
+    provincial !== 1 &&
+    provincial + national >= 300 &&
+    provincial + national <= 400;
   const extra = validSplit ? { seats: { provincial, national, minimum } } : {};
   return {
     election: election && /^\d{4}(-\d{2})?$/.test(election) ? election : DEFAULT_STATE.election,

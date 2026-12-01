@@ -1,144 +1,224 @@
 <!doctype html>
 <html lang="es">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>¿Y si…? Mismos votos, otras reglas</title>
-  <meta name="description" content="Cambia las reglas electorales y mira cómo habría quedado el Congreso en cada elección desde 1977." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=optional" rel="stylesheet" />
-  <link rel="stylesheet" href="/src/style.css" />
-</head>
-<body>
-  <header class="top">
-    <h1 class="brand">¿Y si<span class="brand-dots">…</span>?</h1>
-    <p class="tagline">Mismos votos, otras reglas.</p>
-    <a class="gh" href="https://github.com/inimaz/mismos-votos-otras-reglas" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
-  </header>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>¿Y si…? Mismos votos, otras reglas</title>
+    <meta
+      name="description"
+      content="Cambia las reglas electorales y mira cómo habría quedado el Congreso en cada elección desde 1977."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=optional"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <h1 class="brand">¿Y si<span class="brand-dots">…</span>?</h1>
+      <p class="tagline">Mismos votos, otras reglas.</p>
+      <a
+        class="gh"
+        href="https://github.com/inimaz/mismos-votos-otras-reglas"
+        target="_blank"
+        rel="noopener"
+        aria-label="GitHub"
+        title="GitHub"
+        ><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" fill="currentColor">
+          <path
+            d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"
+          /></svg
+      ></a>
+    </header>
 
-  <nav class="elections" aria-label="Elección">
-    <div class="chips" id="elections" role="radiogroup"></div>
-  </nav>
+    <nav class="elections" aria-label="Elección">
+      <div class="chips" id="elections" role="radiogroup"></div>
+    </nav>
 
-  <main class="stage">
-    <section class="hero" aria-labelledby="headline">
-      <p class="eyebrow" id="eyebrow"></p>
-      <h2 class="headline" id="headline"><span>&nbsp;</span></h2>
-      <figure class="hemicycle-wrap">
-        <svg id="hemicycle" class="hemicycle" role="img" aria-labelledby="hemi-desc"></svg>
-        <figcaption id="hemi-desc" class="hemi-centre"></figcaption>
-        <div class="tooltip" id="tooltip" role="status" hidden></div>
-      </figure>
-      <div class="legend" id="legend"></div>
-    </section>
+    <main class="stage">
+      <section class="hero" aria-labelledby="headline">
+        <p class="eyebrow" id="eyebrow"></p>
+        <h2 class="headline" id="headline"><span>&nbsp;</span></h2>
+        <figure class="hemicycle-wrap">
+          <svg id="hemicycle" class="hemicycle" role="img" aria-labelledby="hemi-desc"></svg>
+          <figcaption id="hemi-desc" class="hemi-centre"></figcaption>
+          <div class="tooltip" id="tooltip" role="status" hidden></div>
+        </figure>
+        <div class="legend" id="legend"></div>
+      </section>
 
-    <section class="rules" aria-labelledby="rules-title">
-      <h2 class="section-title" id="rules-title">Elige las reglas</h2>
-      <!-- Static so the layout is complete before any script runs; main.ts wires them up (ids must match PRESETS) -->
-      <div class="presets" id="presets" role="radiogroup" aria-label="Sistemas electorales">
-        <button type="button" class="preset" role="radio" aria-checked="false" data-id="actual"><span class="preset-title">Sistema actual</span><span class="preset-blurb">D'Hondt en cada provincia, con un 3 % mínimo.</span></button>
-        <button type="button" class="preset" role="radio" aria-checked="false" data-id="proporcional"><span class="preset-title">Un voto, un voto</span><span class="preset-blurb">Los 350 escaños se reparten con el voto de toda España, sin umbral.</span></button>
-        <button type="button" class="preset" role="radio" aria-checked="false" data-id="proporcional5"><span class="preset-title">Proporcional con 5 %</span><span class="preset-blurb">Reparto nacional, pero hace falta un 5 % para entrar.</span></button>
-        <button type="button" class="preset" role="radio" aria-checked="false" data-id="ganador"><span class="preset-title">El ganador se lo lleva todo</span><span class="preset-blurb">Quien gana una provincia se queda todos sus escaños.</span></button>
-        <button type="button" class="preset" role="radio" aria-checked="false" data-id="mixto"><span class="preset-title">Mixto a la alemana</span><span class="preset-blurb">300 escaños por provincias y 50 nacionales que compensan.</span></button>
-      </div>
-
-      <form class="chamber" id="chamber" aria-labelledby="chamber-title">
-        <div class="chamber-head">
-          <label class="chamber-title" id="chamber-title" for="total">Diputados en total</label>
-          <output class="chamber-total" name="totalOut" for="total">350</output>
+      <section class="rules" aria-labelledby="rules-title">
+        <h2 class="section-title" id="rules-title">Elige las reglas</h2>
+        <!-- Static so the layout is complete before any script runs; main.ts wires them up (ids must match PRESETS) -->
+        <div class="presets" id="presets" role="radiogroup" aria-label="Sistemas electorales">
+          <button type="button" class="preset" role="radio" aria-checked="false" data-id="actual">
+            <span class="preset-title">Sistema actual</span
+            ><span class="preset-blurb">D'Hondt en cada provincia, con un 3 % mínimo.</span>
+          </button>
+          <button type="button" class="preset" role="radio" aria-checked="false" data-id="proporcional">
+            <span class="preset-title">Un voto, un voto</span
+            ><span class="preset-blurb">Los 350 escaños se reparten con el voto de toda España, sin umbral.</span>
+          </button>
+          <button type="button" class="preset" role="radio" aria-checked="false" data-id="proporcional5">
+            <span class="preset-title">Proporcional con 5 %</span
+            ><span class="preset-blurb">Reparto nacional, pero hace falta un 5 % para entrar.</span>
+          </button>
+          <button type="button" class="preset" role="radio" aria-checked="false" data-id="ganador">
+            <span class="preset-title">El ganador se lo lleva todo</span
+            ><span class="preset-blurb">Quien gana una provincia se queda todos sus escaños.</span>
+          </button>
+          <button type="button" class="preset" role="radio" aria-checked="false" data-id="mixto">
+            <span class="preset-title">Mixto a la alemana</span
+            ><span class="preset-blurb">300 escaños por provincias y 50 nacionales que compensan.</span>
+          </button>
         </div>
-        <input type="range" id="total" name="total" min="300" max="400" step="1" value="350" aria-describedby="total-hint" />
-        <p class="hint" id="total-hint">La Constitución permite entre 300 y 400.</p>
 
-        <p class="chamber-title chamber-q">¿De dónde salen?</p>
-        <div class="split-wrap">
-          <input type="range" class="split" id="split" name="split" min="0" max="350" step="1" value="350" aria-label="Escaños elegidos en las provincias" />
-          <div class="split-labels">
-            <span><i class="sw sw-prov"></i>Provincias · <b id="provOut">350</b></span>
-            <span>Nacionales · <b id="natOut">0</b><i class="sw sw-nat"></i></span>
+        <form class="chamber" id="chamber" aria-labelledby="chamber-title">
+          <div class="chamber-head">
+            <label class="chamber-title" id="chamber-title" for="total">Diputados en total</label>
+            <output class="chamber-total" name="totalOut" for="total">350</output>
           </div>
-          <div class="split-ends" aria-hidden="true"><span>← Todo por provincias (hoy)</span><span>Todo nacional →</span></div>
-        </div>
-        <p class="hint">Los escaños nacionales se reparten para que el total de cada partido se parezca a su voto en toda España.</p>
-        <p class="hint" id="house-note" hidden>Antes de 1996 no hay cifras oficiales de población en abierto que reproduzcan el reparto real: las provincias mantienen sus 350 escaños y los nacionales se suman encima.</p>
-      </form>
-      <details class="tweak" id="tweak">
-        <summary>Ajustar a mano</summary>
-        <form class="controls" id="controls">
-          <label>Reparto
-            <select name="method">
-              <option value="dhondt">D'Hondt</option>
-              <option value="sainte-lague">Sainte-Laguë</option>
-              <option value="hare">Resto mayor (Hare)</option>
-              <option value="droop">Resto mayor (Droop)</option>
-              <option value="winner-takes-all">El ganador se lo lleva todo</option>
-            </select>
-          </label>
-          <label>Circunscripción
-            <select name="districts">
-              <option value="province">Cada provincia</option>
-              <option value="national">Toda España</option>
-            </select>
-          </label>
-          <label>Umbral mínimo: <output name="pctOut">3 %</output>
-            <input type="range" name="pct" min="0" max="15" step="0.5" />
-          </label>
-          <label>Umbral calculado sobre
-            <select name="scope">
-              <option value="district">Cada circunscripción</option>
-              <option value="national">Toda España</option>
-            </select>
-          </label>
-          <label>Mínimo de escaños por provincia
-            <select name="minimum">
-              <option value="0">0 (solo población)</option>
-              <option value="1">1</option>
-              <option value="2">2 (actual)</option>
-              <option value="3">3</option>
-              <option value="4">4</option>
-            </select>
-          </label>
-          <label>Partidos
-            <select name="grouping">
-              <option value="family">Agrupados (PSOE + PSC…)</option>
-              <option value="as-ran">Tal como se presentaron</option>
-            </select>
-          </label>
+          <input
+            type="range"
+            id="total"
+            name="total"
+            min="300"
+            max="400"
+            step="1"
+            value="350"
+            aria-describedby="total-hint"
+          />
+          <p class="hint" id="total-hint">La Constitución permite entre 300 y 400.</p>
+
+          <p class="chamber-title chamber-q">¿De dónde salen?</p>
+          <div class="split-wrap">
+            <input
+              type="range"
+              class="split"
+              id="split"
+              name="split"
+              min="0"
+              max="350"
+              step="1"
+              value="350"
+              aria-label="Escaños elegidos en las provincias"
+            />
+            <div class="split-labels">
+              <span><i class="sw sw-prov"></i>Provincias · <b id="provOut">350</b></span>
+              <span>Nacionales · <b id="natOut">0</b><i class="sw sw-nat"></i></span>
+            </div>
+            <div class="split-ends" aria-hidden="true">
+              <span>← Todo por provincias (hoy)</span><span>Todo nacional →</span>
+            </div>
+          </div>
+          <p class="hint">
+            Los escaños nacionales se reparten para que el total de cada partido se parezca a su voto en toda España.
+          </p>
+          <p class="hint" id="house-note" hidden>
+            Antes de 1996 no hay cifras oficiales de población en abierto que reproduzcan el reparto real: las
+            provincias mantienen sus 350 escaños y los nacionales se suman encima.
+          </p>
         </form>
-      </details>
-      <button class="share" id="share" type="button">Compartir este escenario</button>
-      <p class="toast" id="toast" role="status" aria-live="polite"></p>
-    </section>
+        <details class="tweak" id="tweak">
+          <summary>Ajustar a mano</summary>
+          <form class="controls" id="controls">
+            <label
+              >Reparto
+              <select name="method">
+                <option value="dhondt">D'Hondt</option>
+                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="hare">Resto mayor (Hare)</option>
+                <option value="droop">Resto mayor (Droop)</option>
+                <option value="winner-takes-all">El ganador se lo lleva todo</option>
+              </select>
+            </label>
+            <label
+              >Circunscripción
+              <select name="districts">
+                <option value="province">Cada provincia</option>
+                <option value="national">Toda España</option>
+              </select>
+            </label>
+            <label
+              >Umbral mínimo: <output name="pctOut">3 %</output>
+              <input type="range" name="pct" min="0" max="15" step="0.5" />
+            </label>
+            <label
+              >Umbral calculado sobre
+              <select name="scope">
+                <option value="district">Cada circunscripción</option>
+                <option value="national">Toda España</option>
+              </select>
+            </label>
+            <label
+              >Mínimo de escaños por provincia
+              <select name="minimum">
+                <option value="0">0 (solo población)</option>
+                <option value="1">1</option>
+                <option value="2">2 (actual)</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+              </select>
+            </label>
+            <label
+              >Partidos
+              <select name="grouping">
+                <option value="family">Agrupados (PSOE + PSC…)</option>
+                <option value="as-ran">Tal como se presentaron</option>
+              </select>
+            </label>
+          </form>
+        </details>
+        <button class="share" id="share" type="button">Compartir este escenario</button>
+        <p class="toast" id="toast" role="status" aria-live="polite"></p>
+      </section>
 
-    <section class="results" aria-labelledby="results-title">
-      <h2 class="section-title" id="results-title">Escaños</h2>
-      <table class="seat-table" id="seat-table">
-        <thead><tr><th scope="col">Partido</th><th scope="col">Escenario</th><th scope="col">Real</th><th scope="col">Cambio</th></tr></thead>
-        <tbody></tbody>
-      </table>
-    </section>
+      <section class="results" aria-labelledby="results-title">
+        <h2 class="section-title" id="results-title">Escaños</h2>
+        <table class="seat-table" id="seat-table">
+          <thead>
+            <tr>
+              <th scope="col">Partido</th>
+              <th scope="col">Escenario</th>
+              <th scope="col">Real</th>
+              <th scope="col">Cambio</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
 
-    <section class="govern" aria-labelledby="govern-title">
-      <h2 class="section-title" id="govern-title">¿Quién podría gobernar?</h2>
-      <p class="note" id="govern-note"></p>
-      <ol class="coalitions" id="coalitions"></ol>
-    </section>
+      <section class="govern" aria-labelledby="govern-title">
+        <h2 class="section-title" id="govern-title">¿Quién podría gobernar?</h2>
+        <p class="note" id="govern-note"></p>
+        <ol class="coalitions" id="coalitions"></ol>
+      </section>
 
-    <section class="fair" aria-labelledby="fair-title">
-      <h2 class="section-title" id="fair-title">¿Cuánto se parecen escaños y votos?</h2>
-      <div class="fair-grid" id="fair"></div>
-      <p class="note"><a href="https://es.wikipedia.org/wiki/%C3%8Dndice_de_Gallagher" target="_blank" rel="noopener">Índice de Gallagher</a>: 0 sería un Congreso idéntico al reparto de votos. Cuanto más alto, más se aleja.</p>
-    </section>
-  </main>
+      <section class="fair" aria-labelledby="fair-title">
+        <h2 class="section-title" id="fair-title">¿Cuánto se parecen escaños y votos?</h2>
+        <div class="fair-grid" id="fair"></div>
+        <p class="note">
+          <a href="https://es.wikipedia.org/wiki/%C3%8Dndice_de_Gallagher" target="_blank" rel="noopener"
+            >Índice de Gallagher</a
+          >: 0 sería un Congreso idéntico al reparto de votos. Cuanto más alto, más se aleja.
+        </p>
+      </section>
+    </main>
 
-  <footer class="foot">
-    Datos: <a href="https://datos.gob.es/es/catalogo/e00003801-resultados-electorales">Ministerio del Interior, Resultados Electorales</a>
-    (<a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, actualizados el 1 de enero de 2024), datos modificados.
-    Elecciones generales 1977–2023. Los escenarios son simulaciones, no resultados oficiales. La agrupación de partidos y sus posiciones
-    izquierda–derecha son elaboración propia. Población: elaboración propia con datos extraídos del sitio web del INE: <a href="https://www.ine.es">www.ine.es</a> (cifras oficiales del Padrón, 1996–2022). Proyecto independiente, sin relación con el Ministerio del Interior ni con el INE.
-  </footer>
-  <script type="module" src="/src/main.ts"></script>
-</body>
+    <footer class="foot">
+      Datos:
+      <a href="https://datos.gob.es/es/catalogo/e00003801-resultados-electorales"
+        >Ministerio del Interior, Resultados Electorales</a
+      >
+      (<a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, actualizados el 1 de enero de 2024),
+      datos modificados. Elecciones generales 1977–2023. Los escenarios son simulaciones, no resultados oficiales. La
+      agrupación de partidos y sus posiciones izquierda–derecha son elaboración propia. Población: elaboración propia
+      con datos extraídos del sitio web del INE: <a href="https://www.ine.es">www.ine.es</a> (cifras oficiales del
+      Padrón, 1996–2022). Proyecto independiente, sin relación con el Ministerio del Interior ni con el INE.
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
 </html>

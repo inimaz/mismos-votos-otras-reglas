@@ -2,13 +2,20 @@
 
 Needs the built data: run parse_congreso.py and apply_parties.py first.
 """
+
 import json
 from pathlib import Path
 
 import pytest
-
-from checks import (load_deputies, match_deputies, national_column_mismatches, seat_mismatches,
-                    family_seats, deputies_by_province, our_seats_by_province)
+from checks import (
+    deputies_by_province,
+    family_seats,
+    load_deputies,
+    match_deputies,
+    national_column_mismatches,
+    our_seats_by_province,
+    seat_mismatches,
+)
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data/congreso"
@@ -33,8 +40,24 @@ def deputies():
 
 
 def test_all_16_elections_present():
-    assert IDS == ["1977", "1979", "1982", "1986", "1989", "1993", "1996", "2000", "2004", "2008",
-                   "2011", "2015", "2016", "2019-04", "2019-11", "2023"]
+    assert IDS == [
+        "1977",
+        "1979",
+        "1982",
+        "1986",
+        "1989",
+        "1993",
+        "1996",
+        "2000",
+        "2004",
+        "2008",
+        "2011",
+        "2015",
+        "2016",
+        "2019-04",
+        "2019-11",
+        "2023",
+    ]
 
 
 @pytest.mark.parametrize("eid", IDS)

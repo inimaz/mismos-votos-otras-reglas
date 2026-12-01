@@ -17,10 +17,28 @@ const TINY: Election = {
     X: { name: "X", siglas: "X", family: "other:X" },
   },
   provinces: [
-    { code: 1, name: "P1", seats: 3, valid: 100, lists: [
-      { id: "PSOE", votes: 50, seats: 2 }, { id: "PP", votes: 40, seats: 1 }, { id: "X", votes: 10, seats: 0 }] },
-    { code: 2, name: "P2", seats: 2, valid: 100, lists: [
-      { id: "PSC", votes: 45, seats: 1 }, { id: "PP", votes: 35, seats: 1 }, { id: "X", votes: 20, seats: 0 }] },
+    {
+      code: 1,
+      name: "P1",
+      seats: 3,
+      valid: 100,
+      lists: [
+        { id: "PSOE", votes: 50, seats: 2 },
+        { id: "PP", votes: 40, seats: 1 },
+        { id: "X", votes: 10, seats: 0 },
+      ],
+    },
+    {
+      code: 2,
+      name: "P2",
+      seats: 2,
+      valid: 100,
+      lists: [
+        { id: "PSC", votes: 45, seats: 1 },
+        { id: "PP", votes: 35, seats: 1 },
+        { id: "X", votes: 20, seats: 0 },
+      ],
+    },
   ],
 };
 
@@ -28,7 +46,10 @@ describe("runScenario", () => {
   it("current system: D'Hondt per province with a 3% threshold", () => {
     // P1: 50,40,25 → PSOE 2 PP 1 · P2: 45,35 → PSC 1 PP 1
     const r = runScenario(TINY, CURRENT_SYSTEM);
-    expect(r.districts.map((d) => d.seats)).toEqual([{ PSOE: 2, PP: 1 }, { PSC: 1, PP: 1 }]);
+    expect(r.districts.map((d) => d.seats)).toEqual([
+      { PSOE: 2, PP: 1 },
+      { PSC: 1, PP: 1 },
+    ]);
     expect(r.national).toEqual({ PSOE: 2, PP: 2, PSC: 1 });
     expect(r.totalSeats).toBe(5);
   });
@@ -63,9 +84,16 @@ describe("runScenario", () => {
   });
 
   it("national threshold uses national valid votes (X has 30/200 = 15%)", () => {
-    const hare = { ...CURRENT_SYSTEM, method: "hare" as const, districts: "national" as const, grouping: "family" as const };
+    const hare = {
+      ...CURRENT_SYSTEM,
+      method: "hare" as const,
+      districts: "national" as const,
+      grouping: "family" as const,
+    };
     expect(runScenario(TINY, { ...hare, threshold: { pct: 15, scope: "national" } }).national["other:X"]).toBe(1);
-    expect(runScenario(TINY, { ...hare, threshold: { pct: 16, scope: "national" } }).national["other:X"]).toBeUndefined();
+    expect(
+      runScenario(TINY, { ...hare, threshold: { pct: 16, scope: "national" } }).national["other:X"],
+    ).toBeUndefined();
   });
 
   it("officialSeats returns the real result in the same shape", () => {
@@ -100,21 +128,35 @@ describe("regression against official data", () => {
   const dir = new URL("../../data/congreso/", import.meta.url);
   const index: { id: string }[] = JSON.parse(readFileSync(new URL("index.json", dir), "utf8"));
   const known: Record<string, string> = JSON.parse(
-    readFileSync(new URL("../../pipeline/known_anomalies.json", import.meta.url), "utf8"));
+    readFileSync(new URL("../../pipeline/known_anomalies.json", import.meta.url), "utf8"),
+  );
 
   it.each(index.map((e) => e.id))("%s: 350 province + 50 national seats = 400; all-national 350 = 350", (id) => {
     const election: Election = JSON.parse(readFileSync(new URL(`${id}.json`, dir), "utf8"));
     for (const grouping of ["as-ran", "family"] as const) {
-      expect(runScenario(election, { ...CURRENT_SYSTEM, grouping, seats: { provincial: 350, national: 50, minimum: 2 } }).totalSeats).toBe(400);
-      expect(runScenario(election, { ...CURRENT_SYSTEM, grouping, threshold: { pct: 0, scope: "national" },
-                                     seats: { provincial: 0, national: 350, minimum: 2 } }).totalSeats).toBe(350);
+      expect(
+        runScenario(election, { ...CURRENT_SYSTEM, grouping, seats: { provincial: 350, national: 50, minimum: 2 } })
+          .totalSeats,
+      ).toBe(400);
+      expect(
+        runScenario(election, {
+          ...CURRENT_SYSTEM,
+          grouping,
+          threshold: { pct: 0, scope: "national" },
+          seats: { provincial: 0, national: 350, minimum: 2 },
+        }).totalSeats,
+      ).toBe(350);
     }
   });
 
   it("2023: 300 province + 50 national seats keeps 350 deputies (re-apportioned with INE population)", () => {
     const election: Election = JSON.parse(readFileSync(new URL("2023.json", dir), "utf8"));
     const pop = JSON.parse(readFileSync(new URL("../population.json", dir), "utf8")).years["2022"];
-    const r = runScenario(election, { ...CURRENT_SYSTEM, grouping: "family", seats: { provincial: 300, national: 50, minimum: 2 } }, pop);
+    const r = runScenario(
+      election,
+      { ...CURRENT_SYSTEM, grouping: "family", seats: { provincial: 300, national: 50, minimum: 2 } },
+      pop,
+    );
     expect(r.totalSeats).toBe(350);
     expect(r.districts.filter((d) => d.code !== "compensation").reduce((a, d) => a + d.seatsAvailable, 0)).toBe(300);
   });
@@ -176,7 +218,12 @@ describe("seats: split between province seats and national (compensatory) seats"
 
   it("an overhang party keeps its district seats; the top-ups go to the others", () => {
     // winner-takes-all: psoe 5. Share of 8 would be 4 → overhang. 3 left among pp/X: 75 pp, 30 X, 25 pp
-    const r = runScenario(TINY, { ...CURRENT_SYSTEM, method: "winner-takes-all", grouping: "family", seats: split(5, 3) });
+    const r = runScenario(TINY, {
+      ...CURRENT_SYSTEM,
+      method: "winner-takes-all",
+      grouping: "family",
+      seats: split(5, 3),
+    });
     expect(r.national).toEqual({ psoe: 5, pp: 2, "other:X": 1 });
     expect(r.totalSeats).toBe(8);
   });
@@ -185,21 +232,52 @@ describe("seats: split between province seats and national (compensatory) seats"
     // P1 (3): A 60, B 40 → A 2, B 1 · P2 (1): R 15, A 5 → R 1. National A 65, B 40, R 15 (12.5%).
     // 15%: R keeps 1 seat, no top-ups. Pool 4 + 2 − 1 = 5 by SL: 65 A, 40 B, 21.7 A, 13.3 B, 13 A → A 3, B 2
     const REGIONAL: Election = {
-      id: "regional", date: "2000-01-01",
-      parties: { A: { name: "A", siglas: "A", family: "a" }, B: { name: "B", siglas: "B", family: "b" },
-                 R: { name: "R", siglas: "R", family: "r" } },
+      id: "regional",
+      date: "2000-01-01",
+      parties: {
+        A: { name: "A", siglas: "A", family: "a" },
+        B: { name: "B", siglas: "B", family: "b" },
+        R: { name: "R", siglas: "R", family: "r" },
+      },
       provinces: [
-        { code: 1, name: "P1", seats: 3, valid: 100, lists: [{ id: "A", votes: 60, seats: 2 }, { id: "B", votes: 40, seats: 1 }] },
-        { code: 2, name: "P2", seats: 1, valid: 20, lists: [{ id: "R", votes: 15, seats: 1 }, { id: "A", votes: 5, seats: 0 }] },
+        {
+          code: 1,
+          name: "P1",
+          seats: 3,
+          valid: 100,
+          lists: [
+            { id: "A", votes: 60, seats: 2 },
+            { id: "B", votes: 40, seats: 1 },
+          ],
+        },
+        {
+          code: 2,
+          name: "P2",
+          seats: 1,
+          valid: 20,
+          lists: [
+            { id: "R", votes: 15, seats: 1 },
+            { id: "A", votes: 5, seats: 0 },
+          ],
+        },
       ],
     };
-    const r = runScenario(REGIONAL, { ...CURRENT_SYSTEM, threshold: { pct: 15, scope: "district" }, seats: split(4, 2) });
+    const r = runScenario(REGIONAL, {
+      ...CURRENT_SYSTEM,
+      threshold: { pct: 15, scope: "district" },
+      seats: split(4, 2),
+    });
     expect(r.national).toEqual({ A: 3, B: 2, R: 1 });
     expect(r.totalSeats).toBe(6);
   });
 
   it("the national threshold for top-ups is the scenario's threshold %", () => {
-    const r = runScenario(TINY, { ...CURRENT_SYSTEM, grouping: "family", threshold: { pct: 16, scope: "district" }, seats: split(5, 3) });
+    const r = runScenario(TINY, {
+      ...CURRENT_SYSTEM,
+      grouping: "family",
+      threshold: { pct: 16, scope: "district" },
+      seats: split(5, 3),
+    });
     expect(r.national["other:X"]).toBeUndefined();
     expect(r.totalSeats).toBe(8);
   });

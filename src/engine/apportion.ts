@@ -30,8 +30,9 @@ export function apportion(population: Record<string, number>, rule: ApportionRul
   });
   let remaining = left - shares.reduce((a, s) => a + s.floor, 0);
   // Largest remainder; ties → larger population, then code.
-  const order = [...shares].sort((a, b) =>
-    b.rest - a.rest || population[b.k]! - population[a.k]! || (a.k < b.k ? -1 : 1));
+  const order = [...shares].sort(
+    (a, b) => b.rest - a.rest || population[b.k]! - population[a.k]! || (a.k < b.k ? -1 : 1),
+  );
   const extra = new Set(order.slice(0, remaining).map((s) => s.k));
   remaining = 0;
   for (const s of shares) seats[s.k] = rule.minimum + s.floor + (extra.has(s.k) ? 1 : 0);

@@ -1,6 +1,6 @@
 """Party family classification: one case per rule and per bug found while building parties.yaml."""
-import pytest
 
+import pytest
 from apply_parties import classify
 
 CASES = [
@@ -57,8 +57,10 @@ def test_classify(year, name, siglas, expected):
 
 def test_every_family_has_a_left_right_position():
     """The hemicycle seats families left→right by `lr` (0 = far left, 10 = far right)."""
-    import yaml
     from pathlib import Path
+
+    import yaml
+
     fams = yaml.safe_load((Path(__file__).parent.parent / "pipeline/parties.yaml").read_text())["families"]
     missing = [k for k, v in fams.items() if not isinstance(v.get("lr"), (int, float)) or not 0 <= v["lr"] <= 10]
     assert missing == []
@@ -67,6 +69,7 @@ def test_every_family_has_a_left_right_position():
 def test_families_json_carries_lr(tmp_path=None):
     import json
     from pathlib import Path
+
     fams = json.loads((Path(__file__).parent.parent / "data/congreso/families.json").read_text())
     assert all("lr" in v for v in fams.values())
 
@@ -75,6 +78,7 @@ def test_era_names_reach_families_json():
     """Public labels follow the party's name at the time (AP in 1977, PP from 1989)."""
     import json
     from pathlib import Path
+
     fams = json.loads((Path(__file__).parent.parent / "data/congreso/families.json").read_text())
     assert fams["pp"]["name"] == "PP"
     assert fams["pp"]["era"]["1977"] == "AP" and fams["pp"]["era"]["1989"] == "PP"
@@ -85,6 +89,7 @@ def test_every_party_that_won_a_seat_has_an_explicit_left_right_position():
     """Coalitions use the left–right axis: no seat-winning party may sit at the default 'other' position."""
     import json
     from pathlib import Path
+
     data = Path(__file__).parent.parent / "data/congreso"
     fams = json.loads((data / "families.json").read_text())
     unplaced = set()

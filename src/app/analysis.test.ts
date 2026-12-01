@@ -2,7 +2,13 @@ import { describe, expect, it } from "vitest";
 import { biggestSwings, majorityThreshold, minimalRangeCoalitions, seatRows } from "./analysis";
 
 describe("majorityThreshold", () => {
-  it.each([[350, 176], [351, 176], [5, 3], [4, 3], [1, 1]])("%i seats → %i", (total, expected) => {
+  it.each([
+    [350, 176],
+    [351, 176],
+    [5, 3],
+    [4, 3],
+    [1, 1],
+  ])("%i seats → %i", (total, expected) => {
     expect(majorityThreshold(total)).toBe(expected);
   });
 });
@@ -22,8 +28,10 @@ describe("seatRows", () => {
 describe("biggestSwings", () => {
   it("finds the biggest gainer and the biggest loser", () => {
     const rows = seatRows({ A: 150, B: 100, C: 20 }, { A: 140, B: 112, C: 18 });
-    expect(biggestSwings(rows)).toEqual({ gainer: { id: "A", seats: 150, official: 140, delta: 10 },
-                                          loser: { id: "B", seats: 100, official: 112, delta: -12 } });
+    expect(biggestSwings(rows)).toEqual({
+      gainer: { id: "A", seats: 150, official: 140, delta: 10 },
+      loser: { id: "B", seats: 100, official: 112, delta: -12 },
+    });
   });
 
   it("no change → neither", () => {
@@ -53,8 +61,13 @@ describe("minimalRangeCoalitions: every member needed, narrowest left–right sp
   });
 
   it("a small party in between isn't added when it isn't needed (2023: Junts + PP + VOX, not + UPN)", () => {
-    const r = minimalRangeCoalitions({ junts: 7, upn: 1, pp: 137, vox: 33, psoe: 121 }, 176,
-                                     { junts: 6.5, upn: 7.5, pp: 8, vox: 9.5, psoe: 4 });
+    const r = minimalRangeCoalitions({ junts: 7, upn: 1, pp: 137, vox: 33, psoe: 121 }, 176, {
+      junts: 6.5,
+      upn: 7.5,
+      pp: 8,
+      vox: 9.5,
+      psoe: 4,
+    });
     expect(r[0]).toEqual({ members: ["junts", "pp", "vox"], seats: 177, span: 3 });
     expect(r.some((c) => c.members.includes("upn") && c.members.includes("junts"))).toBe(false);
   });

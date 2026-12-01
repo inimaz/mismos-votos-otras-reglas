@@ -12,7 +12,7 @@ export interface Allocation {
 
 /** Deterministic tie-break: more total votes first, then the earlier id. (LOREG would draw lots.) */
 function byVotesThenId(votes: Votes) {
-  return (a: string, b: string) => (votes[b]! - votes[a]!) || (a < b ? -1 : a > b ? 1 : 0);
+  return (a: string, b: string) => votes[b]! - votes[a]! || (a < b ? -1 : a > b ? 1 : 0);
 }
 
 function assertHasVotes(votes: Votes) {

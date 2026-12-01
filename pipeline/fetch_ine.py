@@ -7,6 +7,7 @@ One table per province ("<Provincia>: Población por municipios y sexo"); its la
 "Total" series is the province total. Raw JSON is saved unmodified.
 Usage: uv run pipeline/fetch_ine.py
 """
+
 import json
 import urllib.request
 from pathlib import Path
@@ -25,8 +26,12 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     tables_raw = get("TABLAS_OPERACION/22")
     (OUT / "tablas_operacion_22.json").write_bytes(tables_raw)
-    tables = [t for t in json.loads(tables_raw) if t["Nombre"].endswith("Población por municipios y sexo.")
-              or t["Nombre"].endswith("Población por municipios y sexo. ")]
+    tables = [
+        t
+        for t in json.loads(tables_raw)
+        if t["Nombre"].endswith("Población por municipios y sexo.")
+        or t["Nombre"].endswith("Población por municipios y sexo. ")
+    ]
     print(f"{len(tables)} province tables")
     for t in tables:
         body = get(f"DATOS_TABLA/{t['Id']}?nult=60")

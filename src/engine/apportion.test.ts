@@ -50,17 +50,30 @@ describe("regression: official seats per province from INE population", () => {
   const root = new URL("../../data/", import.meta.url);
   const pop = JSON.parse(readFileSync(new URL("population.json", root), "utf8"));
   const conv = JSON.parse(readFileSync(new URL("congreso/apportionment.json", root), "utf8"));
-  const withPopulation = Object.entries(conv.elections as Record<string, { population_year: number | null }>)
-    .filter(([, c]) => c.population_year !== null && String(c.population_year) in pop.years);
+  const withPopulation = Object.entries(conv.elections as Record<string, { population_year: number | null }>).filter(
+    ([, c]) => c.population_year !== null && String(c.population_year) in pop.years,
+  );
 
   it("covers every election from 1996 on", () => {
-    expect(withPopulation.map(([id]) => id).sort()).toEqual(
-      ["1996", "2000", "2004", "2008", "2011", "2015", "2016", "2019-04", "2019-11", "2023"]);
+    expect(withPopulation.map(([id]) => id).sort()).toEqual([
+      "1996",
+      "2000",
+      "2004",
+      "2008",
+      "2011",
+      "2015",
+      "2016",
+      "2019-04",
+      "2019-11",
+      "2023",
+    ]);
   });
 
   it.each(withPopulation)("%s: LOREG on INE population reproduces the official seats", (id, c) => {
     const election = JSON.parse(readFileSync(new URL(`congreso/${id}.json`, root), "utf8"));
-    const official = Object.fromEntries(election.provinces.map((p: { code: number; seats: number }) => [String(p.code), p.seats]));
+    const official = Object.fromEntries(
+      election.provinces.map((p: { code: number; seats: number }) => [String(p.code), p.seats]),
+    );
     expect(apportion(pop.years[String(c.population_year)], LOREG)).toEqual(official);
   });
 });

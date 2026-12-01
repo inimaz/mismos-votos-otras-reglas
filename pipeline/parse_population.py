@@ -6,6 +6,7 @@
 Province codes are INE codes, the same codes the Ministerio del Interior uses.
 Usage: uv run pipeline/parse_population.py
 """
+
 import json
 import unicodedata
 from pathlib import Path
@@ -37,8 +38,11 @@ def main():
         code = code_by_name.get(norm(prov))
         if code is None:
             raise ValueError(f"Province not matched: {prov!r}")
-        series = [s for s in json.loads(path.read_text())
-                  if s["Nombre"].strip() == f"{prov}. Total. Total habitantes. Personas."]
+        series = [
+            s
+            for s in json.loads(path.read_text())
+            if s["Nombre"].strip() == f"{prov}. Total. Total habitantes. Personas."
+        ]
         # The province total and a same-named capital (e.g. Soria) share the label: the total is the larger.
         total = max(series, key=lambda s: max(d["Valor"] for d in s["Data"]))
         names[str(code)] = prov
@@ -46,9 +50,9 @@ def main():
             years.setdefault(str(d["Anyo"]), {})[str(code)] = int(d["Valor"])
     doc = {
         "source": "INE, Cifras oficiales de población resultantes de la revisión del Padrón municipal "
-                  "(operación 22, tablas «<Provincia>: Población por municipios y sexo»), servicios.ine.es/wstempus",
+        "(operación 22, tablas «<Provincia>: Población por municipios y sexo»), servicios.ine.es/wstempus",
         "licence": "INE aviso legal (https://ine.es/dyngs/AYU/es/index.htm?cid=125): reuse allowed, commercial or not, citing "
-                   "«Elaboración propia con datos extraídos del sitio web del INE: www.ine.es»; no endorsement by INE.",
+        "«Elaboración propia con datos extraídos del sitio web del INE: www.ine.es»; no endorsement by INE.",
         "reference_date": "1 January of each year (1996: 1 May)",
         "names": dict(sorted(names.items(), key=lambda kv: int(kv[0]))),
         "years": {y: dict(sorted(v.items(), key=lambda kv: int(kv[0]))) for y, v in sorted(years.items())},
