@@ -32,7 +32,7 @@
    "name": "UNION DEL PUEBLO CANARIO",
    "siglas": "C-UPC",
    "national_seats_official": 1,
-   "family": "other:C-UPC"
+   "family": "upc"
   },
   "CENTRISTES DE CATALUNYA - CC-UCD": {
    "name": "CENTRISTES DE CATALUNYA",
@@ -392,7 +392,7 @@
    "name": "PARTIDO UNION NACIONAL",
    "siglas": "UN",
    "national_seats_official": 1,
-   "family": "other:UN"
+   "family": "un"
   },
   "UNION NAVARRA DE IZQUIERDA - UNAI": {
    "name": "UNION NAVARRA DE IZQUIERDA",
@@ -404,7 +404,7 @@
    "name": "UNION DEL PUEBLO NAVARRO",
    "siglas": "UPN",
    "national_seats_official": 1,
-   "family": "other:UPN"
+   "family": "upn"
   },
   "UNIO REGIONAL VALENCIANISTA - URV": {
    "name": "UNIO REGIONAL VALENCIANISTA",

@@ -39,12 +39,23 @@ families:
   cup:     {name: CUP, color: "#FFED00", lr: 0.5}
   pacma:   {name: PACMA, color: "#ADBE18", lr: 4.5}
   nabai:   {name: "Na-Bai / Geroa Bai", color: "#F4B6C2", lr: 3.5}
+  # Small parties that won seats: placed on the left–right axis for coalitions (NOTE: rough judgement)
+  upn:     {name: UPN, color: "#1F4E9C", lr: 7.5}
+  fac:     {name: Foro, color: "#2B5FAD", lr: 7.5}
+  un:      {name: Unión Nacional, color: "#3A3A3A", lr: 10}
+  psp:     {name: PSP, color: "#C8102E", lr: 3.5}
+  udc:     {name: UDC, color: "#2E8B8B", lr: 6}
+  cg:      {name: Coalición Galega, color: "#4C8BC9", lr: 6}
+  upc:     {name: UPC, color: "#E0A020", lr: 1.5}
+  caic:    {name: CAIC, color: "#8FA0B5", lr: 6}
+  cic:     {name: CIC, color: "#8FA0B5", lr: 6}
+  teruel:  {name: Teruel Existe, color: "#2E7D32", lr: 5}
 
 rules:
   # --- guards (false positives) ---
   - {name: "SECTOR HISTORICO", family: null}            # PSOE (histórico) 1979, a split
   - {name: "PARTIDO POPULAR CANARIO", family: null}     # PPCan 1977, unrelated to PP
-  - {name: "FORO DE CIUDADANOS", family: null}          # FAC 2011 alone (PP-FORO coalitions caught below)
+  - {name: "^FORO DE CIUDADANOS", family: fac}         # FAC 2011 alone (PP-FORO coalitions are pp; not Cs)
 
   # --- Podemos space, by era (checked before PSOE/IU because UP lists include IU) ---
   # NOTE: 2015 Compromís-Podemos, En Comú and En Marea go to podemos; 2016-19 confluences to up;
@@ -68,6 +79,8 @@ rules:
   - {name: "ALIANZA POPULAR|COALICION POPULAR|PARTIDO POPULAR|PARTIT POPULAR|NAVARRA SUMA", family: pp}
 
   - {name: "UNION DE CENTRO DEMOCRATICO|CENTRISTES DE CATALUNYA", family: ucd}
+  # UPN alone (its coalitions with AP/PP matched pp above)
+  - {name: "^UNION DEL PUEBLO NAVARRO$", family: upn}
 
   # --- Catalan centre-right: Pacte Democràtic 1977 -> CiU -> DL (2015) -> CDC (2016) -> JxCat/Junts ---
   - {siglas: "^(PDPC|CIU|DL|CDC)$|JXCAT|^JUNTS$", family: ciu}
@@ -103,3 +116,12 @@ rules:
   - {name: "CANDIDATURA D'UNITAT POPULAR", family: cup}
   - {name: "ANIMALISTA", family: pacma}
   - {name: "NAFARROA BAI|GEROA BAI", family: nabai}
+  - {name: "^PARTIDO UNION NACIONAL$", family: un}
+  - {name: "^PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA$", family: psp}
+  - {siglas: "^PSP-US$", family: psp}
+  - {name: "UNIO DEL CENTRE I LA DEM", family: udc}
+  - {name: "^COALICION GALEGA$", family: cg}
+  - {name: "^UNION DEL PUEBLO CANARIO$", family: upc}
+  - {name: "CANDIDATURA ARAGONESA INDEPENDIENTE DE CENTRO", family: caic}
+  - {name: "^CANDIDATURA INDEPENDIENTE DE CENTRO$", family: cic}
+  - {name: "TERUEL EXISTE", family: teruel}

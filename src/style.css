@@ -87,6 +87,7 @@ button, select, input { font: inherit; color: inherit; }
 
 .section-title { font: 700 1.25rem/1.2 var(--display); letter-spacing: -0.01em; margin: 0 0 14px; }
 .note { color: var(--ink-2); font-size: .92rem; margin: 0 0 12px; }
+.note a { color: var(--ink); text-underline-offset: 2px; }
 .muted { color: var(--ink-3); }
 
 /* ---------- hero ---------- */

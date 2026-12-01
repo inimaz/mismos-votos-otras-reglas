@@ -1,4 +1,4 @@
-import { biggestSwings, majorityThreshold, minimalWinningCoalitions, seatRows, type SeatRow } from "./app/analysis";
+import { biggestSwings, majorityThreshold, minimalRangeCoalitions, seatRows, type SeatRow } from "./app/analysis";
 import { effectiveSeats, MAX_TOTAL, MIN_TOTAL, normalizeSeats, seatsOf, withSplit, withTotal } from "./app/chamber";
 import { hemicycleLayout, seatSlots, seatsToAnimate } from "./app/hemicycle";
 import { seatColor, seatLabel, seatLr, type Family } from "./app/labels";
@@ -229,7 +229,8 @@ async function render(animate = false) {
   renderHeadline(election, rows, label, result.totalSeats, result.nationalSeats);
   renderHemicycle(result.national, result.nationalSeats, election, label, color, quota, animate);
   renderTable(rows, votes, result.nationalSeats, label, color);
-  renderCoalitions(result.national, quota, label, color);
+  const lrOf = (id: string) => seatLr(id, g, families, election.parties);
+  renderCoalitions(result.national, quota, label, color, lrOf);
   renderFairness(votes, result.national, official);
 }
 
@@ -361,18 +362,20 @@ function renderTable(rows: SeatRow[], votes: Record<string, number>, nationalSea
   }).join("");
 }
 
-function renderCoalitions(seats: Record<string, number>, quota: number, label: (id: string) => string, color: (id: string) => string) {
-  const all = minimalWinningCoalitions(seats, quota, 4);
+function renderCoalitions(seats: Record<string, number>, quota: number, label: (id: string) => string,
+                          color: (id: string) => string, lrOf: (id: string) => number) {
+  const lr = Object.fromEntries(Object.keys(seats).map((id) => [id, lrOf(id)]));
+  const all = minimalRangeCoalitions(seats, quota, lr);
   const list = $("#coalitions");
   const note = $("#govern-note");
   if (all.length === 0) {
-    note.textContent = `Ninguna combinación de hasta cuatro partidos llega a ${quota}.`;
+    note.textContent = `Ninguna combinación de partidos llega a ${quota}.`;
     list.innerHTML = "";
     return;
   }
   note.textContent = all[0]!.members.length === 1
     ? `${label(all[0]!.members[0]!)} tendría mayoría absoluta (${quota}).`
-    : `Nadie llega solo a ${quota}. Las sumas más pequeñas que lo consiguen (pura aritmética: no mira afinidades):`;
+    : `Nadie llega solo a ${quota}. Mayorías en las que todos los socios hacen falta, de las más cercanas en el eje izquierda–derecha a las más lejanas:`;
   const total = Object.values(seats).reduce((a, b) => a + b, 0);
   list.innerHTML = all.slice(0, 6).map((c) => `<li class="coalition">
       <div class="coal-bar" aria-hidden="true">

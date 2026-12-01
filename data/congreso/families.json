@@ -184,6 +184,56 @@
   "color": "#F4B6C2",
   "lr": 3.5
  },
+ "upn": {
+  "name": "UPN",
+  "color": "#1F4E9C",
+  "lr": 7.5
+ },
+ "fac": {
+  "name": "Foro",
+  "color": "#2B5FAD",
+  "lr": 7.5
+ },
+ "un": {
+  "name": "Unión Nacional",
+  "color": "#3A3A3A",
+  "lr": 10
+ },
+ "psp": {
+  "name": "PSP",
+  "color": "#C8102E",
+  "lr": 3.5
+ },
+ "udc": {
+  "name": "UDC",
+  "color": "#2E8B8B",
+  "lr": 6
+ },
+ "cg": {
+  "name": "Coalición Galega",
+  "color": "#4C8BC9",
+  "lr": 6
+ },
+ "upc": {
+  "name": "UPC",
+  "color": "#E0A020",
+  "lr": 1.5
+ },
+ "caic": {
+  "name": "CAIC",
+  "color": "#8FA0B5",
+  "lr": 6
+ },
+ "cic": {
+  "name": "CIC",
+  "color": "#8FA0B5",
+  "lr": 6
+ },
+ "teruel": {
+  "name": "Teruel Existe",
+  "color": "#2E7D32",
+  "lr": 5
+ },
  "other:ADC": {
   "name": "ADC",
   "color": "#9E9E9E",
@@ -252,12 +302,6 @@
  },
  "other:BAI": {
   "name": "BAI",
-  "color": "#9E9E9E",
-  "lr": 5,
-  "other": true
- },
- "other:CAIC": {
-  "name": "CAIC",
   "color": "#9E9E9E",
   "lr": 5,
   "other": true
@@ -502,12 +546,6 @@
   "lr": 5,
   "other": true
  },
- "other:PSP-US": {
-  "name": "PSP-US",
-  "color": "#9E9E9E",
-  "lr": 5,
-  "other": true
- },
  "other:PSPV": {
   "name": "PSPV",
   "color": "#9E9E9E",
@@ -534,12 +572,6 @@
  },
  "other:UAN": {
   "name": "UAN",
-  "color": "#9E9E9E",
-  "lr": 5,
-  "other": true
- },
- "other:UDC-IDCC": {
-  "name": "UDC-IDCC",
   "color": "#9E9E9E",
   "lr": 5,
   "other": true
@@ -582,12 +614,6 @@
  },
  "other:BEAN": {
   "name": "BEAN",
-  "color": "#9E9E9E",
-  "lr": 5,
-  "other": true
- },
- "other:C-UPC": {
-  "name": "C-UPC",
   "color": "#9E9E9E",
   "lr": 5,
   "other": true
@@ -798,18 +824,6 @@
  },
  "other:ULE": {
   "name": "ULE",
-  "color": "#9E9E9E",
-  "lr": 5,
-  "other": true
- },
- "other:UN": {
-  "name": "UN",
-  "color": "#9E9E9E",
-  "lr": 5,
-  "other": true
- },
- "other:UPN": {
-  "name": "UPN",
   "color": "#9E9E9E",
   "lr": 5,
   "other": true
@@ -1072,12 +1086,6 @@
   "lr": 5,
   "other": true
  },
- "other:UPC": {
-  "name": "UPC",
-  "color": "#9E9E9E",
-  "lr": 5,
-  "other": true
- },
  "other:UPV": {
   "name": "UPV",
   "color": "#9E9E9E",
@@ -1110,12 +1118,6 @@
  },
  "other:CA": {
   "name": "CA",
-  "color": "#9E9E9E",
-  "lr": 5,
-  "other": true
- },
- "other:CG": {
-  "name": "CG",
   "color": "#9E9E9E",
   "lr": 5,
   "other": true
@@ -2368,6 +2370,12 @@
   "lr": 5,
   "other": true
  },
+ "other:UN": {
+  "name": "UN",
+  "color": "#9E9E9E",
+  "lr": 5,
+  "other": true
+ },
  "other:LAFALANGE": {
   "name": "LA FALANGE",
   "color": "#9E9E9E",
@@ -3088,12 +3096,6 @@
   "lr": 5,
   "other": true
  },
- "other:FAC": {
-  "name": "FAC",
-  "color": "#9E9E9E",
-  "lr": 5,
-  "other": true
- },
  "other:HARTOSORG": {
   "name": "HARTOS.ORG",
   "color": "#9E9E9E",
@@ -3726,12 +3728,6 @@
  },
  "other:SOMOSREGION": {
   "name": "SOMOS REGIÓN",
-  "color": "#9E9E9E",
-  "lr": 5,
-  "other": true
- },
- "other:¡TERUELEXISTE!": {
-  "name": "¡TERUEL EXISTE!",
   "color": "#9E9E9E",
   "lr": 5,
   "other": true

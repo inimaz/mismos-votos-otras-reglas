@@ -7,32 +7,6 @@ export function majorityThreshold(totalSeats: number): number {
 
 export interface Coalition { members: string[]; seats: number }
 
-/**
- * Minimal winning coalitions: reach `quota`, and dropping any member loses it.
- * Sorted by number of members, then fewest seats. Members listed largest first.
- */
-export function minimalWinningCoalitions(seats: Seats, quota: number, maxSize = 4): Coalition[] {
-  const parties = Object.entries(seats).filter(([, n]) => n > 0)
-    .sort(([a, x], [b, y]) => y - x || (a < b ? -1 : 1));
-  const out: Coalition[] = [];
-  const pick: number[] = [];
-  const walk = (start: number, total: number) => {
-    if (total >= quota) {
-      const smallest = parties[pick[pick.length - 1]!]![1]; // members are in descending order
-      if (total - smallest < quota) out.push({ members: pick.map((i) => parties[i]![0]), seats: total });
-      return; // adding more members can never be minimal
-    }
-    if (pick.length === maxSize) return;
-    for (let i = start; i < parties.length; i++) {
-      pick.push(i);
-      walk(i + 1, total + parties[i]![1]);
-      pick.pop();
-    }
-  };
-  walk(0, 0);
-  return out.sort((a, b) => a.members.length - b.members.length || a.seats - b.seats);
-}
-
 export interface SeatRow { id: string; seats: number; official: number; delta: number }
 
 export function seatRows(scenario: Seats, official: Seats): SeatRow[] {
@@ -53,4 +27,37 @@ export function biggestSwings(rows: SeatRow[]): { gainer?: SeatRow; loser?: Seat
     if (r.delta < 0 && (!loser || r.delta < loser.delta)) loser = r;
   }
   return { gainer, loser };
+}
+
+/**
+ * Minimal winning coalitions ranked by ideological range (Leiserson / de Swaan "minimal range"):
+ * every member is necessary (drop any one and the majority is lost); sorted by the span between the
+ * leftmost and rightmost member on the left–right axis, then fewer parties, then fewer seats.
+ * Members listed left to right.
+ */
+export function minimalRangeCoalitions(seats: Seats, quota: number, lr: Record<string, number>): (Coalition & { span: number })[] {
+  const pos = (id: string) => lr[id] ?? 5;
+  // Largest first, so the last member added is always the smallest: minimal ⇔ total − last < quota.
+  const parties = Object.entries(seats).filter(([, n]) => n > 0).sort(([a, x], [b, y]) => y - x || (a < b ? -1 : 1));
+  const suffix = parties.map((_, i) => parties.slice(i).reduce((a, [, n]) => a + n, 0));
+  const out: (Coalition & { span: number })[] = [];
+  const pick: number[] = [];
+  const walk = (start: number, total: number) => {
+    for (let i = start; i < parties.length; i++) {
+      if (total + suffix[i]! < quota) return; // even taking everyone left can't win
+      const t = total + parties[i]![1];
+      pick.push(i);
+      if (t >= quota) {
+        if (t - parties[i]![1] < quota) {
+          const members = pick.map((k) => parties[k]![0])
+            .sort((a, b) => pos(a) - pos(b) || seats[b]! - seats[a]! || (a < b ? -1 : 1));
+          out.push({ members, seats: t, span: pos(members.at(-1)!) - pos(members[0]!) });
+        }
+      } else walk(i + 1, t);
+      pick.pop();
+    }
+  };
+  walk(0, 0);
+  return out.sort((a, b) => a.span - b.span || a.members.length - b.members.length || a.seats - b.seats ||
+    (a.members.join() < b.members.join() ? -1 : 1));
 }

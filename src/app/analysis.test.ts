@@ -1,42 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { biggestSwings, majorityThreshold, minimalWinningCoalitions, seatRows } from "./analysis";
+import { biggestSwings, majorityThreshold, minimalRangeCoalitions, seatRows } from "./analysis";
 
 describe("majorityThreshold", () => {
   it.each([[350, 176], [351, 176], [5, 3], [4, 3], [1, 1]])("%i seats → %i", (total, expected) => {
     expect(majorityThreshold(total)).toBe(expected);
-  });
-});
-
-describe("minimalWinningCoalitions", () => {
-  // Hand-checked with quota 176: a coalition is minimal if dropping any member loses the majority.
-  const seats = { A: 150, B: 100, C: 60, D: 40 };
-
-  it("lists every minimal coalition, smallest first, then by fewest seats", () => {
-    // A+D 190, A+C 210, A+B 250 (pairs) · B+C+D 200 (triple). A+B+C is not minimal (drop C → 250).
-    expect(minimalWinningCoalitions(seats, 176)).toEqual([
-      { members: ["A", "D"], seats: 190 },
-      { members: ["A", "C"], seats: 210 },
-      { members: ["A", "B"], seats: 250 },
-      { members: ["B", "C", "D"], seats: 200 },
-    ]);
-  });
-
-  it("an absolute majority is the only coalition that includes that party", () => {
-    const r = minimalWinningCoalitions({ A: 200, B: 100, C: 50 }, 176);
-    expect(r[0]).toEqual({ members: ["A"], seats: 200 });
-    expect(r.filter((c) => c.members.includes("A"))).toHaveLength(1);
-  });
-
-  it("members are listed by seats, largest first", () => {
-    expect(minimalWinningCoalitions({ small: 30, big: 160 }, 176)[0]!.members).toEqual(["big", "small"]);
-  });
-
-  it("respects maxSize", () => {
-    expect(minimalWinningCoalitions(seats, 176, 2).every((c) => c.members.length <= 2)).toBe(true);
-  });
-
-  it("returns nothing when no coalition reaches the quota", () => {
-    expect(minimalWinningCoalitions({ A: 10 }, 176)).toEqual([]);
   });
 });
 
@@ -66,5 +33,46 @@ describe("biggestSwings", () => {
   it("equal swings: the bigger party wins the headline", () => {
     const rows = seatRows({ A: 100, B: 10, C: 5 }, { A: 98, B: 8, C: 9 });
     expect(biggestSwings(rows).gainer!.id).toBe("A");
+  });
+});
+
+describe("minimalRangeCoalitions: every member needed, narrowest left–right span first", () => {
+  // Line: A(lr 1, 40) · B(3, 30) · C(5, 20) · D(8, 60). 150 seats, majority 76.
+  const seats = { A: 40, B: 30, C: 20, D: 60 };
+  const lr = { A: 1, B: 3, C: 5, D: 8 };
+
+  it("lists the minimal winning coalitions sorted by span", () => {
+    // C+D 80 (span 3) · A+B+C 90 (span 4) · B+D 90 (span 5) · A+D 100 (span 7)
+    // not minimal: B+C+D (drop C → 90), A+B+D (drop B → 100), …
+    expect(minimalRangeCoalitions(seats, 76, lr)).toEqual([
+      { members: ["C", "D"], seats: 80, span: 3 },
+      { members: ["A", "B", "C"], seats: 90, span: 4 },
+      { members: ["B", "D"], seats: 90, span: 5 },
+      { members: ["A", "D"], seats: 100, span: 7 },
+    ]);
+  });
+
+  it("a small party in between isn't added when it isn't needed (2023: Junts + PP + VOX, not + UPN)", () => {
+    const r = minimalRangeCoalitions({ junts: 7, upn: 1, pp: 137, vox: 33, psoe: 121 }, 176,
+                                     { junts: 6.5, upn: 7.5, pp: 8, vox: 9.5, psoe: 4 });
+    expect(r[0]).toEqual({ members: ["junts", "pp", "vox"], seats: 177, span: 3 });
+    expect(r.some((c) => c.members.includes("upn") && c.members.includes("junts"))).toBe(false);
+  });
+
+  it("an absolute majority stands alone (span 0)", () => {
+    const r = minimalRangeCoalitions({ A: 10, B: 100, C: 40 }, 76, { A: 1, B: 5, C: 9 });
+    expect(r[0]).toEqual({ members: ["B"], seats: 100, span: 0 });
+    expect(r.filter((c) => c.members.includes("B"))).toHaveLength(1);
+  });
+
+  it("equal span: fewer parties first, then fewer seats", () => {
+    // P(5,50) Q(5,30) R(5,30), majority 56: P+Q 80, P+R 80, Q+R 60 are all minimal, all span 0
+    const r = minimalRangeCoalitions({ P: 50, Q: 30, R: 30 }, 56, { P: 5, Q: 5, R: 5 });
+    // same span and size → fewest seats first (Q+R 60), then by id
+    expect(r.map((c) => c.members.join("+"))).toEqual(["Q+R", "P+Q", "P+R"]);
+  });
+
+  it("returns nothing when nobody can reach the quota", () => {
+    expect(minimalRangeCoalitions({ A: 10 }, 76, { A: 1 })).toEqual([]);
   });
 });

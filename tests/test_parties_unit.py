@@ -16,9 +16,11 @@ CASES = [
     (2008, "PARTIDO POPULAR", "P.P.", "pp"),
     (2019, "NAVARRA SUMA", "NA+", "pp"),
     (2015, "PARTIDO POPULAR-FORO", "PP-FORO", "pp"),
+    (1989, "UNION DEL PUEBLO NAVARRO CON PARTIDO POPULAR", "UPN-PP", "pp"),
+    (1979, "PARTIDO UNION NACIONAL", "UN", "un"),
     (1977, "PARTIDO POPULAR CANARIO", "PPCAN", None),  # unrelated to PP
-    (2011, "FORO DE CIUDADANOS", "FAC", None),  # not Cs, not PP when alone
-    (2023, "UNION DEL PUEBLO NAVARRO", "U.P.N.", None),  # UPN alone
+    (2011, "FORO DE CIUDADANOS", "FAC", "fac"),  # its own family; not Cs, not PP when alone
+    (2023, "UNION DEL PUEBLO NAVARRO", "U.P.N.", "upn"),  # UPN alone (with PP it is pp)
     (1979, "CENTRISTES DE CATALUNYA", "CC-UCD", "ucd"),
     (2015, "PODEMOS", "PODEMOS", "podemos"),
     (2015, "COMPROMÍS-PODEMOS-ÉS EL MOMENT", "PODEMOS-COM", "podemos"),
@@ -77,3 +79,20 @@ def test_era_names_reach_families_json():
     assert fams["pp"]["name"] == "PP"
     assert fams["pp"]["era"]["1977"] == "AP" and fams["pp"]["era"]["1989"] == "PP"
     assert fams["ciu"]["era"]["2023"] == "Junts"
+
+
+def test_every_party_that_won_a_seat_has_an_explicit_left_right_position():
+    """Coalitions use the left–right axis: no seat-winning party may sit at the default 'other' position."""
+    import json
+    from pathlib import Path
+    data = Path(__file__).parent.parent / "data/congreso"
+    fams = json.loads((data / "families.json").read_text())
+    unplaced = set()
+    for e in json.loads((data / "index.json").read_text()):
+        doc = json.loads((data / f"{e['id']}.json").read_text())
+        for p in doc["provinces"]:
+            for l in p["lists"]:
+                f = doc["parties"][l["id"]]["family"]
+                if l["seats"] and fams[f].get("other"):
+                    unplaced.add(f"{e['id']} {f}")
+    assert sorted(unplaced) == []

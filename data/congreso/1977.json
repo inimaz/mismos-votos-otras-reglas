@@ -92,7 +92,7 @@
    "name": "CANDIDATURA ARAGONESA INDEPENDIENTE DE CENTRO",
    "siglas": "CAIC",
    "national_seats_official": 1,
-   "family": "other:CAIC"
+   "family": "caic"
   },
   "COALICION ELECTORAL CONVIVENCIA CATALANA - CC-AP": {
    "name": "COALICION ELECTORAL CONVIVENCIA CATALANA",
@@ -284,7 +284,7 @@
    "name": "CANDIDATURA INDEPENDIENTE DE CENTRO",
    "siglas": "INDEP",
    "national_seats_official": 1,
-   "family": "other:INDEP"
+   "family": "cic"
   },
   "CANDIDATURA RIOJANA INDEPENDIENTE - INDEP": {
    "name": "CANDIDATURA RIOJANA INDEPENDIENTE",
@@ -440,7 +440,7 @@
    "name": "PARTIDO SOCIALISTA POPULAR - UNIDAD SOCIALISTA",
    "siglas": "PSP-US",
    "national_seats_official": 6,
-   "family": "other:PSP-US"
+   "family": "psp"
   },
   "PARTIDO SOCIALISTA DEL PAIS VALENCIA - PSPV": {
    "name": "PARTIDO SOCIALISTA DEL PAIS VALENCIA",
@@ -488,7 +488,7 @@
    "name": "UNIO DEL CENTRE I LA DEM. CRISTIANA DE CATALUNYA",
    "siglas": "UDC-IDCC",
    "national_seats_official": 2,
-   "family": "other:UDC-IDCC"
+   "family": "udc"
   },
   "UNION DEMOCRATA DE LAS ISLAS BALEARES - UDIB": {
    "name": "UNION DEMOCRATA DE LAS ISLAS BALEARES",
