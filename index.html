@@ -55,6 +55,29 @@
 
     <nav class="elections" aria-label="Elección">
       <div class="chips" id="elections" role="radiogroup"></div>
+      <!-- Mobile only: a live copy of the result while the hemicycle is scrolled away (see bindMini).
+           A visual duplicate of the hero, so it is hidden from assistive tech and out of the tab order. -->
+      <div class="mini" id="mini" aria-hidden="true">
+        <button type="button" class="mini-back" id="mini-back" tabindex="-1">
+          <svg class="mini-hemi" id="mini-hemi"><use href="#seats" /></svg>
+          <span class="mini-text">
+            <span class="mini-eyebrow" id="mini-eyebrow"></span>
+            <span class="mini-headline" id="mini-headline"></span>
+          </span>
+        </button>
+        <button type="button" class="mini-share" id="mini-share" tabindex="-1">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path
+              d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+      </div>
     </nav>
 
     <main class="stage">

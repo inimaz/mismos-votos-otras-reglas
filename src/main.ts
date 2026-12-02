@@ -238,6 +238,45 @@ function bindControls() {
   });
 }
 
+/** Mobile: while the rules are on screen and the hemicycle is scrolled away, a compact copy of the
+ *  result (mini hemicycle + headline + share) slides in under the election chips. */
+function bindMini() {
+  const mini = $("#mini");
+  const nav = $(".elections");
+  let hemiVisible = true;
+  let rulesVisible = false;
+  const update = () => mini.classList.toggle("on", narrow.matches && !hemiVisible && rulesVisible);
+  // The sticky chips cover the top of the viewport, so they don't count as "visible".
+  const observe = (el: Element, threshold: number, set: (v: boolean) => void) => {
+    const io = new IntersectionObserver(
+      ([e]) => {
+        set(e!.intersectionRatio >= threshold && e!.isIntersecting);
+        update();
+      },
+      { rootMargin: `-${nav.offsetHeight}px 0px 0px 0px`, threshold: [0, threshold] },
+    );
+    io.observe(el);
+  };
+  observe($(".hemicycle-wrap"), 0.4, (v) => (hemiVisible = v));
+  observe($(".rules"), 0, (v) => (rulesVisible = v));
+  narrow.addEventListener("change", () => {
+    update();
+    fitLegend();
+  });
+  let resizeTimer = 0;
+  window.addEventListener("resize", () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(fitLegend, 150);
+  });
+  $("#mini-back").addEventListener("click", () =>
+    $(".hero").scrollIntoView({
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+      block: "start",
+    }),
+  );
+  $("#mini-share").addEventListener("click", () => $("#share").click());
+}
+
 function toast(msg: string) {
   const t = $("#toast");
   t.textContent = msg;
@@ -310,6 +349,8 @@ async function render(animate = false) {
   const quota = majorityThreshold(result.totalSeats);
 
   renderHeadline(election, rows, label, result.totalSeats, result.nationalSeats);
+  $("#mini-eyebrow").textContent = $("#eyebrow").textContent;
+  $("#mini-headline").innerHTML = $("#headline").innerHTML;
   renderHemicycle(result.national, result.nationalSeats, election, label, color, quota, animate);
   renderTable(rows, votes, result.nationalSeats, label, color);
   const lrOf = (id: string) => seatLr(id, g, families, election.parties);
@@ -379,6 +420,7 @@ function renderHemicycle(
   if (!seatLayer) {
     seatLayer = document.createElementNS(SVG, "g");
     seatLayer.classList.add("seats");
+    seatLayer.id = "seats"; // also drawn by the mobile mini bar (<use href="#seats">)
     const veil = document.createElementNS(SVG, "rect");
     veil.classList.add("veil");
     const [vx, vy, vw, vh] = HEMI_VIEWBOX.split(" ");
@@ -493,6 +535,7 @@ function renderHemicycle(
   for (const id of seen) {
     const s = document.createElement("span");
     s.className = "legend-item";
+    s.dataset.seats = String(seats[id]);
     s.innerHTML = `<i style="background:${color(id)}"></i>${label(id)} <b>${seats[id]}</b>`;
     legend.append(s);
   }
@@ -501,6 +544,48 @@ function renderHemicycle(
     s.className = "legend-item";
     s.innerHTML = `<i class="ring"></i>escaño nacional (compensatorio)`;
     legend.append(s);
+  }
+  const more = document.createElement("button");
+  more.type = "button";
+  more.className = "legend-more";
+  more.setAttribute("aria-controls", "legend");
+  more.onclick = () => {
+    legend.classList.toggle("open");
+    fitLegend();
+  };
+  legend.append(more);
+  fitLegend();
+}
+
+const narrow = matchMedia("(max-width: 959px)");
+
+/** Narrow screens: the legend keeps a constant two-line height (so the rules below never move);
+ *  the smallest parties that don't fit fold into a "+k más" button that opens the full list. */
+function fitLegend() {
+  const legend = $("#legend");
+  const more = legend.querySelector<HTMLButtonElement>(".legend-more");
+  if (!more) return;
+  const parties = [...legend.querySelectorAll<HTMLElement>(".legend-item[data-seats]")];
+  for (const el of parties) el.hidden = false;
+  const open = legend.classList.contains("open");
+  more.hidden = true;
+  more.setAttribute("aria-expanded", String(open));
+  if (!narrow.matches) return;
+  const overflows = () => legend.scrollHeight > legend.clientHeight + 1;
+  if (open) {
+    more.hidden = false;
+    more.textContent = "ver menos";
+    return;
+  }
+  if (!overflows()) return;
+  more.hidden = false;
+  const bySize = [...parties].sort((a, b) => Number(a.dataset.seats) - Number(b.dataset.seats));
+  let folded = 0;
+  for (const el of bySize) {
+    if (!overflows()) break;
+    el.hidden = true;
+    folded++;
+    more.textContent = `+${folded} más`;
   }
 }
 
@@ -764,7 +849,9 @@ async function boot() {
   // Everything that doesn't need data is drawn immediately, so nothing pops in later.
   buildPresets();
   bindControls();
+  bindMini();
   $<SVGSVGElement>("#hemicycle").setAttribute("viewBox", HEMI_VIEWBOX);
+  $<SVGSVGElement>("#mini-hemi").setAttribute("viewBox", HEMI_VIEWBOX);
   syncControls();
   void loadElection(state.election); // start fetching the election in parallel
   const mapReady = getJSON<MapDoc>("map/provinces.json"); // the map is drawn when it arrives

@@ -148,6 +148,7 @@ input {
 }
 .hero {
   grid-area: hero;
+  scroll-margin-top: 64px; /* below the sticky election chips */
 }
 .rules {
   grid-area: rules;
@@ -212,6 +213,13 @@ input {
 }
 .headline > span {
   display: block;
+}
+/* Narrow screens: a two-party headline needs three lines; reserve them so it never overflows the date */
+@media (max-width: 959px) {
+  .headline {
+    height: 3.24em;
+    max-width: none;
+  }
 }
 .headline mark {
   background: linear-gradient(transparent 58%, var(--mark) 58%);
@@ -287,7 +295,7 @@ input {
 }
 .centre-quota {
   color: var(--ink-3);
-  font-size: max(10px, 1.9cqi);
+  font-size: max(11.5px, 1.9cqi);
   line-height: 1.2;
   margin-top: 2px;
 }
@@ -313,19 +321,35 @@ input {
   min-height: 2.9em;
   align-content: flex-start;
 }
-/* Narrow screens: the rules sit below, so the legend is one scrollable row of constant height */
+/* Narrow screens: the rules sit right below, so the legend keeps a constant two-line height;
+   the smallest parties fold into "+k más" (fitLegend). Opening it is the only thing that moves the page. */
 @media (max-width: 959px) {
   .legend {
-    flex-wrap: nowrap;
-    overflow-x: auto;
+    --row: 1.35rem;
+    line-height: var(--row);
+    height: calc(2 * var(--row) + 6px);
     min-height: 0;
-    padding-bottom: 6px;
-    scrollbar-width: thin;
-    white-space: nowrap;
+    overflow: hidden;
   }
-  .legend-item {
-    flex: none;
+  .legend.open {
+    height: auto;
   }
+}
+.legend [hidden] {
+  display: none;
+}
+.legend-more {
+  border: 0;
+  padding: 0 2px;
+  background: none;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: inherit;
+  line-height: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  cursor: pointer;
 }
 .legend-item {
   display: inline-flex;
@@ -475,6 +499,135 @@ input {
 }
 .toast.on {
   opacity: 1;
+}
+/* Narrow screens: the share may come from the mini bar, far from the button, so the toast floats */
+@media (max-width: 959px) {
+  .toast {
+    position: fixed;
+    z-index: 10;
+    left: 50%;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    min-height: 0;
+    margin: 0;
+    width: max-content;
+    max-width: calc(100vw - 32px);
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--paper);
+    pointer-events: none;
+    transform: translate(-50%, 8px);
+    transition:
+      opacity 0.3s var(--ease),
+      transform 0.3s var(--ease);
+  }
+  .toast.on {
+    transform: translate(-50%, 0);
+  }
+}
+
+/* ---------- mobile mini result bar ---------- */
+.mini {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  display: none;
+  align-items: center;
+  gap: 4px;
+  padding: 6px var(--gutter) 8px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+  box-shadow: 0 6px 14px -10px color-mix(in oklch, var(--ink) 45%, transparent);
+  opacity: 0;
+  transform: translateY(-10px);
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 0.22s var(--ease),
+    transform 0.28s var(--ease),
+    visibility 0s linear 0.28s;
+}
+@media (max-width: 959px) {
+  .mini {
+    display: flex;
+  }
+}
+.mini.on {
+  opacity: 1;
+  transform: none;
+  visibility: visible;
+  pointer-events: auto;
+  transition:
+    opacity 0.22s var(--ease),
+    transform 0.28s var(--ease);
+}
+.mini button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.mini-back {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0;
+  text-align: left;
+}
+.mini-hemi {
+  flex: none;
+  width: 92px;
+  height: auto;
+  aspect-ratio: 2.12 / 1.12;
+  overflow: visible;
+}
+.mini-hemi circle {
+  stroke: var(--paper);
+  stroke-width: 0.004;
+}
+.mini-text {
+  display: grid;
+  min-width: 0;
+}
+.mini-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mini-headline {
+  font: 700 0.98rem/1.15 var(--display);
+  letter-spacing: -0.01em;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+.mini-headline mark {
+  background: linear-gradient(transparent 58%, var(--mark) 58%);
+  color: inherit;
+}
+.mini .mini-share {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--accent-ink);
+  background: var(--accent);
+}
+.mini-share:active,
+.mini-back:active {
+  transform: scale(0.96);
 }
 
 /* ---------- chamber: total + split ---------- */
