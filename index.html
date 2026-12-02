@@ -98,15 +98,20 @@
         <div class="presets" id="presets" role="radiogroup" aria-label="Sistemas electorales">
           <button type="button" class="preset" role="radio" aria-checked="false" data-id="actual">
             <span class="preset-title">Sistema actual</span
-            ><span class="preset-blurb">D'Hondt en cada provincia, con un 3 % mínimo.</span>
+            ><span class="preset-blurb"
+              >Cada provincia reparte sus propios escaños. Favorece a los partidos grandes y a las provincias
+              pequeñas.</span
+            >
           </button>
           <button type="button" class="preset" role="radio" aria-checked="false" data-id="proporcional">
-            <span class="preset-title">Un voto, un voto</span
-            ><span class="preset-blurb">Los 350 escaños se reparten con el voto de toda España, sin umbral.</span>
+            <span class="preset-title">Cada voto vale igual</span
+            ><span class="preset-blurb">Los 350 escaños, según el voto en toda España. Sin mínimo para entrar.</span>
           </button>
           <button type="button" class="preset" role="radio" aria-checked="false" data-id="proporcional5">
-            <span class="preset-title">Proporcional con 5 %</span
-            ><span class="preset-blurb">Reparto nacional, pero hace falta un 5 % para entrar.</span>
+            <span class="preset-title">Con listón del 5&nbsp;%</span
+            ><span class="preset-blurb"
+              >Reparto por toda España, pero quien no llega al 5&nbsp;% del voto se queda fuera.</span
+            >
           </button>
           <button type="button" class="preset" role="radio" aria-checked="false" data-id="ganador">
             <span class="preset-title">El ganador se lo lleva todo</span
@@ -114,7 +119,9 @@
           </button>
           <button type="button" class="preset" role="radio" aria-checked="false" data-id="mixto">
             <span class="preset-title">Mixto a la alemana</span
-            ><span class="preset-blurb">300 escaños por provincias y 50 nacionales que compensan.</span>
+            ><span class="preset-blurb"
+              >300 escaños por provincias y 50 más que acercan el resultado al voto de toda España.</span
+            >
           </button>
         </div>
 
@@ -168,30 +175,30 @@
           <summary>Ajustar a mano</summary>
           <form class="controls" id="controls">
             <label
-              >Reparto
+              >Fórmula de reparto
               <select name="method">
-                <option value="dhondt">D'Hondt</option>
-                <option value="sainte-lague">Sainte-Laguë</option>
+                <option value="dhondt">D'Hondt (la actual)</option>
+                <option value="sainte-lague">Sainte-Laguë (más proporcional)</option>
                 <option value="hare">Resto mayor (Hare)</option>
                 <option value="droop">Resto mayor (Droop)</option>
                 <option value="winner-takes-all">El ganador se lo lleva todo</option>
               </select>
             </label>
             <label
-              >Circunscripción
+              >Dónde se reparten los escaños
               <select name="districts">
-                <option value="province">Cada provincia</option>
-                <option value="national">Toda España</option>
+                <option value="province">En cada provincia</option>
+                <option value="national">En toda España</option>
               </select>
             </label>
             <label
-              >Umbral mínimo: <output name="pctOut">3 %</output>
+              >Mínimo de voto para entrar: <output name="pctOut">3&nbsp;%</output>
               <input type="range" name="pct" min="0" max="15" step="0.5" />
             </label>
             <label
-              >Umbral calculado sobre
+              >Ese mínimo se cuenta en
               <select name="scope">
-                <option value="district">Cada circunscripción</option>
+                <option value="district">Cada provincia</option>
                 <option value="national">Toda España</option>
               </select>
             </label>
@@ -257,11 +264,17 @@
 
       <section class="fair" aria-labelledby="fair-title">
         <h2 class="section-title" id="fair-title">¿Cuánto se parecen escaños y votos?</h2>
+        <p class="fair-verdict" id="fair-verdict">&nbsp;</p>
         <div class="fair-grid" id="fair"></div>
         <p class="note">
-          <a href="https://es.wikipedia.org/wiki/%C3%8Dndice_de_Gallagher" target="_blank" rel="noopener"
-            >Índice de Gallagher</a
-          >: 0 sería un Congreso idéntico al reparto de votos. Cuanto más alto, más se aleja.
+          Distancia entre escaños y votos: 0 sería un Congreso idéntico al reparto de votos; cuanto más alta, más se
+          aleja.
+          <span class="fine"
+            >Calculada con el
+            <a href="https://es.wikipedia.org/wiki/%C3%8Dndice_de_Gallagher" target="_blank" rel="noopener"
+              >índice de Gallagher</a
+            >.</span
+          >
         </p>
       </section>
     </main>

@@ -16,8 +16,14 @@ export function normalizeSeats(s: Seats): Seats | undefined {
   return s.provincial === OFFICIAL.provincial && s.national === 0 && s.minimum === OFFICIAL.minimum ? undefined : s;
 }
 
-/** Total slider: keep the national seats (capped), resize the province part. */
-export function withTotal(s: Seats, total: number): Seats {
+/**
+ * Total slider: keep the national seats (capped), resize the province part.
+ * With `lockedProvincial` (elections without population data, see effectiveSeats) the provinces can't
+ * change, so the slider moves the national seats on top of them instead; it never goes below the lock.
+ */
+export function withTotal(s: Seats, total: number, lockedProvincial?: number): Seats {
+  if (lockedProvincial !== undefined)
+    return { ...s, provincial: lockedProvincial, national: Math.max(0, total - lockedProvincial) };
   const national = Math.min(s.national, total);
   return snap({ ...s, provincial: total - national, national });
 }

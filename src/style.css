@@ -374,7 +374,9 @@ input {
 .preset {
   text-align: left;
   cursor: pointer;
+  position: relative;
   display: grid;
+  align-content: start;
   gap: 4px;
   border: 2px solid var(--rule);
   border-radius: 14px;
@@ -396,12 +398,21 @@ input {
   border-color: var(--ink);
   background: var(--paper-2);
 }
-.preset[aria-checked="true"] .preset-title::after {
-  content: " ●";
-  color: var(--accent);
+/* The selection dot sits in the corner, out of the text flow: (de)selecting a card must never change its
+   height, or the sliders below jump under the finger (moving one deselects the preset). */
+.preset[aria-checked="true"]::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent);
 }
 .preset-title {
   font: 700 1.02rem/1.15 var(--display);
+  padding-right: 12px;
 }
 .preset-blurb {
   color: var(--ink-2);
@@ -876,6 +887,14 @@ td .bar {
 }
 .stat {
   display: grid;
+}
+.fair-verdict {
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+.fine {
+  font-size: 0.85em;
+  color: var(--ink-3);
 }
 .stat-num {
   font: 800 2.6rem/1 var(--body);

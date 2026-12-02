@@ -25,6 +25,21 @@ describe("withTotal: the total slider keeps the national seats and resizes the p
   });
 });
 
+describe("withTotal with locked provinces (elections without population data)", () => {
+  it("from the official chamber, it adds national seats on top of the 350", () => {
+    expect(withTotal(S(350, 0), 380, 350)).toEqual(S(350, 30));
+  });
+  it("it can take national seats away again", () => {
+    expect(withTotal(S(350, 50), 370, 350)).toEqual(S(350, 20));
+  });
+  it("it never goes below the locked provinces", () => {
+    expect(withTotal(S(350, 20), 320, 350)).toEqual(S(350, 0));
+  });
+  it("a stored province split that the lock overrides is replaced by the lock", () => {
+    expect(withTotal(S(300, 50), 390, 350)).toEqual(S(350, 40));
+  });
+});
+
 describe("withSplit: the divider moves seats between the two parts, total fixed", () => {
   it("350 total, divider at 300 → 300 + 50", () => {
     expect(withSplit(S(350, 0), 300)).toEqual(S(300, 50));

@@ -28,17 +28,16 @@ const SVG = "http://www.w3.org/2000/svg";
 const HEMI_PAD = 0.06;
 const HEMI_VIEWBOX = `${-1 - HEMI_PAD} ${-1 - HEMI_PAD} ${2 + 2 * HEMI_PAD} ${1 + 2 * HEMI_PAD}`;
 
-const PRESETS: { id: string; title: string; blurb: string; scenario: Omit<Scenario, "grouping"> }[] = [
+// Titles appear in the eyebrow and the share text; the card descriptions live in index.html.
+const PRESETS: { id: string; title: string; scenario: Omit<Scenario, "grouping"> }[] = [
   {
     id: "actual",
     title: "Sistema actual",
-    blurb: "D'Hondt en cada provincia, con un 3 % mínimo.",
     scenario: { method: "dhondt", districts: "province", threshold: { pct: 3, scope: "district" } },
   },
   {
     id: "proporcional",
-    title: "Un voto, un voto",
-    blurb: "Los 350 escaños se reparten con el voto de toda España, sin umbral.",
+    title: "Cada voto vale igual",
     scenario: {
       method: "dhondt",
       districts: "province",
@@ -48,8 +47,7 @@ const PRESETS: { id: string; title: string; blurb: string; scenario: Omit<Scenar
   },
   {
     id: "proporcional5",
-    title: "Proporcional con 5 %",
-    blurb: "Reparto nacional, pero hace falta un 5 % para entrar.",
+    title: "Con listón del 5\u00a0%",
     scenario: {
       method: "dhondt",
       districts: "province",
@@ -60,13 +58,11 @@ const PRESETS: { id: string; title: string; blurb: string; scenario: Omit<Scenar
   {
     id: "ganador",
     title: "El ganador se lo lleva todo",
-    blurb: "Quien gana una provincia se queda todos sus escaños.",
     scenario: { method: "winner-takes-all", districts: "province", threshold: { pct: 0, scope: "district" } },
   },
   {
     id: "mixto",
     title: "Mixto a la alemana",
-    blurb: "300 escaños por provincias y 50 nacionales que compensan.",
     scenario: {
       method: "dhondt",
       districts: "province",
@@ -194,7 +190,7 @@ function bindControls() {
     const f = new FormData(form);
     const pct = Number(f.get("pct"));
     const minimum = Number(f.get("minimum") ?? seatsOf(state.scenario.seats).minimum);
-    (form.elements.namedItem("pctOut") as HTMLOutputElement).textContent = `${nf.format(pct)} %`;
+    (form.elements.namedItem("pctOut") as HTMLOutputElement).textContent = `${nf.format(pct)}\u00a0%`;
     setState(
       {
         ...state,
@@ -214,8 +210,11 @@ function bindControls() {
   chamber.addEventListener("input", (ev) => {
     const target = ev.target as HTMLInputElement;
     const current = seatsOf(state.scenario.seats);
+    const { eff, lockedProvinces } = chamberLock();
     const next =
-      target.name === "total" ? withTotal(current, Number(target.value)) : withSplit(current, Number(target.value));
+      target.name === "total"
+        ? withTotal(current, Number(target.value), lockedProvinces ? eff.provincial : undefined)
+        : withSplit(current, Number(target.value));
     setState({ ...state, scenario: { ...state.scenario, seats: normalizeSeats(next) } }, false);
   });
   $("#share").addEventListener("click", async () => {
@@ -284,27 +283,37 @@ function toast(msg: string) {
   setTimeout(() => t.classList.remove("on"), 1800);
 }
 
+/** The chamber the engine will actually use for this election. Without population data the provinces
+ *  keep their official seats (effectiveSeats). Until the data arrives, nothing is locked. */
+function chamberLock() {
+  const s = state.scenario;
+  const hasPop = !dataReady || !!populationFor(state.election);
+  const eff = seatsOf(effectiveSeats(s.seats, hasPop));
+  return { hasPop, eff, lockedProvinces: !hasPop && eff.provincial !== 0 };
+}
+
 function syncControls() {
   const s = state.scenario;
   const form = $<HTMLFormElement>("#controls");
   (form.elements.namedItem("method") as HTMLSelectElement).value = s.method;
   (form.elements.namedItem("districts") as HTMLSelectElement).value = s.districts;
   (form.elements.namedItem("pct") as HTMLInputElement).value = String(s.threshold.pct);
-  (form.elements.namedItem("pctOut") as HTMLOutputElement).textContent = `${nf.format(s.threshold.pct)} %`;
+  (form.elements.namedItem("pctOut") as HTMLOutputElement).textContent = `${nf.format(s.threshold.pct)}\u00a0%`;
   (form.elements.namedItem("scope") as HTMLSelectElement).value = s.threshold.scope;
   (form.elements.namedItem("grouping") as HTMLSelectElement).value = s.grouping;
   (form.elements.namedItem("minimum") as HTMLSelectElement).value = String(seatsOf(s.seats).minimum);
-  // Chamber block: what the engine will actually use for this election.
-  // Until the data arrives, don't lock anything: assume population exists.
-  const hasPop = !dataReady || !!populationFor(state.election);
-  const eff = seatsOf(effectiveSeats(s.seats, hasPop));
+  const { hasPop, eff, lockedProvinces } = chamberLock();
   const total = eff.provincial + eff.national;
-  const lockedProvinces = !hasPop && eff.provincial !== 0;
   const totalInput = $<HTMLInputElement>("#total"),
     split = $<HTMLInputElement>("#split");
-  totalInput.min = String(lockedProvinces ? eff.provincial : MIN_TOTAL);
+  // Same 300–400 scale for every election, so 350 always sits in the same place. When the provinces are
+  // locked, values below them snap back (withTotal) and the hint says why.
+  totalInput.min = String(MIN_TOTAL);
   totalInput.max = String(MAX_TOTAL);
   totalInput.value = String(total);
+  $("#total-hint").textContent = lockedProvinces
+    ? `La Constitución permite entre ${MIN_TOTAL} y ${MAX_TOTAL}; en esta elección, desde ${eff.provincial}.`
+    : `La Constitución permite entre ${MIN_TOTAL} y ${MAX_TOTAL}.`;
   $("#chamber output[name=totalOut]").textContent = String(total);
   split.max = String(total);
   split.value = String(eff.provincial);
@@ -542,7 +551,7 @@ function renderHemicycle(
   if (slots.some((x) => x.national)) {
     const s = document.createElement("span");
     s.className = "legend-item";
-    s.innerHTML = `<i class="ring"></i>escaño nacional (compensatorio)`;
+    s.innerHTML = `<i class="ring"></i>escaño nacional (de toda España)`;
     legend.append(s);
   }
   const more = document.createElement("button");
@@ -661,6 +670,16 @@ function renderFairness(
 ) {
   const scenario = gallagher(votes, seats);
   const real = gallagher(votes, official);
+  // Compare what the reader sees: one decimal
+  const [a, b] = [Math.round(scenario * 10), Math.round(real * 10)];
+  $("#fair-verdict").textContent =
+    a === b
+      ? sameScenario(CURRENT_SYSTEM, state.scenario)
+        ? "Así de lejos quedaron escaños y votos con las reglas reales."
+        : "Igual de parecido a los votos que con las reglas reales."
+      : a < b
+        ? "Con estas reglas, el Congreso se parece más a los votos que con las reales."
+        : "Con estas reglas, el Congreso se parece menos a los votos que con las reales.";
   $("#fair").innerHTML = `
     <div class="stat"><span class="stat-num">${nf1.format(scenario)}</span><span class="stat-label">con estas reglas</span></div>
     <div class="stat muted"><span class="stat-num">${nf1.format(real)}</span><span class="stat-label">con las reglas reales</span></div>`;
