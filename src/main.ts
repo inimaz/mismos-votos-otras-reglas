@@ -1,6 +1,7 @@
 import { biggestSwings, majorityThreshold, minimalRangeCoalitions, seatRows, type SeatRow } from "./app/analysis";
 import { effectiveSeats, MAX_TOTAL, MIN_TOTAL, normalizeSeats, seatsOf, withSplit, withTotal } from "./app/chamber";
 import { hemicycleLayout, seatSlots, seatsToAnimate } from "./app/hemicycle";
+import { changeShare, provinceViews, type ProvinceView } from "./app/map";
 import { seatColor, seatLabel, seatLr, type Family } from "./app/labels";
 import { decodeState, encodeState, type AppState } from "./app/url";
 import {
@@ -75,6 +76,13 @@ const PRESETS: { id: string; title: string; blurb: string; scenario: Omit<Scenar
   },
 ];
 
+interface MapDoc {
+  viewBox: string;
+  inset: { x: number; y: number; w: number; h: number };
+  provinces: { code: number; name: string; d: string; marker?: { cx: number; cy: number; r: number } }[];
+}
+type MapMode = "winner" | "change";
+
 interface PopulationDoc {
   years: Record<string, Record<string, number>>;
 }
@@ -87,6 +95,9 @@ let families: Record<string, Family> = {};
 let populationDoc: PopulationDoc = { years: {} };
 let apportionmentDoc: ApportionmentDoc = { elections: {} };
 let dataReady = false;
+let mapDoc: MapDoc | null = null;
+let mapMode: MapMode = "winner";
+let lastMap: (() => void) | null = null; // redraws the map for the latest scenario (mode switch)
 
 /** Official population used for this election's seat apportionment, if we have a verified one. */
 function populationFor(electionId: string): Record<string, number> | undefined {
@@ -298,6 +309,8 @@ async function render(animate = false) {
   const lrOf = (id: string) => seatLr(id, g, families, election.parties);
   renderCoalitions(result.national, quota, label, color, lrOf);
   renderFairness(votes, result.national, official);
+  lastMap = () => renderMap(election, provinceViews(election, result, g), result.nationalSeats, label, color);
+  lastMap();
 }
 
 function renderHeadline(
@@ -554,6 +567,183 @@ function renderFairness(
     <div class="stat muted"><span class="stat-num">${nf1.format(real)}</span><span class="stat-label">con las reglas reales</span></div>`;
 }
 
+// ---------- map ----------
+
+/** Draw the province shapes once; renderMap only recolours them. */
+function buildMap(doc: MapDoc) {
+  const svg = $<SVGSVGElement>("#map");
+  svg.setAttribute("viewBox", doc.viewBox);
+  const shapes = document.createElementNS(SVG, "g");
+  shapes.classList.add("provinces");
+  for (const p of doc.provinces) {
+    const path = document.createElementNS(SVG, "path");
+    path.setAttribute("d", p.d);
+    path.dataset.code = String(p.code);
+    shapes.append(path);
+    if (p.marker) {
+      const c = document.createElementNS(SVG, "circle");
+      c.setAttribute("cx", String(p.marker.cx));
+      c.setAttribute("cy", String(p.marker.cy));
+      c.setAttribute("r", String(p.marker.r));
+      c.dataset.code = String(p.code);
+      c.classList.add("marker");
+      shapes.append(c);
+    }
+  }
+  const frame = document.createElementNS(SVG, "rect");
+  frame.classList.add("inset");
+  for (const [k, v] of Object.entries(doc.inset))
+    frame.setAttribute(k === "w" ? "width" : k === "h" ? "height" : k, String(v));
+  frame.setAttribute("rx", "6");
+  const hi = document.createElementNS(SVG, "g");
+  hi.classList.add("hi");
+  svg.replaceChildren(frame, shapes, hi);
+
+  for (const b of document.querySelectorAll<HTMLButtonElement>("#map-mode button"))
+    b.addEventListener("click", () => {
+      mapMode = b.dataset.mode as MapMode;
+      for (const o of document.querySelectorAll("#map-mode button")) o.setAttribute("aria-checked", String(o === b));
+      lastMap?.();
+    });
+}
+
+function seatList(seats: Record<string, number>, label: (id: string) => string): string {
+  return Object.entries(seats)
+    .filter(([, n]) => n > 0)
+    .sort(([, a], [, b]) => b - a)
+    .map(([id, n]) => `${label(id)} ${n}`)
+    .join(" · ");
+}
+
+function renderMap(
+  election: Election,
+  views: Map<number, ProvinceView>,
+  nationalSeats: Record<string, number>,
+  label: (id: string) => string,
+  color: (id: string) => string,
+) {
+  if (!mapDoc) return;
+  const svg = $<SVGSVGElement>("#map");
+  const names = new Map(election.provinces.map((p) => [p.code, p.name]));
+  /** [fill, opacity]. Opacity over the paper keeps the party's own hue (a colour mix shifted PP to teal). */
+  const fillOf = (v: ProvinceView | undefined): [string, number] => {
+    if (!v) return ["var(--paper-2)", 1];
+    if (mapMode === "winner") return [v.winner ? color(v.winner) : "var(--paper-2)", 1];
+    // Changes vs the real result: colour of the party that gains most here, stronger when more seats change.
+    const share = changeShare(v);
+    if (share === 0) return ["var(--paper-2)", 1];
+    return [v.gainer ? color(v.gainer) : "var(--ink-3)", 0.25 + 0.75 * share];
+  };
+  for (const el of svg.querySelectorAll<SVGElement>(".provinces [data-code]")) {
+    const [fill, opacity] = fillOf(views.get(Number(el.dataset.code)));
+    el.style.fill = fill;
+    el.style.fillOpacity = String(opacity);
+  }
+
+  // Note above the map
+  const nat = Object.values(nationalSeats).reduce((a, b) => a + b, 0);
+  const note = $("#map-note");
+  if (views.size === 0)
+    note.textContent = "Con un reparto nacional, los escaños no salen de ninguna provincia: no hay nada que pintar.";
+  else if (mapMode === "winner")
+    note.textContent =
+      "Cada provincia, del color del partido con más escaños en ella." +
+      (nat ? ` Los ${nat} escaños nacionales no son de ninguna provincia.` : "");
+  else
+    note.textContent =
+      "Diferencia con el resultado real: cada provincia, del color del partido que más escaños gana en ella. Cuanto más intenso, más escaños cambian." +
+      (nat ? ` Sin contar los ${nat} nacionales.` : "");
+
+  // Legend
+  const legend = $("#map-legend");
+  if (views.size === 0) legend.innerHTML = "";
+  else if (mapMode === "winner") {
+    const count = new Map<string, number>();
+    for (const v of views.values()) if (v.winner) count.set(v.winner, (count.get(v.winner) ?? 0) + 1);
+    legend.innerHTML =
+      `<span class="muted">Provincias ganadas:</span>` +
+      [...count.entries()]
+        .sort(([, a], [, b]) => b - a)
+        .map(
+          ([id, n]) =>
+            `<span class="legend-item"><i style="background:${color(id)}"></i>${label(id)} <b>${n}</b></span>`,
+        )
+        .join("");
+  } else {
+    const changed = [...views.values()].reduce((a, v) => a + v.changed, 0);
+    const provinces = [...views.values()].filter((v) => v.changed > 0).length;
+    const count = new Map<string, number>();
+    for (const v of views.values()) if (v.gainer) count.set(v.gainer, (count.get(v.gainer) ?? 0) + 1);
+    legend.innerHTML =
+      changed === 0
+        ? `<span class="muted">Ningún escaño cambia de partido respecto al resultado real.</span>`
+        : `<span class="muted">Respecto al real, ${nf.format(changed)} ${changed === 1 ? "escaño cambia" : "escaños cambian"} de partido en ${provinces} ${provinces === 1 ? "provincia" : "provincias"}.${count.size ? " Quién gana escaños, y en cuántas provincias:" : ""}</span>` +
+          [...count.entries()]
+            .sort(([, a], [, b]) => b - a)
+            .map(
+              ([id, n]) =>
+                `<span class="legend-item"><i style="background:${color(id)}"></i>${label(id)} <b>${n}</b></span>`,
+            )
+            .join("") +
+          ([...views.values()].some((v) => v.changed > 0 && !v.gainer)
+            ? `<span class="legend-item"><i style="background:var(--ink-3)"></i>solo pierde escaños</span>`
+            : "") +
+          `<span class="legend-item"><span class="ramp" aria-hidden="true"></span>pocos → todos sus escaños</span>`;
+  }
+
+  // Hover / tap: outline the province and show its seats.
+  const tip = $("#map-tip");
+  const hi = svg.querySelector<SVGGElement>("g.hi")!;
+  let current: number | null = null;
+  const clear = () => {
+    current = null;
+    tip.hidden = true;
+    hi.replaceChildren();
+  };
+  const place = (ev: PointerEvent) => {
+    const box = svg.parentElement!.getBoundingClientRect();
+    const half = Math.min(tip.offsetWidth, box.width) / 2 + 4; // keep the whole tooltip inside the map
+    tip.style.left = `${Math.min(Math.max(ev.clientX - box.left, half), box.width - half)}px`;
+    tip.style.top = `${ev.clientY - box.top}px`;
+  };
+  svg.onpointerover = (ev) => {
+    const el = (ev.target as Element).closest<SVGElement>("[data-code]");
+    if (!el) return clear();
+    const code = Number(el.dataset.code);
+    if (code !== current) {
+      current = code;
+      hi.replaceChildren(
+        ...[...svg.querySelectorAll<SVGElement>(`.provinces [data-code="${code}"]`)].map(
+          (o) => o.cloneNode(false) as SVGElement,
+        ),
+      );
+      const v = views.get(code);
+      const total = v ? Object.values(v.seats).reduce((a, b) => a + b, 0) : 0;
+      let html = `<b>${names.get(code) ?? ""}</b>`;
+      if (v) {
+        html += ` · ${total} ${total === 1 ? "escaño" : "escaños"}<br>${seatList(v.seats, label) || "nadie"}`;
+        // Same notation as the table's "Cambio" column.
+        const diff =
+          v.deltas.length === 0
+            ? `<span class="tip-muted">= igual que el resultado real</span>`
+            : `<span class="tip-muted">vs. real:</span> ` +
+              v.deltas.map((x) => `${label(x.id)} ${x.delta > 0 ? "▲ +" : "▼ −"}${Math.abs(x.delta)}`).join(" · ");
+        html += `<br>${diff}`;
+        if (v.winner !== v.officialWinner && v.officialWinner)
+          html += `<br><span class="tip-muted">Antes ganaba ${label(v.officialWinner)}</span>`;
+      }
+      tip.innerHTML = html;
+      tip.hidden = false;
+    }
+    place(ev);
+  };
+  svg.onpointermove = (ev) => {
+    if (current !== null) place(ev);
+  };
+  svg.onpointerleave = clear;
+  clear();
+}
+
 // ---------- boot ----------
 
 async function boot() {
@@ -563,6 +753,7 @@ async function boot() {
   $<SVGSVGElement>("#hemicycle").setAttribute("viewBox", HEMI_VIEWBOX);
   syncControls();
   void loadElection(state.election); // start fetching the election in parallel
+  const mapReady = getJSON<MapDoc>("map/provinces.json"); // the map is drawn when it arrives
   [index, families] = await Promise.all([
     getJSON<IndexEntry[]>("congreso/index.json"),
     getJSON<Record<string, Family>>("congreso/families.json"),
@@ -572,6 +763,11 @@ async function boot() {
     getJSON<ApportionmentDoc>("congreso/apportionment.json"),
   ]);
   dataReady = true;
+  void mapReady.then((doc) => {
+    mapDoc = doc;
+    buildMap(doc);
+    lastMap?.();
+  });
   if (!index.some((e) => e.id === state.election)) state = { ...state, election: index[index.length - 1]!.id };
   buildChips();
   window.addEventListener("hashchange", () => {

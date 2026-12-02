@@ -191,6 +191,22 @@
         </table>
       </section>
 
+      <section class="map" aria-labelledby="map-title">
+        <div class="map-head">
+          <h2 class="section-title" id="map-title">Provincia a provincia</h2>
+          <div class="seg" id="map-mode" role="radiogroup" aria-label="Qué colorea el mapa">
+            <button type="button" role="radio" data-mode="winner" aria-checked="true">Quién gana</button>
+            <button type="button" role="radio" data-mode="change" aria-checked="false">Cambios vs. real</button>
+          </div>
+        </div>
+        <p class="note" id="map-note">&nbsp;</p>
+        <div class="map-wrap">
+          <svg class="map-svg" id="map" role="img" aria-label="Mapa de provincias"></svg>
+          <div class="tooltip map-tip" id="map-tip" hidden></div>
+        </div>
+        <div class="map-legend" id="map-legend"></div>
+      </section>
+
       <section class="govern" aria-labelledby="govern-title">
         <h2 class="section-title" id="govern-title">¿Quién podría gobernar?</h2>
         <p class="note" id="govern-note"></p>
@@ -217,7 +233,8 @@
       datos modificados. Elecciones generales 1977–2023. Los escenarios son simulaciones, no resultados oficiales. La
       agrupación de partidos y sus posiciones izquierda–derecha son elaboración propia. Población: elaboración propia
       con datos extraídos del sitio web del INE: <a href="https://www.ine.es">www.ine.es</a> (cifras oficiales del
-      Padrón, 1996–2022). Proyecto independiente, sin relación con el Ministerio del Interior ni con el INE.
+      Padrón, 1996–2022). Mapa: © <a href="https://www.ign.es">Instituto Geográfico Nacional</a> (CC BY 4.0), vía
+      es-atlas. Proyecto independiente, sin relación con el Ministerio del Interior, el INE ni el IGN.
     </footer>
     <script type="module" src="/src/main.ts"></script>
   </body>

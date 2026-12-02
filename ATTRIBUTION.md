@@ -25,6 +25,13 @@ The original files are kept unmodified in `raw/datosgob/`.
 - Reuse conditions: INE legal notice, https://ine.es/dyngs/AYU/es/index.htm?cid=125 (citation as above, mention of the data date, no endorsement).
 - `data/population.json` keeps only the province totals. `data/congreso/apportionment.json` (our own work) records which year's figures each election used. INE 1 May 1996 figures stand in for the 1 Jan 1995 ones used in 1996, which aren't in the API; they reproduce the same seats.
 
+## Map / Mapa
+
+**© Instituto Geográfico Nacional (IGN)**, province boundaries (recintos provinciales from the _Líneas límite municipales_), via the pre-built TopoJSON in es-atlas 0.6.0 (https://github.com/martgnz/es-atlas).
+
+- Licence / Licencia: **CC BY 4.0**, https://creativecommons.org/licenses/by/4.0/ (IGN conditions: https://www.ign.es/resources/licencia/Condiciones_licenciaUso_IGN.pdf)
+- The original file is kept unmodified in `raw/ign/`. `data/map/provinces.json` is derived and modified by `pipeline/build_map.py`: projected, the Canary Islands moved into an inset, islets under 4 km² dropped, coordinates rounded.
+
 ## Changes made / Cambios realizados
 
 The data in `data/` **is derived from the source and modified**:

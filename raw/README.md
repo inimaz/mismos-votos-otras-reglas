@@ -15,11 +15,18 @@ That server doesn't send its intermediate certificate, so plain `curl` fails TLS
 intermediate from `http://www.cert.fnmt.es/certs/ACCOMP.crt` (DER → PEM), check that it chains to the
 system's trusted FNMT root, then pass it plus the system CAs with `--cacert`. Don't use `-k`.
 
+## `ign/` — province boundaries (used)
+`provinces.topojson` is `es/provinces.json` from the npm package `es-atlas` 0.6.0 (code MIT, by Martín
+González), copied unmodified on 2026-12-02 (sha256 `46006b08bc75c8c07caeadbd27cf2c7a526f77ec62966dca515498925db26e47`).
+es-atlas builds it from the IGN *Líneas límite municipales* (recintos provinciales, ETRS89 + REGCAN95),
+simplified (1e-4) and quantized (1e4). Licence of the data: IGN, CC BY 4.0. Ids are INE province codes;
+id 54 (territory not attached to any province) is dropped by `pipeline/build_map.py`.
+
 ## Municipality / polling-station data (not downloaded yet)
 `https://infoelectoral.interior.gob.es/estaticos/docxl/apliextr/<TT><YYYYMM>_MUNI.zip`
 (TT = 02 Congreso, 03 Senado; full list in `URLS.txt`). The site is behind a Cloudflare bot check,
 so the files have to be downloaded in a browser. They're only needed for the single-member
-districts (phase 6).
+districts (phase 6b, optional).
 
 ## Known anomalies in the official data
 Found by the data tests (`tests/test_data_congreso.py`). None of them changes any official seat count.

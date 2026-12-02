@@ -144,7 +144,7 @@ input {
   gap: clamp(28px, 5vw, 56px) clamp(24px, 4vw, 64px);
   padding: clamp(20px, 3vw, 36px) var(--gutter) 48px;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-areas: "hero" "rules" "results" "govern" "fair";
+  grid-template-areas: "hero" "rules" "results" "map" "govern" "fair";
 }
 .hero {
   grid-area: hero;
@@ -164,7 +164,7 @@ input {
 @media (min-width: 960px) {
   .stage {
     grid-template-columns: minmax(0, 1.35fr) minmax(320px, 1fr);
-    grid-template-areas: "hero rules" "results govern" "results fair";
+    grid-template-areas: "hero rules" "results govern" "results fair" "results map";
     align-items: start;
   }
 }
@@ -753,4 +753,114 @@ td .bar {
     transition-duration: 0.01ms !important;
     transition-delay: 0s !important;
   }
+}
+
+/* ---------- map ---------- */
+.map {
+  grid-area: map;
+}
+.map-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+.seg {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--paper-2);
+  margin-bottom: 14px;
+}
+.seg button {
+  font: 600 0.85rem/1 var(--body);
+  color: var(--ink-2);
+  background: none;
+  border: 0;
+  padding: 7px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.seg button[aria-checked="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.seg button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+/* Two lines reserved: switching mode or scenario must not move the map */
+#map-note {
+  min-height: 2.8em;
+}
+.map-wrap {
+  position: relative;
+}
+.map-svg {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  aspect-ratio: 931.7 / 990.7;
+  height: auto;
+  margin: 0 auto;
+  touch-action: manipulation;
+}
+.map-svg .provinces path,
+.map-svg .provinces circle {
+  fill: var(--paper-2);
+  stroke: var(--paper);
+  stroke-width: 1.2;
+  stroke-linejoin: round;
+  fill-rule: evenodd;
+  transition:
+    fill 0.35s var(--ease),
+    fill-opacity 0.35s var(--ease);
+  cursor: pointer;
+}
+.map-svg .provinces circle.marker {
+  stroke: var(--ink-3);
+  stroke-width: 1;
+}
+.map-svg .hi * {
+  fill: none !important;
+  stroke: var(--ink);
+  stroke-width: 2.5;
+  pointer-events: none;
+}
+.map-svg .inset {
+  fill: none;
+  stroke: var(--rule);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+}
+.map-tip {
+  white-space: normal;
+  width: max-content;
+  max-width: 240px;
+  font-weight: 500;
+  line-height: 1.35;
+  z-index: 2;
+}
+.map-tip b {
+  font-weight: 700;
+}
+.tip-muted {
+  opacity: 0.75;
+  font-size: 0.8rem;
+}
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  margin-top: 12px;
+  font-size: 0.88rem;
+  min-height: 1.6em;
+}
+.ramp {
+  width: 96px;
+  height: 10px;
+  border-radius: 5px;
+  background: linear-gradient(to right, color-mix(in oklch, var(--ink-3) 25%, var(--paper-2)), var(--ink-3));
 }
