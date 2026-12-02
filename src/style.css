@@ -234,7 +234,6 @@ input {
   overflow: visible;
 }
 .hemicycle circle {
-  transition: opacity 0.2s var(--ease);
   transform-box: fill-box;
   transform-origin: center;
   stroke: var(--paper);
@@ -245,12 +244,25 @@ input {
 .hemicycle circle.changed {
   transition:
     fill 0.3s ease-out var(--delay, 0ms),
-    stroke 0.3s ease-out var(--delay, 0ms),
-    opacity 0.2s var(--ease);
+    stroke 0.3s ease-out var(--delay, 0ms);
 }
 
-.hemicycle circle.dim {
-  opacity: 0.22;
+/* Hover: a paper veil over all seats (same look as dimming them to 22 %), with the hovered
+   party's seats copied above it. Only this one element fades. */
+.hemicycle .veil {
+  fill: var(--paper);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s var(--ease);
+}
+.hemicycle.focus .veil {
+  opacity: 0.78;
+}
+.hemicycle .hi {
+  pointer-events: none;
+}
+.hemicycle .hi circle {
+  transition: none;
 }
 .hemi-centre {
   position: absolute;

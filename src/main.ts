@@ -346,11 +346,29 @@ function renderHemicycle(
   const layout = hemicycleLayout(order.length);
   svg.setAttribute("viewBox", HEMI_VIEWBOX); // constant, so the page never moves when the seat count changes
   // Reuse circles: add or remove only the difference, then move them into place.
-  const circles = [...svg.querySelectorAll<SVGCircleElement>("circle")];
+  // Layers: all seats, then a paper-coloured veil, then copies of the hovered party's seats.
+  // Hover fades only the veil; fading ~350 circles at once dropped frames and looked like flicker.
+  let seatLayer = svg.querySelector<SVGGElement>("g.seats");
+  if (!seatLayer) {
+    seatLayer = document.createElementNS(SVG, "g");
+    seatLayer.classList.add("seats");
+    const veil = document.createElementNS(SVG, "rect");
+    veil.classList.add("veil");
+    const [vx, vy, vw, vh] = HEMI_VIEWBOX.split(" ");
+    veil.setAttribute("x", vx!);
+    veil.setAttribute("y", vy!);
+    veil.setAttribute("width", vw!);
+    veil.setAttribute("height", vh!);
+    const hi = document.createElementNS(SVG, "g");
+    hi.classList.add("hi");
+    svg.replaceChildren(seatLayer, veil, hi);
+  }
+  const hiLayer = svg.querySelector<SVGGElement>("g.hi")!;
+  const circles = [...seatLayer.querySelectorAll<SVGCircleElement>("circle")];
   while (circles.length > order.length) circles.pop()!.remove();
   while (circles.length < order.length) {
     const c = document.createElementNS(SVG, "circle");
-    svg.append(c);
+    seatLayer.append(c);
     circles.push(c);
   }
   layout.seats.forEach((pt, i) => {
@@ -384,22 +402,55 @@ function renderHemicycle(
     c.style.strokeWidth = String(national ? layout.seatRadius * 0.55 : 0.004);
     c.setAttribute("r", String(national ? layout.seatRadius * 0.72 : layout.seatRadius));
     c.dataset.id = id;
-    c.onpointerenter = (ev) => {
-      tip.hidden = false;
+  });
+
+  // Hover is handled once on the whole SVG, picking the seat nearest the pointer (within about
+  // one seat spacing). Gaps between seats therefore always belong to a seat, so the highlight
+  // never flashes off while moving along the arc, and it clears at once over empty space.
+  // Dimming only changes when the hovered party changes.
+  const reach = (layout.seatRadius * 2) ** 2;
+  let hovered: string | null = null;
+  const clearHover = () => {
+    hovered = null;
+    tip.hidden = true;
+    svg.classList.remove("focus"); // the copies stay until the veil has faded out (below)
+  };
+  svg.onpointermove = (ev) => {
+    const ctm = svg.getScreenCTM();
+    if (!ctm) return;
+    const pt = new DOMPoint(ev.clientX, ev.clientY).matrixTransform(ctm.inverse());
+    let best = -1;
+    let bestD = reach;
+    layout.seats.forEach((s, i) => {
+      const d = (s.x - pt.x) ** 2 + (s.y - pt.y) ** 2;
+      if (d < bestD) [best, bestD] = [i, d];
+    });
+    const id = best >= 0 ? order[best]! : null;
+    if (!id) {
+      if (hovered) clearHover();
+      return;
+    }
+    if (id !== hovered) {
+      hovered = id;
       const nat = nationalSeats[id] ?? 0;
       tip.textContent = `${label(id)} · ${seats[id]} escaños` + (nat ? ` (${nat} nacionales)` : "");
-      const box = svg.getBoundingClientRect();
-      tip.style.left = `${ev.clientX - box.left}px`;
-      tip.style.top = `${ev.clientY - box.top}px`;
+      tip.hidden = false;
       svg.classList.add("focus");
-      for (const o of circles) o.classList.toggle("dim", o.dataset.id !== id);
-    };
-    c.onpointerleave = () => {
-      tip.hidden = true;
-      svg.classList.remove("focus");
-      for (const o of circles) o.classList.remove("dim");
-    };
-  });
+      hiLayer.replaceChildren(
+        ...circles.filter((o) => o.dataset.id === id).map((o) => o.cloneNode(false) as SVGCircleElement),
+      );
+    }
+    const box = svg.getBoundingClientRect();
+    tip.style.left = `${ev.clientX - box.left}px`;
+    tip.style.top = `${ev.clientY - box.top}px`;
+  };
+  svg.onpointerleave = clearHover;
+  svg.querySelector<SVGRectElement>(".veil")!.ontransitionend = () => {
+    if (!svg.classList.contains("focus")) hiLayer.replaceChildren();
+  };
+  // Re-render: drop any highlight at once (the copies would show stale colours).
+  clearHover();
+  hiLayer.replaceChildren();
 
   const top = Object.entries(seats).sort(([, a], [, b]) => b - a)[0];
   const winner = top && top[1] >= quota;
