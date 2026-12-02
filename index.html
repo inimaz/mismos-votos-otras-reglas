@@ -83,13 +83,14 @@
     <main class="stage">
       <section class="hero" aria-labelledby="headline">
         <p class="eyebrow" id="eyebrow"></p>
-        <h2 class="headline" id="headline"><span>&nbsp;</span></h2>
+        <h2 class="headline" id="headline"><span class="loading">Cargando el Congreso…</span></h2>
         <figure class="hemicycle-wrap">
           <svg id="hemicycle" class="hemicycle" role="img" aria-labelledby="hemi-desc"></svg>
           <figcaption id="hemi-desc" class="hemi-centre"></figcaption>
           <div class="tooltip" id="tooltip" role="status" hidden></div>
         </figure>
         <div class="legend" id="legend"></div>
+        <p class="note hero-note" id="hero-note" hidden></p>
       </section>
 
       <section class="rules" aria-labelledby="rules-title">
@@ -232,7 +233,7 @@
           <thead>
             <tr>
               <th scope="col">Partido</th>
-              <th scope="col">Escenario</th>
+              <th scope="col" id="seats-col">Escenario</th>
               <th scope="col">Real</th>
               <th scope="col">Cambio</th>
             </tr>

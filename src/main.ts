@@ -8,6 +8,8 @@ import {
   CURRENT_SYSTEM,
   gallagher,
   nationalVotes,
+  differingProvinces,
+  officialResult,
   officialSeats,
   runScenario,
   type Election,
@@ -276,6 +278,22 @@ function bindMini() {
   $("#mini-share").addEventListener("click", () => $("#share").click());
 }
 
+/** First visit on the real rules: the four alternatives do one staggered lift, as a hint that they're the
+ *  thing to play with. Once per load; never after the user has touched anything (reduced motion: no-op via CSS). */
+function nudgePresets() {
+  if (!sameScenario(CURRENT_SYSTEM, state.scenario)) return;
+  const box = $("#presets");
+  const cancel = () => box.classList.remove("nudge");
+  window.setTimeout(() => {
+    if (!sameScenario(CURRENT_SYSTEM, state.scenario)) return;
+    box.classList.add("nudge");
+    box.addEventListener("animationend", (e) => {
+      if ((e.target as HTMLElement).dataset.id === "mixto") cancel();
+    });
+  }, 900);
+  box.addEventListener("pointerdown", cancel, { once: true });
+}
+
 function toast(msg: string) {
   const t = $("#toast");
   t.textContent = msg;
@@ -352,7 +370,20 @@ async function render(animate = false) {
   const population = populationFor(election.id);
   // Without verified population the provinces keep their official seats (see chamber.ts).
   const scenario = { ...state.scenario, seats: effectiveSeats(state.scenario.seats, !!population) };
-  const result = runScenario(election, scenario, population);
+  let result = runScenario(election, scenario, population);
+  // The real rules show the real result. Where the published votes don't reproduce it (a known case:
+  // Santa Cruz de Tenerife 1977, see pipeline/known_anomalies.json), say so instead of inventing a change.
+  let unreproduced: string[] = [];
+  if (sameScenario(CURRENT_SYSTEM, scenario)) {
+    const real = officialResult(election, g);
+    unreproduced = differingProvinces(result, real);
+    result = real;
+  }
+  const heroNote = $("#hero-note");
+  heroNote.hidden = unreproduced.length === 0;
+  heroNote.textContent = unreproduced.length
+    ? `Con los votos publicados, D'Hondt no reproduce el reparto oficial en ${unreproduced.join(", ")}: se muestra el resultado oficial.`
+    : "";
   const official = officialSeats(election, g);
   const votes = nationalVotes(election, g);
   const rows = seatRows(result.national, official);
@@ -392,7 +423,9 @@ function renderHeadline(
     (preset ? `«${preset.title}»` : "reglas a medida") + (totalSeats !== 350 ? ` y ${totalSeats} escaños` : "");
   if (!gainer && !loser) {
     const real = sameScenario(CURRENT_SYSTEM, state.scenario);
-    h.innerHTML = `<span>${real ? "Así quedó el Congreso." : "Con estas reglas, nada cambiaría."}</span>`;
+    h.innerHTML = real
+      ? `<span>Así quedó el Congreso.<span class="invite">¿Y si…?</span></span>`
+      : `<span>Con estas reglas, nada cambiaría.</span>`;
     shareSentence = real
       ? `Así quedó el Congreso el ${date}. ¿Y si las reglas fueran otras?`
       : `Elecciones del ${date}, con ${rules}: nada cambiaría.`;
@@ -607,6 +640,10 @@ function renderTable(
   color: (id: string) => string,
 ) {
   const tbody = $("#seat-table tbody");
+  // Nothing changes (the real rules): the Real and Cambio columns would only repeat the seats, so hide them.
+  const same = rows.every((r) => r.delta === 0);
+  $("#seat-table").classList.toggle("same", same);
+  $("#seats-col").textContent = same ? "Escaños" : "Escenario";
   const max = Math.max(1, ...rows.map((r) => Math.max(r.seats, r.official)));
   const totalVotes = Object.values(votes).reduce((a, b) => a + b, 0);
   tbody.innerHTML = rows
@@ -616,7 +653,7 @@ function renderTable(
       const delta =
         r.delta === 0
           ? `<span class="delta zero">=</span>`
-          : `<span class="delta ${r.delta > 0 ? "up" : "down"}">${r.delta > 0 ? "▲ +" : "▼ −"}${Math.abs(r.delta)}</span>`;
+          : `<span class="delta ${r.delta > 0 ? "up" : "down"}">${r.delta > 0 ? "▲&nbsp;+" : "▼&nbsp;−"}${Math.abs(r.delta)}</span>`;
       return `<tr>
       <th scope="row"><span class="swatch" style="background:${color(r.id)}"></span>${label(r.id)}<span class="vote-pct">${nf1.format(pct)} % votos</span></th>
       <td class="num"><span class="bar" style="--w:${(100 * r.seats) / max}%;--c:${color(r.id)}"></span><b>${r.seats}</b>${nationalSeats[r.id] ? `<span class="nat-count">${nationalSeats[r.id]} nac.</span>` : ""}</td>
@@ -897,6 +934,7 @@ async function boot() {
   });
   history.replaceState(null, "", `#${encodeState(state)}`);
   await render(false);
+  nudgePresets();
   $(".chip[aria-checked=true]")?.scrollIntoView({ inline: "center", block: "nearest" });
 }
 

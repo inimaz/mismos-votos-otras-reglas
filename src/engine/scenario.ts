@@ -33,7 +33,13 @@ export interface Scenario {
   districts: "province" | "national";
   /** district: % of each district's valid votes · national: % of national valid votes, applied everywhere */
   threshold: { pct: number; scope: "district" | "national" };
-  /** as-ran: each official list on its own · family: lists of the same family pooled per district */
+  /**
+   * as-ran: each official list on its own · family: lists of the same family reported together.
+   * Provinces always count the lists as they ran (each list needs the threshold and wins seats on its own,
+   * as in the real count) and only then add the seats up by family, so the current system reproduces the
+   * official result under either grouping. Family totals drive the national district, the national
+   * threshold and the national (compensatory) seats.
+   */
   grouping: Grouping;
   /**
    * Size and make-up of the chamber. Omitted = official seats per province, no national seats.
@@ -153,7 +159,7 @@ export function runScenario(election: Election, s: Scenario, population?: Record
             code: p.code,
             name: p.name,
             seats: perProvince[String(p.code)]!,
-            votes: votesBy(election, [p], s.grouping),
+            votes: votesBy(election, [p], "as-ran"), // per list, see Scenario.grouping
             valid: validOf(p),
           }));
         })();
@@ -161,13 +167,17 @@ export function runScenario(election: Election, s: Scenario, population?: Record
   const districts: DistrictResult[] = [];
   const national: Seats = {};
   for (const d of districtInputs) {
+    // Province votes are keyed by list; the national district is already keyed by grouping.
+    const key = (k: string) => (d.code === "national" ? k : keyOf(election, k, s.grouping));
     const eligible = passedNational
-      ? Object.fromEntries(Object.entries(d.votes).filter(([k]) => passedNational.has(k)))
+      ? Object.fromEntries(Object.entries(d.votes).filter(([k]) => passedNational.has(key(k))))
       : applyThreshold(d.votes, d.valid, s.threshold.pct);
     const a =
       Object.keys(eligible).length > 0 ? allocate(s.method, eligible, d.seats) : { seats: {}, lastSeatTie: false };
-    districts.push({ code: d.code, name: d.name, seatsAvailable: d.seats, seats: a.seats, lastSeatTie: a.lastSeatTie });
-    addInto(national, a.seats);
+    const seats: Seats = {};
+    for (const [k, n] of Object.entries(a.seats)) seats[key(k)] = (seats[key(k)] ?? 0) + n;
+    districts.push({ code: d.code, name: d.name, seatsAvailable: d.seats, seats, lastSeatTie: a.lastSeatTie });
+    addInto(national, seats);
   }
 
   let nationalSeats: Seats = {};
@@ -190,6 +200,29 @@ export function runScenario(election: Election, s: Scenario, population?: Record
 /** National vote totals per list or family. */
 export function nationalVotes(election: Election, grouping: Grouping): Votes {
   return votesBy(election, election.provinces, grouping);
+}
+
+/** The real result province by province, in the shape of a scenario result. */
+export function officialResult(election: Election, grouping: Grouping): ScenarioResult {
+  const districts: DistrictResult[] = election.provinces.map((p) => {
+    const seats: Seats = {};
+    for (const l of p.lists)
+      if (l.seats > 0) {
+        const k = keyOf(election, l.id, grouping);
+        seats[k] = (seats[k] ?? 0) + l.seats;
+      }
+    return { code: p.code, name: p.name, seatsAvailable: p.seats, seats, lastSeatTie: false };
+  });
+  const national = officialSeats(election, grouping);
+  const totalSeats = Object.values(national).reduce((a, b) => a + b, 0);
+  return { districts, national, nationalSeats: {}, totalSeats };
+}
+
+/** Names of the provinces whose seats differ between two results (e.g. a simulation and the official one). */
+export function differingProvinces(a: ScenarioResult, b: ScenarioResult): string[] {
+  const same = (x: Seats, y: Seats) => Object.keys({ ...x, ...y }).every((k) => (x[k] ?? 0) === (y[k] ?? 0));
+  const byCode = new Map(b.districts.map((d) => [d.code, d]));
+  return a.districts.filter((d) => !same(d.seats, byCode.get(d.code)?.seats ?? {})).map((d) => d.name);
 }
 
 /** The real result, keyed the same way as a scenario result. */

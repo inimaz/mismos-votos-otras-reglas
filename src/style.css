@@ -10,6 +10,10 @@
   --mark: oklch(90% 0.13 95);
   --prov: oklch(36% 0.04 265);
   --nat: oklch(68% 0.19 40);
+  --up: oklch(45% 0.12 150);
+  --up-bg: oklch(92% 0.06 150);
+  --down: oklch(48% 0.16 25);
+  --down-bg: oklch(92% 0.05 25);
   --display: "Bricolage Grotesque", "Figtree", system-ui, sans-serif;
   --body: "Figtree", system-ui, sans-serif;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -29,6 +33,10 @@
     --mark: oklch(45% 0.1 95);
     --prov: oklch(78% 0.02 265);
     --nat: oklch(74% 0.17 45);
+    --up: oklch(85% 0.12 150);
+    --up-bg: oklch(32% 0.06 150);
+    --down: oklch(84% 0.09 25);
+    --down-bg: oklch(33% 0.07 25);
     color-scheme: dark;
   }
 }
@@ -221,6 +229,22 @@ input {
     max-width: none;
   }
 }
+.headline .loading {
+  color: var(--ink-3);
+}
+/* "¿Y si…?" under the real result: an invitation pointing at the rules (right on desktop, below on mobile) */
+.headline .invite {
+  display: block;
+  color: var(--accent);
+}
+.headline .invite::after {
+  content: " ↓";
+}
+@media (min-width: 960px) {
+  .headline .invite::after {
+    content: " →";
+  }
+}
 .headline mark {
   background: linear-gradient(transparent 58%, var(--mark) 58%);
   color: inherit;
@@ -351,6 +375,11 @@ input {
   text-underline-offset: 3px;
   cursor: pointer;
 }
+.hero-note {
+  margin: 10px 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-3);
+}
 .legend-item {
   display: inline-flex;
   align-items: center;
@@ -406,6 +435,25 @@ input {
     border-color 0.2s var(--ease),
     transform 0.25s var(--ease),
     background 0.2s var(--ease);
+}
+/* One-time nudge on first load (nudgePresets): the alternatives lift in turn */
+.presets.nudge .preset:not(.preset-base) {
+  animation: nudge 0.7s var(--ease) both;
+}
+.presets.nudge .preset[data-id="proporcional5"] {
+  animation-delay: 0.08s;
+}
+.presets.nudge .preset[data-id="ganador"] {
+  animation-delay: 0.16s;
+}
+.presets.nudge .preset[data-id="mixto"] {
+  animation-delay: 0.24s;
+}
+@keyframes nudge {
+  40% {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+  }
 }
 .preset:hover {
   border-color: var(--ink-3);
@@ -866,6 +914,27 @@ td .bar {
 .delta.zero {
   color: var(--ink-3);
 }
+/* Gains and losses as pills; the ▲/▼ glyphs carry the meaning without colour */
+.delta.up,
+.delta.down {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+}
+.delta.up {
+  color: var(--up);
+  background: var(--up-bg);
+}
+.delta.down {
+  color: var(--down);
+  background: var(--down-bg);
+}
+/* The real rules: Real and Cambio would only repeat the seats */
+.seat-table.same th:nth-child(n + 3),
+.seat-table.same td:nth-child(n + 3) {
+  display: none;
+}
 
 /* ---------- coalitions ---------- */
 .coalitions {
@@ -1068,4 +1137,7 @@ td .bar {
   height: 10px;
   border-radius: 5px;
   background: linear-gradient(to right, color-mix(in oklch, var(--ink-3) 25%, var(--paper-2)), var(--ink-3));
+}
+.mini-headline .invite {
+  display: none;
 }

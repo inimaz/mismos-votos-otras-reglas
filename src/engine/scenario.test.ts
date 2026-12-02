@@ -1,6 +1,15 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { gallagher, nationalVotes, officialSeats, runScenario, CURRENT_SYSTEM, type Election } from "./scenario";
+import {
+  differingProvinces,
+  gallagher,
+  nationalVotes,
+  officialResult,
+  officialSeats,
+  runScenario,
+  CURRENT_SYSTEM,
+  type Election,
+} from "./scenario";
 
 /**
  * Tiny hand-made election: two provinces, three lists. PSC and PSOE are separate lists of the same family.
@@ -59,6 +68,36 @@ describe("runScenario", () => {
     expect(r.national).toEqual({ psoe: 3, pp: 2 });
   });
 
+  it("two lists of one family in the same province still compete separately (as in the real count)", () => {
+    // 3 seats, quotients 49, 28, 24.5, 23 → B, A1, B. Pooling A1+A2 (51) would give the family 2 seats instead.
+    const split: Election = {
+      id: "split",
+      date: "2000-01-01",
+      parties: {
+        A1: { name: "A1", siglas: "A1", family: "a" },
+        A2: { name: "A2", siglas: "A2", family: "a" },
+        B: { name: "B", siglas: "B", family: "b" },
+      },
+      provinces: [
+        {
+          code: 1,
+          name: "P",
+          seats: 3,
+          valid: 100,
+          lists: [
+            { id: "A1", votes: 28, seats: 1 },
+            { id: "A2", votes: 23, seats: 0 },
+            { id: "B", votes: 49, seats: 2 },
+          ],
+        },
+      ],
+    };
+    const r = runScenario(split, { ...CURRENT_SYSTEM, grouping: "family" });
+    expect(r.national).toEqual(officialSeats(split, "family"));
+    expect(r.national).toEqual({ a: 1, b: 2 });
+    expect(r.districts[0]!.seats).toEqual({ a: 1, b: 2 });
+  });
+
   it("national district: one D'Hondt over summed votes and all seats", () => {
     // family totals: psoe 95, pp 75, X 30 over 5 seats → 95, 75, 47.5, 37.5, 31.7 → psoe 3, pp 2
     const r = runScenario(TINY, { ...CURRENT_SYSTEM, districts: "national", grouping: "family" });
@@ -99,6 +138,36 @@ describe("runScenario", () => {
   it("officialSeats returns the real result in the same shape", () => {
     expect(officialSeats(TINY, "as-ran")).toEqual({ PSOE: 2, PP: 2, PSC: 1 });
     expect(officialSeats(TINY, "family")).toEqual({ psoe: 3, pp: 2 });
+  });
+
+  it("officialResult gives the real seats per province, and the current system reproduces it", () => {
+    const real = officialResult(TINY, "family");
+    expect(real.districts.map((d) => d.seats)).toEqual([
+      { psoe: 2, pp: 1 },
+      { psoe: 1, pp: 1 },
+    ]);
+    expect(real.national).toEqual({ psoe: 3, pp: 2 });
+    expect(real.totalSeats).toBe(5);
+    expect(differingProvinces(runScenario(TINY, { ...CURRENT_SYSTEM, grouping: "family" }), real)).toEqual([]);
+  });
+
+  it("differingProvinces names the provinces where the published votes don't give the official seats", () => {
+    // Official result says X won P1's third seat, which D'Hondt on these votes gives to PSOE
+    const odd: Election = {
+      ...TINY,
+      provinces: [
+        {
+          ...TINY.provinces[0]!,
+          lists: [
+            { id: "PSOE", votes: 50, seats: 1 },
+            { id: "PP", votes: 40, seats: 1 },
+            { id: "X", votes: 10, seats: 1 },
+          ],
+        },
+        TINY.provinces[1]!,
+      ],
+    };
+    expect(differingProvinces(runScenario(odd, CURRENT_SYSTEM), officialResult(odd, "as-ran"))).toEqual(["P1"]);
   });
 });
 
