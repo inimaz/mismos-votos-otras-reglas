@@ -98,6 +98,7 @@ let dataReady = false;
 let mapDoc: MapDoc | null = null;
 let mapMode: MapMode = "winner";
 let lastMap: (() => void) | null = null; // redraws the map for the latest scenario (mode switch)
+let shareSentence = ""; // plain-text headline with its election and rules, for the share sheet
 
 /** Official population used for this election's seat apportionment, if we have a verified one. */
 function populationFor(electionId: string): Record<string, number> | undefined {
@@ -219,15 +220,20 @@ function bindControls() {
   });
   $("#share").addEventListener("click", async () => {
     const url = location.href;
-    try {
-      if (navigator.share)
-        await navigator.share({ title: document.title, text: $("#headline").textContent ?? "", url });
-      else {
-        await navigator.clipboard.writeText(url);
-        toast("Enlace copiado");
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: document.title, text: shareSentence, url });
+        return;
+      } catch (err) {
+        if ((err as DOMException).name === "AbortError") return; // user closed the share sheet
+        // e.g. NotAllowedError on some desktops: fall through to the clipboard
       }
+    }
+    try {
+      await navigator.clipboard.writeText(`${shareSentence}\n${url}`);
+      toast("Texto y enlace copiados");
     } catch {
-      /* user cancelled */
+      toast("No se pudo copiar: copia la dirección del navegador");
     }
   });
 }
@@ -330,8 +336,15 @@ function renderHeadline(
     (totalSeats !== 350 ? ` · ${totalSeats} escaños` : "");
   const { gainer, loser } = biggestSwings(rows);
   const h = $("#headline");
+  const date = d.toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric" });
+  const rules =
+    (preset ? `«${preset.title}»` : "reglas a medida") + (totalSeats !== 350 ? ` y ${totalSeats} escaños` : "");
   if (!gainer && !loser) {
-    h.innerHTML = `<span>${sameScenario(CURRENT_SYSTEM, state.scenario) ? "Así quedó el Congreso." : "Con estas reglas, nada cambiaría."}</span>`;
+    const real = sameScenario(CURRENT_SYSTEM, state.scenario);
+    h.innerHTML = `<span>${real ? "Así quedó el Congreso." : "Con estas reglas, nada cambiaría."}</span>`;
+    shareSentence = real
+      ? `Así quedó el Congreso el ${date}. ¿Y si las reglas fueran otras?`
+      : `Elecciones del ${date}, con ${rules}: nada cambiaría.`;
     return;
   }
   const parts: string[] = [];
@@ -339,6 +352,7 @@ function renderHeadline(
     parts.push(`<mark>${label(gainer.id)}</mark> ganaría ${gainer.delta} ${gainer.delta === 1 ? "escaño" : "escaños"}`);
   if (loser) parts.push(`<mark>${label(loser.id)}</mark> perdería ${-loser.delta}`);
   h.innerHTML = `<span>${parts.join("; ")}.</span>`;
+  shareSentence = `¿Y si…? Elecciones del ${date}, con ${rules}: ${h.textContent}`;
 }
 
 function renderHemicycle(
