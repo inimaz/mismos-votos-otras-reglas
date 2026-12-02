@@ -96,13 +96,14 @@
         <h2 class="section-title" id="rules-title">Elige las reglas</h2>
         <!-- Static so the layout is complete before any script runs; main.ts wires them up (ids must match PRESETS) -->
         <div class="presets" id="presets" role="radiogroup" aria-label="Sistemas electorales">
-          <button type="button" class="preset" role="radio" aria-checked="false" data-id="actual">
+          <button type="button" class="preset preset-base" role="radio" aria-checked="false" data-id="actual">
             <span class="preset-title">Sistema actual</span
             ><span class="preset-blurb"
               >Cada provincia reparte sus propios escaños. Favorece a los partidos grandes y a las provincias
               pequeñas.</span
             >
           </button>
+          <span class="presets-label" aria-hidden="true">¿Y si las reglas fueran otras?</span>
           <button type="button" class="preset" role="radio" aria-checked="false" data-id="proporcional">
             <span class="preset-title">Cada voto vale igual</span
             ><span class="preset-blurb">Los 350 escaños, según el voto en toda España. Sin mínimo para entrar.</span>
@@ -125,54 +126,54 @@
           </button>
         </div>
 
-        <form class="chamber" id="chamber" aria-labelledby="chamber-title">
-          <div class="chamber-head">
-            <label class="chamber-title" id="chamber-title" for="total">Diputados en total</label>
-            <output class="chamber-total" name="totalOut" for="total">350</output>
-          </div>
-          <input
-            type="range"
-            id="total"
-            name="total"
-            min="300"
-            max="400"
-            step="1"
-            value="350"
-            aria-describedby="total-hint"
-          />
-          <p class="hint" id="total-hint">La Constitución permite entre 300 y 400.</p>
-
-          <p class="chamber-title chamber-q">¿De dónde salen?</p>
-          <div class="split-wrap">
+        <details class="tweak" id="tweak">
+          <summary>Ajustar a mano <span class="summary-hint">tamaño del Congreso, fórmula, mínimos…</span></summary>
+          <form class="chamber" id="chamber" aria-labelledby="chamber-title">
+            <div class="chamber-head">
+              <label class="chamber-title" id="chamber-title" for="total">Diputados en total</label>
+              <output class="chamber-total" name="totalOut" for="total">350</output>
+            </div>
             <input
               type="range"
-              class="split"
-              id="split"
-              name="split"
-              min="0"
-              max="350"
+              id="total"
+              name="total"
+              min="300"
+              max="400"
               step="1"
               value="350"
-              aria-label="Escaños elegidos en las provincias"
+              aria-describedby="total-hint"
             />
-            <div class="split-labels">
-              <span><i class="sw sw-prov"></i>Provincias · <b id="provOut">350</b></span>
-              <span>Nacionales · <b id="natOut">0</b><i class="sw sw-nat"></i></span>
+            <p class="hint" id="total-hint">La Constitución permite entre 300 y 400.</p>
+
+            <p class="chamber-title chamber-q">¿De dónde salen?</p>
+            <div class="split-wrap">
+              <input
+                type="range"
+                class="split"
+                id="split"
+                name="split"
+                min="0"
+                max="350"
+                step="1"
+                value="350"
+                aria-label="Escaños elegidos en las provincias"
+              />
+              <div class="split-labels">
+                <span><i class="sw sw-prov"></i>Provincias · <b id="provOut">350</b></span>
+                <span>Nacionales · <b id="natOut">0</b><i class="sw sw-nat"></i></span>
+              </div>
+              <div class="split-ends" aria-hidden="true">
+                <span>← Todo por provincias (hoy)</span><span>Todo nacional →</span>
+              </div>
             </div>
-            <div class="split-ends" aria-hidden="true">
-              <span>← Todo por provincias (hoy)</span><span>Todo nacional →</span>
-            </div>
-          </div>
-          <p class="hint">
-            Los escaños nacionales se reparten para que el total de cada partido se parezca a su voto en toda España.
-          </p>
-          <p class="hint" id="house-note" hidden>
-            Antes de 1996 no hay cifras oficiales de población en abierto que reproduzcan el reparto real: las
-            provincias mantienen sus 350 escaños y los nacionales se suman encima.
-          </p>
-        </form>
-        <details class="tweak" id="tweak">
-          <summary>Ajustar a mano</summary>
+            <p class="hint">
+              Los escaños nacionales se reparten para que el total de cada partido se parezca a su voto en toda España.
+            </p>
+            <p class="hint" id="house-note" hidden>
+              Antes de 1996 no hay cifras oficiales de población en abierto que reproduzcan el reparto real: las
+              provincias mantienen sus 350 escaños y los nacionales se suman encima.
+            </p>
+          </form>
           <form class="controls" id="controls">
             <label
               >Fórmula de reparto

@@ -318,6 +318,7 @@ function syncControls() {
   split.max = String(total);
   split.value = String(eff.provincial);
   split.style.setProperty("--p", `${(100 * eff.provincial) / total}%`);
+  split.classList.toggle("all-prov", eff.national === 0); // the default: drawn quietly
   split.disabled = lockedProvinces || s.districts === "national";
   split.setAttribute("aria-valuetext", `${eff.provincial} de provincias, ${eff.national} nacionales`);
   $("#provOut").textContent = String(eff.provincial);

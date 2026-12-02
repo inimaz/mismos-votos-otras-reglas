@@ -366,10 +366,30 @@ input {
 }
 
 /* ---------- rules ---------- */
+/* The current system is the baseline (full width); the four alternatives sit below it, two by two */
 .presets {
   display: grid;
   gap: 8px;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 340px) {
+  .presets {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.preset.preset-base {
+  grid-column: 1 / -1;
+  background: var(--paper-2);
+  border-style: dashed;
+}
+.preset.preset-base[aria-checked="true"] {
+  border-style: solid;
+}
+.presets-label {
+  grid-column: 1 / -1;
+  margin: 10px 0 2px;
+  font: 700 1rem/1.2 var(--display);
+  letter-spacing: -0.01em;
 }
 .preset {
   text-align: left;
@@ -429,6 +449,17 @@ input {
   cursor: pointer;
   font-weight: 700;
   padding: 4px 0;
+}
+.summary-hint {
+  display: inline-block; /* wraps as one piece on narrow screens */
+  font-weight: 500;
+  font-size: 0.85rem;
+  color: var(--ink-3);
+  margin-left: 4px;
+}
+.tweak .controls {
+  margin-top: 16px;
+  border-top: 1px solid var(--rule);
 }
 .controls {
   display: grid;
@@ -643,9 +674,7 @@ input {
 
 /* ---------- chamber: total + split ---------- */
 .chamber {
-  margin-top: 18px;
-  padding-top: 14px;
-  border-top: 1px solid var(--rule);
+  padding-top: 12px;
   display: grid;
   gap: 6px;
 }
@@ -683,16 +712,20 @@ input {
   -webkit-appearance: none;
   appearance: none;
   width: 100%;
-  height: 30px;
-  margin: 0;
-  border-radius: 8px;
+  height: 18px;
+  margin: 4px 0;
+  border-radius: 6px;
   cursor: ew-resize;
   background: linear-gradient(to right, var(--prov) 0 var(--p), var(--nat) var(--p) 100%);
+}
+/* All seats from provinces (today's chamber): a quiet tint, so the default doesn't outweigh the result */
+.split.all-prov {
+  background: color-mix(in srgb, var(--prov) 22%, var(--paper-2)); /* srgb: oklch would pass through green */
 }
 .split::-webkit-slider-thumb {
   -webkit-appearance: none;
   width: 8px;
-  height: 40px;
+  height: 28px;
   border-radius: 4px;
   background: var(--paper);
   border: 2.5px solid var(--ink);
@@ -700,7 +733,7 @@ input {
 }
 .split::-moz-range-thumb {
   width: 6px;
-  height: 38px;
+  height: 26px;
   border-radius: 4px;
   background: var(--paper);
   border: 2.5px solid var(--ink);
