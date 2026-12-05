@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sobre el proyecto · ¿Y si…? Mismos votos, otras reglas</title>
+    <meta
+      name="description"
+      content="Qué es «¿Y si…?», cómo recalcula el Congreso con otras reglas, qué no es y de dónde salen los datos."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="¿Y si…? Mismos votos, otras reglas" />
+    <meta property="og:title" content="Sobre el proyecto · ¿Y si…?" />
+    <meta
+      property="og:description"
+      content="Qué es «¿Y si…?», cómo recalcula el Congreso con otras reglas, qué no es y de dónde salen los datos."
+    />
+    <meta property="og:url" content="%VITE_SITE_URL%/sobre.html" />
+    <meta property="og:image" content="%VITE_SITE_URL%/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=optional"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand brand-link" href="./" aria-label="¿Y si…? Volver al simulador"
+        >¿Y si<span class="brand-dots">…</span>?</a
+      >
+      <p class="tagline">Mismos votos, otras reglas.</p>
+      <nav class="top-links" aria-label="Enlaces">
+        <a class="top-link" href="./">← Al simulador</a>
+      </nav>
+    </header>
+
+    <main class="about">
+      <!-- Wide screens: a sticky index beside the text (hidden on narrow screens) -->
+      <nav class="about-toc" aria-label="En esta página">
+        <ol>
+          <li><a href="#por-que">Por qué</a></li>
+          <li><a href="#como">Cómo se calcula</a></li>
+          <li><a href="#no-es">Lo que esto no es</a></li>
+          <li><a href="#decisiones">Decisiones mías</a></li>
+          <li><a href="#palabras">Palabras que verás</a></li>
+          <li><a href="#datos">De dónde salen los datos</a></li>
+          <li><a href="#codigo">Código abierto</a></li>
+        </ol>
+      </nav>
+      <div class="about-main">
+        <h1 class="about-title">Sobre el proyecto</h1>
+        <p class="about-lede">
+          <strong>¿Y si…?</strong> toma los votos reales de cada elección general desde 1977 y los vuelve a contar con
+          otras reglas. <mark>Mismos votos, otro Congreso.</mark>
+        </p>
+
+        <section aria-labelledby="por-que">
+          <h2 id="por-que">Por qué</h2>
+          <p>
+            Cuando votas, eliges una papeleta. Cómo se convierten millones de papeletas en 350 escaños lo deciden las
+            reglas, y en España son estas:
+          </p>
+          <ol class="about-rules">
+            <li><b>Cada provincia reparte sus propios escaños.</b> Es la circunscripción que fija la Constitución.</li>
+            <li>
+              <b>Cada provincia tiene al menos 2 escaños</b> (Ceuta y Melilla, 1). El resto se reparte según la
+              población.
+            </li>
+            <li><b>Quien no llega al 3 %</b> de los votos válidos de una provincia se queda fuera en ella.</li>
+            <li><b>Los escaños se reparten con el método D'Hondt.</b></li>
+          </ol>
+          <p>
+            Ninguna de estas reglas es neutral. Las provincias pequeñas pesan más, y a los partidos grandes, y a los que
+            concentran su voto en pocas provincias, cada voto les cunde más. Este proyecto sirve para verlo con números:
+            cambia una regla y mira qué pasa.
+          </p>
+        </section>
+
+        <section aria-labelledby="como">
+          <h2 id="como">Cómo se calcula</h2>
+          <p>
+            Parto de los votos oficiales de cada lista en cada provincia, publicados por el Ministerio del Interior, y
+            aplico las reglas que elijas, provincia a provincia o en toda España.
+          </p>
+          <p>
+            Con las reglas reales, el recuento da exactamente el reparto oficial en todas las provincias de todas las
+            elecciones, salvo un caso: en Santa Cruz de Tenerife, en 1977, los votos publicados darían un escaño
+            distinto. Ahí se muestra el resultado oficial, con un aviso.
+          </p>
+          <p>
+            Si cambias el tamaño del Congreso o el mínimo por provincia, los escaños de cada provincia se recalculan con
+            las cifras oficiales de población del INE que se usaron en esa elección. Solo están disponibles desde 1996:
+            en las elecciones anteriores, cada provincia conserva sus escaños reales.
+          </p>
+        </section>
+
+        <section aria-labelledby="no-es">
+          <h2 id="no-es">Lo que esto no es</h2>
+          <p>
+            <b>Es una simulación, no una predicción.</b> Supone que todo el mundo habría votado igual, y eso no es así:
+            con otras reglas cambian las campañas, los partidos que se presentan juntos y el voto útil. Toma cada
+            escenario como una pista de cuánto pesan las reglas, no como «lo que habría pasado».
+          </p>
+        </section>
+
+        <section aria-labelledby="decisiones">
+          <h2 id="decisiones">Decisiones mías</h2>
+          <p>Algunas cosas no vienen en los datos oficiales y las he decidido yo:</p>
+          <ul>
+            <li>
+              <b>Familias de partidos.</b> Agrupo las listas que van juntas en el Congreso: el PSC con el PSOE, las
+              confluencias con Unidas Podemos o Sumar, UPN con el PP cuando fueron en coalición… Puedes verlas por
+              separado en «Ajustar a mano» → «Partidos: tal como se presentaron».
+            </li>
+            <li>
+              <b>Posiciones de izquierda a derecha.</b> Sirven para ordenar las mayorías posibles en «¿Quién podría
+              gobernar?». Son una aproximación mía, discutible por definición.
+            </li>
+            <li><b>Nombres por época.</b> Cada partido aparece con el nombre de su momento (AP antes de ser PP…).</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="palabras">
+          <h2 id="palabras">Palabras que verás</h2>
+          <dl class="about-terms">
+            <dt>D'Hondt</dt>
+            <dd>
+              El método actual: divide los votos de cada partido entre 1, 2, 3… y da los escaños a los cocientes más
+              altos. Favorece algo a los partidos grandes.
+            </dd>
+            <dt>Sainte-Laguë</dt>
+            <dd>Igual, pero dividiendo entre 1, 3, 5…: más proporcional, sin premio para los grandes.</dd>
+            <dt>Mixto a la alemana</dt>
+            <dd>
+              Una parte de los escaños se reparte por provincias y otra en toda España, para acercar el total al voto
+              nacional.
+            </dd>
+            <dt>Índice de Gallagher</dt>
+            <dd>
+              Mide la distancia entre escaños y votos. 0 sería un Congreso idéntico al reparto de votos; cuanto más
+              alto, más se aleja.
+            </dd>
+          </dl>
+        </section>
+
+        <section aria-labelledby="datos">
+          <h2 id="datos">De dónde salen los datos</h2>
+          <ul>
+            <li>
+              <b>Votos y escaños:</b>
+              <a href="https://datos.gob.es/es/catalogo/e00003801-resultados-electorales"
+                >Ministerio del Interior, Resultados Electorales</a
+              >
+              (<a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>), datos modificados.
+            </li>
+            <li>
+              <b>Población:</b> elaboración propia con datos extraídos del sitio web del INE:
+              <a href="https://www.ine.es">www.ine.es</a> (cifras oficiales del Padrón).
+            </li>
+            <li>
+              <b>Mapa:</b> © <a href="https://www.ign.es">Instituto Geográfico Nacional</a> (CC BY 4.0), vía
+              <a href="https://github.com/martgnz/es-atlas">es-atlas</a>.
+            </li>
+          </ul>
+          <p class="muted">
+            Proyecto independiente, sin relación con el Ministerio del Interior, el INE ni el IGN. Los detalles de cada
+            fuente y de los cambios hechos están en
+            <a href="https://github.com/inimaz/mismos-votos-otras-reglas/blob/main/ATTRIBUTION.md">ATTRIBUTION.md</a>.
+          </p>
+        </section>
+
+        <section aria-labelledby="codigo">
+          <h2 id="codigo">Código abierto</h2>
+          <p>
+            El código es libre (licencia MIT) y está en
+            <a href="https://github.com/inimaz/mismos-votos-otras-reglas">GitHub</a>. Si encuentras un error en los
+            datos o una regla mal aplicada,
+            <a href="https://github.com/inimaz/mismos-votos-otras-reglas/issues">cuéntamelo</a>.
+          </p>
+        </section>
+
+        <p class="about-back"><a class="about-cta" href="./">Probar otras reglas →</a></p>
+      </div>
+    </main>
+    <script type="module">
+      // Mark the index entry of the section being read.
+      const links = new Map([...document.querySelectorAll(".about-toc a")].map((a) => [a.hash.slice(1), a]));
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) {
+            if (!e.isIntersecting) continue;
+            for (const a of links.values()) a.removeAttribute("aria-current");
+            links.get(e.target.id)?.setAttribute("aria-current", "true");
+          }
+        },
+        { rootMargin: "0px 0px -70% 0px" },
+      );
+      for (const id of links.keys()) io.observe(document.getElementById(id));
+      links.values().next().value?.setAttribute("aria-current", "true");
+    </script>
+  </body>
+</html>
