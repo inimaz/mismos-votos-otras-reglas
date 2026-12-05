@@ -118,8 +118,8 @@ const loadElection = (id: string) => {
 };
 
 function electionLabel(e: IndexEntry): string {
-  if (e.id === "2019-04") return "2019 · abr";
-  if (e.id === "2019-11") return "2019 · nov";
+  if (e.id === "2019-04") return "abr 2019";
+  if (e.id === "2019-11") return "nov 2019";
   return e.id;
 }
 
@@ -159,6 +159,12 @@ function setState(next: AppState, animate = true) {
 
 // ---------- static controls ----------
 
+/** Elections already held whose official data isn't published yet (checked against the Ministerio del
+ *  Interior files on 2026-12-05). Shown as "pronto"; drop an entry once its data is in index.json. */
+const UPCOMING: { id: string; date: string }[] = [{ id: "2026", date: "2026-11-29" }];
+const soonMessage = (u: { date: string }) =>
+  `Aún no hay datos oficiales de las elecciones del ${fullDate.format(dateOf(u))}. Llegarán pronto.`;
+
 function buildChips() {
   const box = $("#elections");
   box.innerHTML = "";
@@ -172,23 +178,42 @@ function buildChips() {
     b.addEventListener("click", () => setState({ ...state, election: e.id }));
     box.append(b);
   }
+  for (const u of upcoming()) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip chip-soon";
+    b.setAttribute("aria-disabled", "true");
+    b.setAttribute("aria-label", `${u.id}: datos pendientes`);
+    b.title = soonMessage(u);
+    b.innerHTML = `${u.id}<span class="soon">pronto</span>`;
+    b.addEventListener("click", () => toast(soonMessage(u)));
+    box.append(b);
+  }
   buildStepper();
 }
 
+const upcoming = () => UPCOMING.filter((u) => !index.some((e) => e.id === u.id));
+
 const longDate = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "long", timeZone: "UTC" });
 const fullDate = new Intl.DateTimeFormat("es-ES", { dateStyle: "long", timeZone: "UTC" });
-const dateOf = (e: IndexEntry) => new Date(`${e.date}T00:00:00Z`);
+const dateOf = (e: Pick<IndexEntry, "date">) => new Date(`${e.date}T00:00:00Z`);
 
 /** The compact picker for screens where the chips don't fit: prev / next and a native select. */
 function buildStepper() {
   const select = $<HTMLSelectElement>("#election-select");
   select.innerHTML = "";
   for (const e of index) select.add(new Option(fullDate.format(dateOf(e)), e.id));
+  for (const u of upcoming()) {
+    const o = new Option(`${fullDate.format(dateOf(u))} · pronto`, "");
+    o.disabled = true;
+    select.add(o);
+  }
   select.addEventListener("change", () => setState({ ...state, election: select.value }));
 
   const step = (by: number) => {
     const next = index[index.findIndex((e) => e.id === state.election) + by];
     if (next) setState({ ...state, election: next.id });
+    else if (by > 0 && upcoming().length) toast(soonMessage(upcoming()[0]!)); // past the last: what's coming
   };
   $("#step-prev").addEventListener("click", () => step(-1));
   $("#step-next").addEventListener("click", () => step(1));
@@ -196,10 +221,11 @@ function buildStepper() {
   const ticks = $("#ticks");
   ticks.innerHTML = "";
   const t0 = dateOf(index[0]!).getTime();
-  const span = dateOf(index[index.length - 1]!).getTime() - t0 || 1;
-  for (const e of index) {
+  const all = [...index, ...upcoming()];
+  const span = dateOf(all[all.length - 1]!).getTime() - t0 || 1;
+  for (const e of all) {
     const t = document.createElement("span");
-    t.className = "tick";
+    t.className = index.includes(e as IndexEntry) ? "tick" : "tick tick-soon";
     t.dataset.id = e.id;
     t.style.left = `${((dateOf(e).getTime() - t0) / span) * 100}%`;
     ticks.append(t);
@@ -228,7 +254,10 @@ function syncStepper() {
   }
   $("#pick-date").textContent = longDate.format(dateOf(e));
   $<HTMLButtonElement>("#step-prev").disabled = i === 0;
-  $<HTMLButtonElement>("#step-next").disabled = i === index.length - 1;
+  const last = i === index.length - 1;
+  const next = $<HTMLButtonElement>("#step-next");
+  next.disabled = last && upcoming().length === 0;
+  next.classList.toggle("step-soon", last && upcoming().length > 0);
   for (const t of document.querySelectorAll<HTMLElement>(".tick")) t.classList.toggle("on", t.dataset.id === e.id);
 }
 
