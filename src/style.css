@@ -159,7 +159,7 @@ input {
   border: 1.5px solid var(--rule);
   background: transparent;
   border-radius: 999px;
-  padding: 6px 12px;
+  padding: 6px 10px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   cursor: pointer;
@@ -178,6 +178,29 @@ input {
   background: var(--ink);
   color: var(--paper);
   border-color: var(--ink);
+}
+
+/* An election already held whose data isn't out yet: visible, not selectable */
+.chip.chip-soon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-style: dashed;
+  color: var(--ink-3);
+  cursor: help;
+}
+.chip.chip-soon:hover {
+  border-color: var(--ink-3);
+}
+.soon {
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: color-mix(in oklch, var(--accent) 16%, transparent);
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
 }
 
 /* Chips stay laid out (to measure whether they fit) but hidden until .fits is set.
@@ -223,6 +246,10 @@ input {
 }
 .step:active {
   transform: scale(0.9);
+}
+/* On the latest election, "next" only says what's coming */
+.step.step-soon {
+  color: var(--ink-3);
 }
 .step:disabled {
   opacity: 0.25;
@@ -296,6 +323,10 @@ input {
   transition:
     transform 0.25s var(--ease),
     background 0.25s;
+}
+.tick.tick-soon {
+  background: var(--paper);
+  box-shadow: 0 0 0 1px var(--ink-3);
 }
 .tick.on {
   background: var(--accent);
