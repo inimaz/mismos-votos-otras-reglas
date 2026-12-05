@@ -490,8 +490,18 @@ async function render(animate = false) {
   $("#mini-headline").innerHTML = $("#headline").innerHTML;
   renderHemicycle(result.national, result.nationalSeats, election, label, color, quota, animate);
   renderTable(rows, votes, result.nationalSeats, label, color);
-  const lrOf = (id: string) => seatLr(id, g, families, election.parties);
-  renderCoalitions(result.national, quota, label, color, lrOf);
+  // Coalitions are always counted by family: lists that ran apart (PSOE / PSC / PSdeG, the regional
+  // Unidas Podemos lists…) sit together in the Congreso, and combining 30+ lists one by one explodes.
+  const bloc = (id: string) => (g === "family" ? id : (election.parties[id]?.family ?? id));
+  const blocSeats: Record<string, number> = {};
+  for (const [id, n] of Object.entries(result.national)) blocSeats[bloc(id)] = (blocSeats[bloc(id)] ?? 0) + n;
+  renderCoalitions(
+    blocSeats,
+    quota,
+    (id) => seatLabel(id, "family", year, families, election.parties),
+    (id) => seatColor(id, "family", families, election.parties),
+    (id) => seatLr(id, "family", families, election.parties),
+  );
   renderFairness(votes, result.national, official);
   lastMap = () => renderMap(election, provinceViews(election, result, g), result.nationalSeats, label, color);
   lastMap();

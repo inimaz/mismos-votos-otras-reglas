@@ -44,11 +44,15 @@ export function biggestSwings(rows: SeatRow[]): { gainer?: SeatRow; loser?: Seat
  * every member is necessary (drop any one and the majority is lost); sorted by the span between the
  * leftmost and rightmost member on the left–right axis, then fewer parties, then fewer seats.
  * Members listed left to right.
+ *
+ * The search is exponential in the number of parties. Callers group lists into families first (a
+ * dozen or so); as a safety net it stops after `budget` steps and ranks what it found so far.
  */
 export function minimalRangeCoalitions(
   seats: Seats,
   quota: number,
   lr: Record<string, number>,
+  budget = 200_000,
 ): (Coalition & { span: number })[] {
   const pos = (id: string) => lr[id] ?? 5;
   // Largest first, so the last member added is always the smallest: minimal ⇔ total − last < quota.
@@ -58,8 +62,10 @@ export function minimalRangeCoalitions(
   const suffix = parties.map((_, i) => parties.slice(i).reduce((a, [, n]) => a + n, 0));
   const out: (Coalition & { span: number })[] = [];
   const pick: number[] = [];
+  let steps = 0;
   const walk = (start: number, total: number) => {
     for (let i = start; i < parties.length; i++) {
+      if (++steps > budget) return;
       if (total + suffix[i]! < quota) return; // even taking everyone left can't win
       const t = total + parties[i]![1];
       pick.push(i);

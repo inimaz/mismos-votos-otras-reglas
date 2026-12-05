@@ -89,3 +89,15 @@ describe("minimalRangeCoalitions: every member needed, narrowest left–right sp
     expect(minimalRangeCoalitions({ A: 10 }, 76, { A: 1 })).toEqual([]);
   });
 });
+
+describe("minimalRangeCoalitions: many small parties", () => {
+  it("stops within its budget instead of freezing the page (33 lists, as in 2019-11 ungrouped)", () => {
+    const seats: Record<string, number> = { a: 94, b: 85, c: 52, d: 13, e: 12, f: 9, g: 8, h: 8, i: 8, j: 7, k: 6 };
+    for (let n = 0; n < 22; n++) seats[`s${n}`] = n < 10 ? 2 : 1;
+    const t = performance.now();
+    const r = minimalRangeCoalitions(seats, 176, {});
+    expect(performance.now() - t).toBeLessThan(2000);
+    expect(r.length).toBeGreaterThan(0);
+    for (const c of r) expect(c.seats).toBeGreaterThanOrEqual(176);
+  });
+});
