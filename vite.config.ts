@@ -4,5 +4,7 @@ import { defineConfig } from "vite";
 export default defineConfig({
   publicDir: "data",
   base: "./",
+  // Two pages: the simulator and "Sobre el proyecto"
+  build: { rollupOptions: { input: { main: "index.html", sobre: "sobre.html" } } },
   test: { include: ["src/**/*.test.ts"] },
 } as never);

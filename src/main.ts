@@ -455,7 +455,7 @@ async function render(animate = false) {
   try {
     election = await loadElection(state.election);
   } catch {
-    $("#headline").textContent = "No hemos encontrado esa elección.";
+    $("#headline").textContent = "No se ha encontrado esa elección.";
     return;
   }
   const year = Number(election.date.slice(0, 4));

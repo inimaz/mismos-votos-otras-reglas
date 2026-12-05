@@ -64,7 +64,7 @@ input {
 /* ---------- header ---------- */
 .top {
   position: relative;
-  padding: clamp(20px, 4vw, 40px) calc(var(--gutter) + 40px) 8px var(--gutter);
+  padding: clamp(20px, 4vw, 40px) calc(var(--gutter) - 6px) 8px var(--gutter);
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -79,14 +79,48 @@ input {
   color: var(--accent);
 }
 .tagline {
+  order: 2;
   margin: 0;
   color: var(--ink-2);
   font-weight: 500;
 }
+/* In the flow, pushed right. Narrow screens: logo + links on the first line, tagline below. */
+.top-links {
+  order: 3;
+  margin-left: auto;
+  align-self: flex-start;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.top-link {
+  padding: 6px 8px;
+  border-radius: 8px;
+  color: var(--ink-2);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+  transition:
+    color 0.15s,
+    text-decoration-color 0.15s;
+}
+.top-link:hover,
+.top-link:focus-visible {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
+}
+@media (max-width: 600px) {
+  .top-links {
+    order: 1;
+  }
+  .tagline {
+    flex-basis: 100%;
+  }
+}
 .gh {
-  position: absolute;
-  top: clamp(14px, 3vw, 32px);
-  right: calc(var(--gutter) - 6px);
   display: inline-flex;
   padding: 6px;
   color: var(--ink-2);
@@ -1350,4 +1384,162 @@ td .bar {
 }
 .mini-headline .invite {
   display: none;
+}
+
+/* ---------- about page (sobre.html) ---------- */
+.brand-link {
+  color: inherit;
+  text-decoration: none;
+}
+.about {
+  padding: clamp(24px, 5vw, 56px) var(--gutter) 72px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+.about-main {
+  max-width: 68ch;
+}
+.about-toc {
+  display: none;
+}
+/* Wide screens: index + text, centred together */
+@media (min-width: 960px) {
+  .about {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 68ch);
+    justify-content: center;
+    gap: clamp(40px, 5vw, 80px);
+  }
+  .about-toc {
+    display: block;
+    position: sticky;
+    top: 32px;
+    align-self: start;
+    /* line up with the first section, below the title and intro */
+    padding-top: 0.4rem;
+  }
+  .about-toc ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-left: 2px solid var(--rule);
+  }
+  .about-toc li {
+    margin: 0;
+  }
+  .about .about-toc a {
+    display: block;
+    margin-left: -2px;
+    padding: 6px 0 6px 16px;
+    border-left: 2px solid transparent;
+    color: var(--ink-3);
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+      color 0.2s,
+      border-color 0.2s var(--ease);
+  }
+  .about .about-toc a:hover {
+    color: var(--ink);
+  }
+  .about .about-toc a[aria-current="true"] {
+    color: var(--ink);
+    border-left-color: var(--accent);
+  }
+}
+html:has(.about) {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.about) {
+    scroll-behavior: auto;
+  }
+}
+.about h2 {
+  scroll-margin-top: 24px;
+}
+.about-title {
+  font: 800 clamp(2rem, 6vw, 3.2rem)/1 var(--display);
+  letter-spacing: -0.03em;
+  margin: 0 0 16px;
+}
+.about .about-lede {
+  font: 500 clamp(1.15rem, 2.6vw, 1.4rem)/1.4 var(--display);
+  margin: 0 0 clamp(32px, 6vw, 56px);
+  color: var(--ink);
+}
+.about mark {
+  background: linear-gradient(transparent 58%, var(--mark) 58%);
+  color: inherit;
+}
+.about section {
+  margin-bottom: clamp(32px, 5vw, 48px);
+}
+.about h2 {
+  font: 700 1.35rem/1.2 var(--display);
+  letter-spacing: -0.01em;
+  margin: 0 0 10px;
+}
+.about p {
+  margin: 0 0 12px;
+}
+.about ul,
+.about ol {
+  margin: 0 0 12px;
+  padding-left: 1.3em;
+}
+.about li {
+  margin-bottom: 8px;
+}
+.about li::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
+.about a {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+.about .muted {
+  font-size: 0.92rem;
+}
+.about-terms {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 10px 20px;
+  margin: 0;
+}
+.about-terms dt {
+  font-weight: 700;
+}
+.about-terms dd {
+  margin: 0;
+  color: var(--ink-2);
+}
+@media (max-width: 600px) {
+  .about-terms {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .about-terms dd {
+    margin-bottom: 12px;
+  }
+}
+.about-back {
+  margin-top: clamp(32px, 6vw, 56px);
+}
+.about .about-cta {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s var(--ease);
+}
+.about .about-cta:active {
+  transform: scale(0.97);
 }
