@@ -54,7 +54,54 @@
     </header>
 
     <nav class="elections" aria-label="Elección">
+      <!-- Wide screens: every election as a chip. When they don't all fit (see fitElections),
+           the stepper replaces them: prev / next, and a native dropdown behind the year. -->
       <div class="chips" id="elections" role="radiogroup"></div>
+      <div class="stepper" id="stepper">
+        <button type="button" class="step" id="step-prev" aria-label="Elección anterior">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path
+              d="M15 5l-7 7 7 7"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+        <div class="pick">
+          <span class="pick-label" aria-hidden="true">
+            <span class="pick-year" id="pick-year"></span>
+            <span class="pick-date" id="pick-date"></span>
+            <svg class="pick-caret" viewBox="0 0 12 12" width="12" height="12">
+              <path
+                d="M2.5 4.5L6 8l3.5-3.5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <!-- Dots on a real time axis: repeat elections (2015–16, 2019×2) bunch up -->
+          <span class="ticks" id="ticks" aria-hidden="true"></span>
+          <select id="election-select" aria-label="Elección"></select>
+        </div>
+        <button type="button" class="step" id="step-next" aria-label="Elección siguiente">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path
+              d="M9 5l7 7-7 7"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+      </div>
       <!-- Mobile only: a live copy of the result while the hemicycle is scrolled away (see bindMini).
            A visual duplicate of the hero, so it is hidden from assistive tech and out of the tab order. -->
       <div class="mini" id="mini" aria-hidden="true">
@@ -84,12 +131,51 @@
       <section class="hero" aria-labelledby="headline">
         <p class="eyebrow" id="eyebrow"></p>
         <h2 class="headline" id="headline"><span class="loading">Cargando el Congreso…</span></h2>
-        <figure class="hemicycle-wrap">
-          <svg id="hemicycle" class="hemicycle" role="img" aria-labelledby="hemi-desc"></svg>
-          <figcaption id="hemi-desc" class="hemi-centre"></figcaption>
-          <div class="tooltip" id="tooltip" role="status" hidden></div>
-        </figure>
-        <div class="legend" id="legend"></div>
+        <!-- One slot, two views of the same result: the hemicycle or the province map. Both panes stay laid
+             out in the same grid cell (the hidden one invisible), so switching never moves the page. -->
+        <div class="view" id="view" data-view="congress">
+          <div class="view-bar">
+            <div class="seg" id="view-mode" role="radiogroup" aria-label="Cómo verlo">
+              <button type="button" role="radio" data-view="congress" aria-checked="true">Congreso</button>
+              <button type="button" role="radio" data-view="map" aria-checked="false">Mapa</button>
+            </div>
+            <div class="seg map-only" id="map-mode" role="radiogroup" aria-label="Qué colorea el mapa">
+              <button type="button" role="radio" data-mode="winner" aria-checked="true">Ganador</button>
+              <button type="button" role="radio" data-mode="change" aria-checked="false">Cambios</button>
+            </div>
+          </div>
+          <div class="view-body">
+            <div class="pane congress-only">
+              <figure class="hemicycle-wrap">
+                <svg id="hemicycle" class="hemicycle" role="img" aria-labelledby="hemi-desc"></svg>
+                <figcaption id="hemi-desc" class="hemi-centre"></figcaption>
+                <div class="tooltip" id="tooltip" role="status" hidden></div>
+              </figure>
+              <div class="legend" id="legend"></div>
+            </div>
+            <div class="pane map map-only" aria-label="Provincia a provincia" role="group">
+              <p class="note" id="map-note">&nbsp;</p>
+              <div class="map-wrap">
+                <svg class="map-svg" id="map" role="img" aria-label="Mapa de provincias"></svg>
+                <div class="tooltip map-tip" id="map-tip" hidden></div>
+              </div>
+              <div class="map-legend" id="map-legend"></div>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="fair-pill" id="fair-pill" data-tone="same">
+          <span id="fair-pill-text">&nbsp;</span>
+          <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true">
+            <path
+              d="M2.5 4.5L6 8l3.5-3.5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
         <p class="note hero-note" id="hero-note" hidden></p>
       </section>
 
@@ -240,22 +326,6 @@
           </thead>
           <tbody></tbody>
         </table>
-      </section>
-
-      <section class="map" aria-labelledby="map-title">
-        <div class="map-head">
-          <h2 class="section-title" id="map-title">Provincia a provincia</h2>
-          <div class="seg" id="map-mode" role="radiogroup" aria-label="Qué colorea el mapa">
-            <button type="button" role="radio" data-mode="winner" aria-checked="true">Quién gana</button>
-            <button type="button" role="radio" data-mode="change" aria-checked="false">Cambios vs. real</button>
-          </div>
-        </div>
-        <p class="note" id="map-note">&nbsp;</p>
-        <div class="map-wrap">
-          <svg class="map-svg" id="map" role="img" aria-label="Mapa de provincias"></svg>
-          <div class="tooltip map-tip" id="map-tip" hidden></div>
-        </div>
-        <div class="map-legend" id="map-legend"></div>
       </section>
 
       <section class="govern" aria-labelledby="govern-title">

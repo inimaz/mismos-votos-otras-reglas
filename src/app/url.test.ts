@@ -63,3 +63,27 @@ describe("URL state: province / national seat split", () => {
     expect(decodeState("p=350&c=50&min=2").scenario.seats).toEqual({ provincial: 350, national: 50, minimum: 2 });
   });
 });
+
+describe("URL state: hero view", () => {
+  const base = DEFAULT_STATE;
+
+  it("the default (hemicycle) adds nothing to the URL", () => {
+    expect(encodeState(base)).not.toMatch(/(^|&)(v|mm)=/);
+    expect(decodeState(encodeState(base))).not.toHaveProperty("view");
+  });
+
+  it("round-trips the map view and its mode", () => {
+    const map: AppState = { ...base, view: "map" };
+    const change: AppState = { ...base, view: "map", mapMode: "change" };
+    expect(encodeState(map)).toMatch(/&v=map$/);
+    expect(encodeState(change)).toMatch(/&v=map&mm=change$/);
+    expect(decodeState(encodeState(map))).toEqual(map);
+    expect(decodeState(encodeState(change))).toEqual(change);
+  });
+
+  it("the map mode only counts with the map view; unknown values are ignored", () => {
+    expect(encodeState({ ...base, mapMode: "change" })).not.toMatch(/mm=/);
+    expect(decodeState("mm=change")).not.toHaveProperty("mapMode");
+    expect(decodeState("v=globe")).not.toHaveProperty("view");
+  });
+});

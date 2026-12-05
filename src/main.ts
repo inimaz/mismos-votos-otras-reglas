@@ -172,6 +172,64 @@ function buildChips() {
     b.addEventListener("click", () => setState({ ...state, election: e.id }));
     box.append(b);
   }
+  buildStepper();
+}
+
+const longDate = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "long", timeZone: "UTC" });
+const fullDate = new Intl.DateTimeFormat("es-ES", { dateStyle: "long", timeZone: "UTC" });
+const dateOf = (e: IndexEntry) => new Date(`${e.date}T00:00:00Z`);
+
+/** The compact picker for screens where the chips don't fit: prev / next and a native select. */
+function buildStepper() {
+  const select = $<HTMLSelectElement>("#election-select");
+  select.innerHTML = "";
+  for (const e of index) select.add(new Option(fullDate.format(dateOf(e)), e.id));
+  select.addEventListener("change", () => setState({ ...state, election: select.value }));
+
+  const step = (by: number) => {
+    const next = index[index.findIndex((e) => e.id === state.election) + by];
+    if (next) setState({ ...state, election: next.id });
+  };
+  $("#step-prev").addEventListener("click", () => step(-1));
+  $("#step-next").addEventListener("click", () => step(1));
+
+  const ticks = $("#ticks");
+  ticks.innerHTML = "";
+  const t0 = dateOf(index[0]!).getTime();
+  const span = dateOf(index[index.length - 1]!).getTime() - t0 || 1;
+  for (const e of index) {
+    const t = document.createElement("span");
+    t.className = "tick";
+    t.dataset.id = e.id;
+    t.style.left = `${((dateOf(e).getTime() - t0) / span) * 100}%`;
+    ticks.append(t);
+  }
+
+  // Chips when they all fit on one line, the stepper otherwise.
+  const nav = $(".elections");
+  const box = $("#elections");
+  const fit = () => nav.classList.toggle("fits", box.scrollWidth <= box.clientWidth);
+  new ResizeObserver(fit).observe(nav);
+  fit();
+}
+
+function syncStepper() {
+  const i = index.findIndex((e) => e.id === state.election);
+  const e = index[i];
+  if (!e) return;
+  $<HTMLSelectElement>("#election-select").value = e.id;
+  const year = $("#pick-year");
+  const label = e.id.slice(0, 4);
+  if (year.textContent !== label) {
+    year.textContent = label;
+    year.classList.remove("swap");
+    void year.offsetWidth; // restart the animation
+    if (dataReady) year.classList.add("swap");
+  }
+  $("#pick-date").textContent = longDate.format(dateOf(e));
+  $<HTMLButtonElement>("#step-prev").disabled = i === 0;
+  $<HTMLButtonElement>("#step-next").disabled = i === index.length - 1;
+  for (const t of document.querySelectorAll<HTMLElement>(".tick")) t.classList.toggle("on", t.dataset.id === e.id);
 }
 
 /** The preset buttons are static in index.html (no layout jump on load); attach their behaviour here. */
@@ -258,7 +316,7 @@ function bindMini() {
     );
     io.observe(el);
   };
-  observe($(".hemicycle-wrap"), 0.4, (v) => (hemiVisible = v));
+  observe($("#view"), 0.4, (v) => (hemiVisible = v));
   observe($(".rules"), 0, (v) => (rulesVisible = v));
   narrow.addEventListener("change", () => {
     update();
@@ -276,6 +334,42 @@ function bindMini() {
     }),
   );
   $("#mini-share").addEventListener("click", () => $("#share").click());
+}
+
+/** The hero shows the result as the hemicycle or as the province map. */
+function bindViews() {
+  // Only the view changes: no recount, just the URL and what's shown.
+  const pick = (patch: Pick<AppState, "view" | "mapMode">) => {
+    state = { ...state, ...patch };
+    history.replaceState(null, "", `#${encodeState(state)}`);
+    syncView();
+  };
+  for (const b of document.querySelectorAll<HTMLButtonElement>("#view-mode button"))
+    b.addEventListener("click", () => pick({ view: b.dataset.view === "map" ? "map" : undefined }));
+  for (const b of document.querySelectorAll<HTMLButtonElement>("#map-mode button"))
+    b.addEventListener("click", () => pick({ mapMode: b.dataset.mode === "change" ? "change" : undefined }));
+  $("#fair-pill").addEventListener("click", () =>
+    $(".fair").scrollIntoView({
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+      block: "start",
+    }),
+  );
+}
+
+/** Show the view and map mode the state asks for. */
+function syncView() {
+  const view = state.view ?? "congress";
+  const box = $("#view");
+  box.dataset.view = view;
+  for (const o of document.querySelectorAll<HTMLElement>("#view-mode button"))
+    o.setAttribute("aria-checked", String(o.dataset.view === view));
+  const mode: MapMode = state.mapMode ?? "winner";
+  for (const o of document.querySelectorAll<HTMLElement>("#map-mode button"))
+    o.setAttribute("aria-checked", String(o.dataset.mode === mode));
+  if (mode !== mapMode) {
+    mapMode = mode;
+    lastMap?.();
+  }
 }
 
 /** First visit on the real rules: the four alternatives do one staggered lift, as a hint that they're the
@@ -349,6 +443,8 @@ function syncControls() {
   if (!preset) $<HTMLDetailsElement>("#tweak").open = true;
   for (const b of document.querySelectorAll<HTMLElement>(".chip"))
     b.setAttribute("aria-checked", String(b.dataset.id === state.election));
+  syncStepper();
+  syncView();
 }
 
 // ---------- render ----------
@@ -710,6 +806,16 @@ function renderFairness(
   const real = gallagher(votes, official);
   // Compare what the reader sees: one decimal
   const [a, b] = [Math.round(scenario * 10), Math.round(real * 10)];
+  const pill = $("#fair-pill");
+  pill.dataset.tone = a === b ? "same" : a < b ? "up" : "down";
+  $("#fair-pill-text").textContent =
+    a === b
+      ? sameScenario(CURRENT_SYSTEM, state.scenario)
+        ? "¿Cuánto se parecen escaños y votos?"
+        : "Igual de fiel a los votos que el sistema real"
+      : a < b
+        ? "Más fiel a los votos que el sistema real"
+        : "Menos fiel a los votos que el sistema real";
   $("#fair-verdict").textContent =
     a === b
       ? sameScenario(CURRENT_SYSTEM, state.scenario)
@@ -754,13 +860,6 @@ function buildMap(doc: MapDoc) {
   const hi = document.createElementNS(SVG, "g");
   hi.classList.add("hi");
   svg.replaceChildren(frame, shapes, hi);
-
-  for (const b of document.querySelectorAll<HTMLButtonElement>("#map-mode button"))
-    b.addEventListener("click", () => {
-      mapMode = b.dataset.mode as MapMode;
-      for (const o of document.querySelectorAll("#map-mode button")) o.setAttribute("aria-checked", String(o === b));
-      lastMap?.();
-    });
 }
 
 function seatList(seats: Record<string, number>, label: (id: string) => string): string {
@@ -800,15 +899,15 @@ function renderMap(
   const nat = Object.values(nationalSeats).reduce((a, b) => a + b, 0);
   const note = $("#map-note");
   if (views.size === 0)
-    note.textContent = "Con un reparto nacional, los escaños no salen de ninguna provincia: no hay nada que pintar.";
+    note.textContent = "Con un reparto nacional ningún escaño sale de una provincia: no hay mapa que pintar.";
   else if (mapMode === "winner")
     note.textContent =
       "Cada provincia, del color del partido con más escaños en ella." +
       (nat ? ` Los ${nat} escaños nacionales no son de ninguna provincia.` : "");
   else
     note.textContent =
-      "Diferencia con el resultado real: cada provincia, del color del partido que más escaños gana en ella. Cuanto más intenso, más escaños cambian." +
-      (nat ? ` Sin contar los ${nat} nacionales.` : "");
+      "Del color del partido que más escaños gana en cada provincia; más intenso, más cambios." +
+      (nat ? ` Sin los ${nat} nacionales.` : "");
 
   // Legend
   const legend = $("#map-legend");
@@ -833,7 +932,7 @@ function renderMap(
     legend.innerHTML =
       changed === 0
         ? `<span class="muted">Ningún escaño cambia de partido respecto al resultado real.</span>`
-        : `<span class="muted">Respecto al real, ${nf.format(changed)} ${changed === 1 ? "escaño cambia" : "escaños cambian"} de partido en ${provinces} ${provinces === 1 ? "provincia" : "provincias"}.${count.size ? " Quién gana escaños, y en cuántas provincias:" : ""}</span>` +
+        : `<span class="muted">${nf.format(changed)} ${changed === 1 ? "escaño cambia" : "escaños cambian"} en ${provinces} ${provinces === 1 ? "provincia" : "provincias"}.${count.size ? " Ganan:" : ""}</span>` +
           [...count.entries()]
             .sort(([, a], [, b]) => b - a)
             .map(
@@ -843,8 +942,7 @@ function renderMap(
             .join("") +
           ([...views.values()].some((v) => v.changed > 0 && !v.gainer)
             ? `<span class="legend-item"><i style="background:var(--ink-3)"></i>solo pierde escaños</span>`
-            : "") +
-          `<span class="legend-item"><span class="ramp" aria-hidden="true"></span>pocos → todos sus escaños</span>`;
+            : "");
   }
 
   // Hover / tap: outline the province and show its seats.
@@ -907,6 +1005,7 @@ async function boot() {
   buildPresets();
   bindControls();
   bindMini();
+  bindViews();
   $<SVGSVGElement>("#hemicycle").setAttribute("viewBox", HEMI_VIEWBOX);
   $<SVGSVGElement>("#mini-hemi").setAttribute("viewBox", HEMI_VIEWBOX);
   syncControls();
@@ -935,7 +1034,11 @@ async function boot() {
   history.replaceState(null, "", `#${encodeState(state)}`);
   await render(false);
   nudgePresets();
-  $(".chip[aria-checked=true]")?.scrollIntoView({ inline: "center", block: "nearest" });
+  // Centre the current chip by scrolling the row itself: scrollIntoView would also scroll the
+  // page sideways while the chips are hidden (wider than the screen) behind the stepper.
+  const chip = $<HTMLElement>(".chip[aria-checked=true]");
+  const row = $("#elections");
+  row.scrollLeft = chip.offsetLeft - (row.clientWidth - chip.offsetWidth) / 2;
 }
 
 void boot();

@@ -5,6 +5,10 @@ import { CURRENT_SYSTEM, type Scenario } from "../engine/scenario";
 export interface AppState {
   election: string;
   scenario: Scenario;
+  /** The hero shows the hemicycle unless this says "map". Left out when it's the default. */
+  view?: "map";
+  /** What the map colours: who wins each province, unless this says "change". Only kept with the map view. */
+  mapMode?: "change";
 }
 
 export const DEFAULT_STATE: AppState = {
@@ -31,6 +35,10 @@ export function encodeState(s: AppState): string {
     p.set("c", String(seats.national));
     p.set("min", String(seats.minimum));
   }
+  if (s.view === "map") {
+    p.set("v", "map");
+    if (s.mapMode === "change") p.set("mm", "change");
+  }
   return p.toString();
 }
 
@@ -54,6 +62,8 @@ export function decodeState(hash: string): AppState {
     provincial + national >= 300 &&
     provincial + national <= 400;
   const extra = validSplit ? { seats: { provincial, national, minimum } } : {};
+  const map = p.get("v") === "map";
+  const view = map ? { view: "map" as const, ...(p.get("mm") === "change" ? { mapMode: "change" as const } : {}) } : {};
   return {
     election: election && /^\d{4}(-\d{2})?$/.test(election) ? election : DEFAULT_STATE.election,
     scenario: {
@@ -66,5 +76,6 @@ export function decodeState(hash: string): AppState {
       grouping: oneOf(p.get("g"), ["as-ran", "family"] as const, d.grouping),
       ...extra,
     },
+    ...view,
   };
 }
