@@ -115,9 +115,29 @@ input {
 @media (max-width: 600px) {
   .top-links {
     order: 1;
+    margin-top: -8px; /* the taller tap targets below, without moving the links */
+  }
+  /* 44px tall to tap; the text stays where it was */
+  .top-link,
+  .gh {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
   }
   .tagline {
     flex-basis: 100%;
+  }
+}
+/* Smallest phones: just enough room for the links beside the logo */
+@media (max-width: 380px) {
+  .top {
+    column-gap: 4px;
+  }
+  .top-link {
+    padding: 6px 4px;
+  }
+  .gh {
+    padding: 6px 2px 6px 4px;
   }
 }
 .gh {
@@ -603,6 +623,11 @@ input {
 }
 .fair {
   scroll-margin-top: 72px; /* below the sticky election bar */
+}
+@media (min-width: 960px) {
+  .fair-pill[data-title-only] {
+    display: none;
+  }
 }
 @media (max-width: 959px) {
   .fair {
@@ -1294,7 +1319,9 @@ td .bar {
   border-top: 1px solid var(--rule);
   color: var(--ink-3);
   font-size: 0.8rem;
-  max-width: 90ch;
+}
+.foot p {
+  margin: 0;
 }
 .foot a {
   color: var(--ink-2);
