@@ -433,10 +433,23 @@ function chamberLock() {
   return { hasPop, eff, lockedProvinces: !hasPop && eff.provincial !== 0 };
 }
 
+/** A method's name inside a sentence ("con …"). */
+const METHOD_PHRASE: Record<Scenario["method"], string> = {
+  dhondt: "D'Hondt",
+  "sainte-lague": "Sainte-Laguë",
+  hare: "resto mayor (Hare)",
+  droop: "resto mayor (Droop)",
+  "winner-takes-all": "«el ganador se lo lleva todo»",
+};
+
 function syncControls() {
   const s = state.scenario;
   const form = $<HTMLFormElement>("#controls");
   (form.elements.namedItem("method") as HTMLSelectElement).value = s.method;
+  // "¿Cómo funciona?" opens the minigame with the same method
+  const help = $<HTMLAnchorElement>("#method-help");
+  help.href = `juego.html#${s.method}`;
+  help.title = `Un minijuego: reparte uno a uno los escaños de una provincia con ${METHOD_PHRASE[s.method]}`;
   (form.elements.namedItem("districts") as HTMLSelectElement).value = s.districts;
   (form.elements.namedItem("pct") as HTMLInputElement).value = String(s.threshold.pct);
   (form.elements.namedItem("pctOut") as HTMLOutputElement).textContent = `${nf.format(s.threshold.pct)}\u00a0%`;

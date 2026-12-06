@@ -85,11 +85,11 @@ function operation(won: number): [op: string, amount: string] {
 
 let game: Game;
 
-function newGame(seed: number) {
+function newGame(seed: number, method?: GameMethod) {
   const puzzle = makePuzzle(mulberry32(seed));
   game = {
     puzzle,
-    method: game?.method ?? "dhondt",
+    method: method ?? game?.method ?? "dhondt",
     rs: [],
     n: 0,
     hits: 0,
@@ -100,7 +100,11 @@ function newGame(seed: number) {
   startMethod(game.method);
   build();
   render();
-  status("Escaño 1: ¿quién tiene el número más alto?");
+  status(
+    game.method === "dhondt"
+      ? "Escaño 1: ¿quién tiene el número más alto?"
+      : `${ruleIntro(game.method)} ¿Quién se lleva el escaño 1?`,
+  );
 }
 
 function startMethod(m: GameMethod) {
@@ -359,4 +363,7 @@ for (const b of document.querySelectorAll<HTMLButtonElement>("#g-method button")
   });
 $("#g-new").addEventListener("click", () => newGame(randomSeed()));
 
-newGame(3); // a fixed first province, so everyone starts with the same example
+// A fixed first province, so everyone starts with the same example. The simulator's "¿Cómo funciona?"
+// link names its method in the hash (juego.html#hare).
+const linked = location.hash.slice(1) as GameMethod;
+newGame(3, GAME_METHODS.includes(linked) ? linked : undefined);
