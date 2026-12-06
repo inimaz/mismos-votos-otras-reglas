@@ -847,6 +847,8 @@ function renderFairness(
   const [a, b] = [Math.round(scenario * 10), Math.round(real * 10)];
   const pill = $("#fair-pill");
   pill.dataset.tone = a === b ? "same" : a < b ? "up" : "down";
+  // Only the section's title, no verdict yet: wide screens show the section beside it already (CSS)
+  pill.toggleAttribute("data-title-only", a === b && sameScenario(CURRENT_SYSTEM, state.scenario));
   $("#fair-pill-text").textContent =
     a === b
       ? sameScenario(CURRENT_SYSTEM, state.scenario)
