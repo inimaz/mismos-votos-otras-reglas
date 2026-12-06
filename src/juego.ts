@@ -1,5 +1,5 @@
 /**
- * juego.html: share out a province's seats one by one, with D'Hondt, Sainte-Laguë or winner-takes-all.
+ * juego.html: share out a province's seats one by one, with any of the simulator's methods.
  * Logic in app/game.ts.
  */
 import {
@@ -8,8 +8,11 @@ import {
   makePuzzle,
   mulberry32,
   proportional,
+  quota,
   rounds,
+  scorer,
   seatsAfter,
+  usesQuota,
   type GameMethod,
   type Puzzle,
   type Round,
@@ -26,17 +29,24 @@ const PARTIES: Record<string, { name: string; color: string }> = {
 const METHOD_NAME: Record<GameMethod, string> = {
   dhondt: "D'Hondt",
   "sainte-lague": "Sainte-Laguë",
+  hare: "Hare",
+  droop: "Droop",
   "winner-takes-all": "Todo al ganador",
 };
 /** The name inside a sentence ("con …", "usara …"). */
 const METHOD_PHRASE: Record<GameMethod, string> = {
   dhondt: "D'Hondt",
   "sainte-lague": "Sainte-Laguë",
+  hare: "resto mayor (Hare)",
+  droop: "resto mayor (Droop)",
   "winner-takes-all": "«el ganador se lo lleva todo»",
 };
-const DIVISORS: Record<GameMethod, string> = {
+/** What winning a seat does to the winner's number (also on the method buttons). */
+const RULE_HINT: Record<GameMethod, string> = {
   dhondt: "÷ 1, 2, 3…",
   "sainte-lague": "÷ 1, 3, 5…",
+  hare: "− cuota",
+  droop: "− cuota",
   "winner-takes-all": "÷ 1 siempre",
 };
 /** The next method to suggest: the first not played yet, other than the one on the board. */
@@ -47,6 +57,7 @@ const nf = new Intl.NumberFormat("es-ES", { maximumFractionDigits: 0 });
 const nf1 = new Intl.NumberFormat("es-ES", { maximumFractionDigits: 1 });
 const $ = <T extends HTMLElement = HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
 const name = (id: string) => PARTIES[id]!.name;
+const total = (p: Puzzle) => Object.values(p.votes).reduce((a, b) => a + b, 0);
 const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 interface Game {
@@ -61,13 +72,31 @@ interface Game {
   missed: boolean;
   /** Final seats per method played to the end, for the comparison. */
   done: Partial<Record<GameMethod, Seats>>;
+  /** A party's number after winning some seats, under the current method. */
+  score: (v: number, won: number) => number;
+}
+
+/** "÷ 2" or "− 35.143": the operation that turned a party's votes into its number, after `won` seats. */
+function operation(won: number): [op: string, amount: string] {
+  const { method, puzzle } = game;
+  if (usesQuota(method)) return ["−", nf.format(won * quota(method, puzzle.votes, puzzle.seats))];
+  return ["÷", String(divisor(method, won))];
 }
 
 let game: Game;
 
 function newGame(seed: number) {
   const puzzle = makePuzzle(mulberry32(seed));
-  game = { puzzle, method: game?.method ?? "dhondt", rs: [], n: 0, hits: 0, missed: false, done: {} };
+  game = {
+    puzzle,
+    method: game?.method ?? "dhondt",
+    rs: [],
+    n: 0,
+    hits: 0,
+    missed: false,
+    done: {},
+    score: (v) => v,
+  };
   startMethod(game.method);
   build();
   render();
@@ -77,6 +106,7 @@ function newGame(seed: number) {
 function startMethod(m: GameMethod) {
   game.method = m;
   game.rs = rounds(m, game.puzzle.votes, game.puzzle.seats);
+  game.score = scorer(m, game.puzzle.votes, game.puzzle.seats);
   game.n = 0;
   game.hits = 0;
   game.missed = false;
@@ -93,7 +123,7 @@ function build() {
     .map(
       (id) => `<li><button type="button" class="g-party" data-id="${id}" style="--c:${PARTIES[id]!.color}">
         <span class="g-name"><i></i>${name(id)}</span>
-        <span class="g-math"><span class="g-votes">${nf.format(puzzle.votes[id]!)}</span> ÷ <b class="g-div">1</b> =</span>
+        <span class="g-math"><span class="g-votes">${nf.format(puzzle.votes[id]!)}</span> <span class="g-op">÷</span> <b class="g-div">1</b> =</span>
         <span class="g-q"></span>
         <span class="g-bar" aria-hidden="true"><span class="g-fill"></span></span>
         <span class="g-won" aria-hidden="true"></span>
@@ -106,20 +136,23 @@ function build() {
 }
 
 function render() {
-  const { puzzle, method, rs, n } = game;
+  const { puzzle, rs, n } = game;
   const won = seatsAfter(rs, n);
   const top = Math.max(...Object.values(puzzle.votes));
   for (const b of document.querySelectorAll<HTMLElement>(".g-party")) {
     const id = b.dataset.id!;
     const w = won[id] ?? 0;
-    const q = puzzle.votes[id]! / divisor(method, w);
-    b.querySelector(".g-div")!.textContent = String(divisor(method, w));
+    const q = game.score(puzzle.votes[id]!, w);
+    const [op, amount] = operation(w);
+    b.querySelector(".g-op")!.textContent = op;
+    b.querySelector(".g-div")!.textContent = amount;
     b.querySelector(".g-q")!.textContent = nf.format(q);
-    b.querySelector<HTMLElement>(".g-fill")!.style.transform = `scaleX(${q / top})`;
+    // a remainder can go below zero once its seat is paid for: an empty bar
+    b.querySelector<HTMLElement>(".g-fill")!.style.transform = `scaleX(${Math.max(0, q) / top})`;
     b.querySelector(".g-won")!.innerHTML = "<i></i>".repeat(w);
     b.setAttribute(
       "aria-label",
-      `${name(id)}: ${nf.format(puzzle.votes[id]!)} votos entre ${divisor(method, w)}, igual a ${nf.format(q)}. ${w} ${w === 1 ? "escaño" : "escaños"}.`,
+      `${name(id)}: ${nf.format(puzzle.votes[id]!)} votos ${op === "÷" ? "entre" : "menos"} ${amount}, igual a ${nf.format(q)}. ${w} ${w === 1 ? "escaño" : "escaños"}.`,
     );
     (b as HTMLButtonElement).disabled = n >= puzzle.seats;
   }
@@ -157,7 +190,7 @@ function pick(id: string) {
     flash(btn, "wrong");
     flash(document.querySelector<HTMLElement>(`.g-party[data-id="${r.winner}"]`)!, "hint");
     status(
-      `Casi: ${name(r.winner)} tiene ${nf.format(r.quotients[r.winner]!)}; ${name(id)}, ${nf.format(r.quotients[id]!)}.`,
+      `Casi: ${name(r.winner)} tiene ${nf.format(r.scores[r.winner]!)}; ${name(id)}, ${nf.format(r.scores[id]!)}.`,
       "no",
     );
     return;
@@ -170,11 +203,15 @@ function pick(id: string) {
   render();
   flash(btn, "win");
   if (game.n < puzzle.seats) {
+    const [op, amount] = operation(wonNow);
+    const now = `${nf.format(puzzle.votes[id]!)} ${op} ${amount} = ${nf.format(game.score(puzzle.votes[id]!, wonNow))}`;
     status(
-      method === "winner-takes-all"
+      (method === "winner-takes-all"
         ? `¡Bien! Escaño ${n + 1} para ${name(id)}. Su número no se divide: sigue siendo el más alto.`
-        : `¡Bien! Escaño ${n + 1} para ${name(id)}. Ahora: ${nf.format(puzzle.votes[id]!)} ÷ ${divisor(method, wonNow)} = ${nf.format(puzzle.votes[id]! / divisor(method, wonNow))}.` +
-            (r.tie ? " Había empate: gana quien tiene más votos." : ""),
+        : usesQuota(method)
+          ? `¡Bien! Escaño ${n + 1} para ${name(id)}, que paga una cuota. Ahora: ${now}.`
+          : `¡Bien! Escaño ${n + 1} para ${name(id)}. Ahora: ${now}.`) +
+        (r.tie ? " Había empate: gana quien tiene más votos." : ""),
       "ok",
     );
   } else finish();
@@ -222,38 +259,60 @@ function renderEnd() {
     const exact = proportional(puzzle.votes, puzzle.seats);
     const ids = Object.keys(puzzle.votes).sort((a, b) => puzzle.votes[b]! - puzzle.votes[a]!);
     const big = ids[0]!;
+    // Highlighted: what changes against today's rule (or the first method played, without it).
+    const base: GameMethod = done.dhondt ? "dhondt" : played[0]!;
+    const differs = (m: GameMethod) => ids.filter((id) => seatsOf(m, id) !== seatsOf(base, id));
     const verdicts: string[] = [];
     if (done.dhondt && done["sainte-lague"]) {
       const gain = seatsOf("dhondt", big) - seatsOf("sainte-lague", big);
-      const changed = ids.filter((id) => seatsOf("dhondt", id) !== seatsOf("sainte-lague", id));
       verdicts.push(
         gain > 0
           ? `Con D'Hondt, ${name(big)}, el más votado, se lleva ${gain} ${gain === 1 ? "escaño más" : "escaños más"} que con Sainte-Laguë. Por eso se dice que D'Hondt favorece a los partidos grandes.`
-          : `D'Hondt y Sainte-Laguë reparten distinto: cambian ${changed.map(name).join(" y ")}.`,
+          : `D'Hondt y Sainte-Laguë reparten distinto: cambian ${differs("sainte-lague").map(name).join(" y ")}.`,
       );
     }
+    if (done.dhondt)
+      for (const m of ["hare", "droop"] as const) {
+        if (!done[m]) continue;
+        const changed = differs(m);
+        verdicts.push(
+          changed.length
+            ? `Con ${METHOD_PHRASE[m]}, frente a D'Hondt: ${changed.map((id) => `${name(id)} ${seatsOf(m, id)} (${seatsOf("dhondt", id)} con D'Hondt)`).join(", ")}.`
+            : `Con ${METHOD_PHRASE[m]} sale lo mismo que con D'Hondt.`,
+        );
+      }
     if (done["winner-takes-all"]) {
-      const total = Object.values(puzzle.votes).reduce((a, b) => a + b, 0);
-      const share = puzzle.votes[big]! / total;
+      const share = puzzle.votes[big]! / total(puzzle);
       verdicts.push(
         `Con «el ganador se lo lleva todo», ${name(big)} se queda los ${puzzle.seats} escaños con el ${pct.format(share)} de los votos: el otro ${pct.format(1 - share)} no elige a nadie.`,
       );
     }
+    // Closest to the exact share: the fewest seats out of place (sum of |seats − exact|).
+    const off = (m: GameMethod) => ids.reduce((a, id) => a + Math.abs(seatsOf(m, id) - exact[id]!), 0);
+    const best = Math.min(...played.map(off));
+    const closest = played.filter((m) => off(m) - best < 1e-9);
+    if (closest.length < played.length)
+      verdicts.push(`Lo más parecido al reparto exacto: ${closest.map((m) => METHOD_PHRASE[m]).join(" y ")}.`);
     end.innerHTML = `<h2>Mismos votos, otro reparto</h2>
     ${verdicts.map((v) => `<p class="g-verdict">${v}</p>`).join("")}
     <div class="g-table-wrap"><table class="g-table">
-      <thead><tr><th>Partido</th><th class="g-votes-col">Votos</th>${played.map((m) => `<th>${METHOD_NAME[m]}</th>`).join("")}<th>Exacto</th></tr></thead>
-      <tbody>${ids
-        .map((id) => {
-          const diff = new Set(played.map((m) => seatsOf(m, id))).size > 1 ? "diff" : "";
-          return `<tr><td><i style="background:${PARTIES[id]!.color}"></i>${name(id)}</td>
-          <td class="g-votes-col">${nf.format(puzzle.votes[id]!)}</td>
-          ${played.map((m) => `<td class="${diff}">${seatsOf(m, id)}</td>`).join("")}
-          <td class="muted">${nf1.format(exact[id]!)}</td></tr>`;
-        })
-        .join("")}</tbody>
+      <thead><tr><td></td>${ids
+        .map((id) => `<th scope="col"><i style="background:${PARTIES[id]!.color}"></i>${name(id)}</th>`)
+        .join("")}</tr></thead>
+      <tbody>
+        <tr class="g-votes-row"><th scope="row">Votos</th>${ids.map((id) => `<td>${nf.format(puzzle.votes[id]!)}</td>`).join("")}</tr>
+        ${played
+          .map(
+            (m) =>
+              `<tr><th scope="row">${METHOD_NAME[m]}</th>${ids
+                .map((id) => `<td class="${seatsOf(m, id) !== seatsOf(base, id) ? "diff" : ""}">${seatsOf(m, id)}</td>`)
+                .join("")}</tr>`,
+          )
+          .join("")}
+        <tr class="g-exact-row"><th scope="row">Exacto</th>${ids.map((id) => `<td>${nf1.format(exact[id]!)}</td>`).join("")}</tr>
+      </tbody>
     </table></div>
-    <p class="muted">«Exacto» es el reparto idéntico a los votos. Nadie puede tener medio escaño: cada método decide cómo redondear.</p>
+    <p class="muted">En amarillo, lo que cambia frente a ${METHOD_PHRASE[base]}${base === "dhondt" ? ", el método de hoy" : ""}. «Exacto» es el reparto idéntico a los votos. Nadie puede tener medio escaño: cada método decide cómo redondear.</p>
     ${cta}`;
   }
   if (next) $("#g-switch").addEventListener("click", () => switchMethod(next));
@@ -273,11 +332,22 @@ function switchMethod(m: GameMethod) {
     $("#g-end").innerHTML = "";
   }
   render();
-  status(
-    m === "winner-takes-all"
-      ? `Con ${METHOD_PHRASE[m]} nadie divide (${DIVISORS[m]}): ¿quién se lleva el escaño 1?`
-      : `Con ${METHOD_PHRASE[m]} (${DIVISORS[m]}): ¿quién se lleva el escaño 1?`,
-  );
+  status(`${ruleIntro(m)} ¿Quién se lleva el escaño 1?`);
+}
+
+/** One sentence on what winning a seat does under `m`. */
+function ruleIntro(m: GameMethod): string {
+  const { puzzle } = game;
+  switch (m) {
+    case "hare":
+      return `Con ${METHOD_PHRASE[m]}, un escaño cuesta una cuota: ${nf.format(total(puzzle))} votos ÷ ${puzzle.seats} escaños = ${nf.format(quota(m, puzzle.votes, puzzle.seats))}. Quien gana uno, la paga.`;
+    case "droop":
+      return `Con ${METHOD_PHRASE[m]}, la cuota es más pequeña: ${nf.format(total(puzzle))} votos ÷ ${puzzle.seats + 1}, sin decimales, + 1 = ${nf.format(quota(m, puzzle.votes, puzzle.seats))}. Quien gana un escaño, la paga.`;
+    case "winner-takes-all":
+      return `Con ${METHOD_PHRASE[m]} nadie divide (${RULE_HINT[m]}).`;
+    default:
+      return `Con ${METHOD_PHRASE[m]} (${RULE_HINT[m]}).`;
+  }
 }
 
 const randomSeed = () => Math.floor(Math.random() * 2 ** 31);

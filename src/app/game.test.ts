@@ -1,6 +1,16 @@
 import { describe, expect, it } from "vitest";
 import { allocate } from "../engine/methods";
-import { divisor, GAME_METHODS as METHODS, makePuzzle, mulberry32, proportional, rounds, seatsAfter } from "./game";
+import {
+  clearRounds,
+  divisor,
+  GAME_METHODS as METHODS,
+  makePuzzle,
+  mulberry32,
+  proportional,
+  quota,
+  rounds,
+  seatsAfter,
+} from "./game";
 
 describe("divisors", () => {
   it("D'Hondt divides by 1, 2, 3…; Sainte-Laguë by 1, 3, 5…", () => {
@@ -15,16 +25,16 @@ describe("divisors", () => {
 
 describe("rounds: one seat at a time, to the highest quotient", () => {
   // Hand-computed. 5 seats; A 50 000, B 30 000, C 15 000.
-  // D'Hondt quotients: A 50 000, 25 000, 16 667, 12 500 · B 30 000, 15 000 · C 15 000
+  // D'Hondt scores: A 50 000, 25 000, 16 667, 12 500 · B 30 000, 15 000 · C 15 000
   //   seats in order: A (50k), B (30k), A (25k), A (16.7k), then B 15 000 vs C 15 000: tie, B has more votes.
   // Sainte-Laguë: A 50 000, 16 667, 10 000 · B 30 000, 10 000 · C 15 000, 5 000
   //   seats in order: A (50k), B (30k), A (16.7k), C (15k), then A 10 000 vs B 10 000: tie, A has more votes.
   const votes = { A: 50_000, B: 30_000, C: 15_000 };
 
-  it("D'Hondt order and quotients", () => {
+  it("D'Hondt order and scores", () => {
     const r = rounds("dhondt", votes, 5);
     expect(r.map((x) => x.winner)).toEqual(["A", "B", "A", "A", "B"]);
-    expect(r[2]!.quotients).toEqual({ A: 25_000, B: 15_000, C: 15_000 });
+    expect(r[2]!.scores).toEqual({ A: 25_000, B: 15_000, C: 15_000 });
     expect(r[4]!.tie).toBe(true);
   });
 
@@ -35,7 +45,22 @@ describe("rounds: one seat at a time, to the highest quotient", () => {
   it("winner-takes-all: every seat to the most voted", () => {
     const r = rounds("winner-takes-all", votes, 5);
     expect(r.map((x) => x.winner)).toEqual(["A", "A", "A", "A", "A"]);
-    expect(r[4]!.quotients).toEqual(votes);
+    expect(r[4]!.scores).toEqual(votes);
+  });
+
+  // Hare: quota 95 000 / 5 = 19 000. A 50 000 = 2 quotas + 12 000; B 30 000 = 1 + 11 000; C 15 000 = 0 + 15 000.
+  //   Full quotas first: A (50k), A (31k, still above B's 30k), B (30k). Then the remainders: C 15k, A 12k.
+  it("Hare: each seat won subtracts a quota", () => {
+    expect(quota("hare", votes, 5)).toBe(19_000);
+    const r = rounds("hare", votes, 5);
+    expect(r.map((x) => x.winner)).toEqual(["A", "A", "B", "C", "A"]);
+    expect(r[3]!.scores).toEqual({ A: 12_000, B: 11_000, C: 15_000 });
+  });
+
+  // Droop: quota floor(95 000 / 6) + 1 = 15 834. A = 3 quotas (2 502 left), B = 1 (14 166), C = 0 (15 000).
+  it("Droop: a smaller quota, floor(V / (S + 1)) + 1", () => {
+    expect(quota("droop", votes, 5)).toBe(15_834);
+    expect(seatsAfter(rounds("droop", votes, 5), 5)).toEqual({ A: 3, B: 1, C: 1 });
   });
 
   it("seatsAfter counts each party's seats after n rounds", () => {
@@ -91,10 +116,26 @@ describe("makePuzzle", () => {
 
   it("every round has a clear winner: the top quotient beats the next by at least 3 %", () => {
     for (const p of puzzles)
-      for (const m of METHODS)
+      for (const m of ["dhondt", "sainte-lague", "winner-takes-all"] as const)
         for (const r of rounds(m, p.votes, p.seats)) {
-          const [first, second] = Object.values(r.quotients).sort((a, b) => b - a);
+          const [first, second] = Object.values(r.scores).sort((a, b) => b - a);
           expect(first! / second!).toBeGreaterThanOrEqual(1.03);
         }
+  });
+
+  it("…and with a quota, the top number is ahead by at least 3 % of a quota", () => {
+    for (const p of puzzles)
+      for (const m of ["hare", "droop"] as const) {
+        const q = quota(m, p.votes, p.seats);
+        for (const r of rounds(m, p.votes, p.seats)) {
+          const [first, second] = Object.values(r.scores).sort((a, b) => b - a);
+          expect(first! - second!).toBeGreaterThanOrEqual(0.03 * q);
+        }
+      }
+  });
+
+  it("clearRounds rejects a near tie", () => {
+    expect(clearRounds("dhondt", { A: 10_000, B: 9_900 }, 1)).toBe(false);
+    expect(clearRounds("hare", { A: 10_100, B: 9_900 }, 1)).toBe(false); // gap 200 < 3 % of 20 000
   });
 });

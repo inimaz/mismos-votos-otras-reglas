@@ -1598,6 +1598,22 @@ html:has(.about) {
   gap: 10px;
   margin-bottom: 20px;
 }
+/* Five methods: separate pills that wrap, not one segmented bar */
+#g-method {
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0;
+  background: none;
+}
+#g-method button {
+  background: var(--paper-2);
+}
+#g-method button[aria-checked="true"] {
+  background: var(--ink);
+}
+.game-bar {
+  align-items: flex-start;
+}
 .seg-hint {
   font-weight: 500;
   opacity: 0.7;
@@ -1811,6 +1827,9 @@ html:has(.about) {
   .game-bar {
     flex-wrap: nowrap;
   }
+  .game-bar .seg {
+    flex: 1;
+  }
   /* just the ↻, round, beside the switch */
   .g-new {
     flex: none;
@@ -1826,14 +1845,9 @@ html:has(.about) {
   .seg-hint {
     display: none;
   }
-  /* three methods in ~280px: names stay whole, only "Todo al ganador" may take two lines */
   #g-method button {
-    padding: 7px 7px;
+    padding: 7px 10px;
     white-space: nowrap;
-    line-height: 1.1;
-  }
-  #g-method button[data-method="winner-takes-all"] {
-    white-space: normal;
   }
 }
 
@@ -1879,19 +1893,35 @@ html:has(.about) {
   padding: 8px;
   border-bottom: 1px solid var(--rule);
 }
-.g-table th:first-child,
-.g-table td:first-child {
-  text-align: left;
-}
-.g-table td:first-child {
+/* One row per method, one column per party */
+.g-table thead th {
   white-space: nowrap;
 }
-.g-table td:first-child i {
+.g-table thead i {
   display: inline-block;
-  width: 10px;
-  height: 10px;
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
-  margin-right: 8px;
+  margin-right: 6px;
+}
+.g-table tbody th {
+  text-align: left;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+}
+.g-table td {
+  font-weight: 700;
+}
+.g-table .g-votes-row th,
+.g-table .g-votes-row td,
+.g-table .g-exact-row th,
+.g-table .g-exact-row td {
+  font-weight: 500;
+  color: var(--ink-3);
 }
 .g-table td.diff {
   font-weight: 800;
@@ -1899,27 +1929,21 @@ html:has(.about) {
 }
 /* Phones. After the base table rules, so these win (same specificity). */
 @media (max-width: 480px) {
-  /* the votes are on the board above: give the method columns the room */
-  .g-votes-col {
-    display: none;
-  }
   .g-table {
     font-size: 0.85rem;
-    table-layout: fixed;
-  }
-  .g-table th:first-child {
-    width: 26%;
   }
   .g-table th,
   .g-table td {
-    padding: 6px 3px;
+    padding: 6px 4px;
   }
-  .g-table td:first-child i {
-    margin-right: 5px;
-  }
-  .g-table th {
-    font-size: 0.66rem;
+  .g-table thead th {
     letter-spacing: 0;
+  }
+  .g-table thead i {
+    margin-right: 4px;
+  }
+  .g-table tbody th {
+    font-size: 0.82rem;
   }
 }
 .g-end .g-cta {
