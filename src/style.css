@@ -827,6 +827,13 @@ input {
   color: var(--ink-3);
   margin: 0;
 }
+/* Hangs from the formula select, closer than the grid gap */
+.controls .method-help {
+  margin-top: -6px;
+}
+.controls .method-help a {
+  color: var(--ink-2);
+}
 .controls :disabled {
   opacity: 0.45;
   cursor: not-allowed;
