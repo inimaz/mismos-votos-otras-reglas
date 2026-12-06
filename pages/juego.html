@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reparte tú los escaños · ¿Y si…?</title>
+    <meta
+      name="description"
+      content="Un minijuego para entender D'Hondt, Sainte-Laguë y «el ganador se lo lleva todo»: reparte tú los escaños de una provincia, uno a uno."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="¿Y si…? Mismos votos, otras reglas" />
+    <meta property="og:title" content="Reparte tú los escaños · ¿Y si…?" />
+    <meta
+      property="og:description"
+      content="Un minijuego para entender D'Hondt, Sainte-Laguë y «el ganador se lo lleva todo»: reparte tú los escaños de una provincia, uno a uno."
+    />
+    <meta property="og:url" content="%VITE_SITE_URL%/juego.html" />
+    <meta property="og:image" content="%VITE_SITE_URL%/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="«¿Y si…? Mismos votos, otras reglas»: el Congreso de 2023 dibujado como un hemiciclo de escaños de colores."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Icons live in data/ (served as-is): the logo's three dots -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#faf6ec" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1a1f2e" media="(prefers-color-scheme: dark)" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=optional"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand brand-link" href="./" aria-label="¿Y si…? Volver al simulador"
+        >¿Y si<span class="brand-dots">…</span>?</a
+      >
+      <p class="tagline">Mismos votos, otras reglas.</p>
+      <nav class="top-links" aria-label="Enlaces">
+        <a class="top-link" href="./">Simulador</a>
+        <a class="top-link" href="sobre.html">Acerca de</a>
+      </nav>
+    </header>
+
+    <main class="game">
+      <h1 class="about-title">Reparte tú los escaños</h1>
+      <p class="game-lede">
+        Una provincia inventada elige <b id="g-seats-n">6</b> diputados entre cuatro partidos inventados. Cada escaño es
+        para el partido con <b>el número más alto</b>, y quien gana uno ve su número dividido.
+        <mark>Toca el partido que se lleva el siguiente escaño.</mark>
+      </p>
+
+      <div class="game-bar">
+        <div class="seg" id="g-method" role="radiogroup" aria-label="Método de reparto">
+          <button type="button" role="radio" data-method="dhondt" aria-checked="true">
+            D'Hondt <span class="seg-hint">÷ 1, 2, 3…</span>
+          </button>
+          <button type="button" role="radio" data-method="sainte-lague" aria-checked="false">
+            Sainte-Laguë <span class="seg-hint">÷ 1, 3, 5…</span>
+          </button>
+          <button type="button" role="radio" data-method="winner-takes-all" aria-checked="false">
+            Todo al ganador <span class="seg-hint">÷ 1 siempre</span>
+          </button>
+        </div>
+        <button type="button" class="g-new" id="g-new" aria-label="Otra provincia">
+          <span class="g-new-text">Otra provincia </span>↻
+        </button>
+      </div>
+
+      <div class="g-track" id="g-track" role="img" aria-label="Escaños repartidos"></div>
+      <p class="g-status" id="g-status" aria-live="polite">&nbsp;</p>
+      <ol class="g-parties" id="g-parties"></ol>
+
+      <section class="g-end" id="g-end" aria-live="polite" hidden></section>
+
+      <p class="muted g-foot">
+        Un partido real tendría que superar además el 3 % de los votos de la provincia; aquí todos lo superan. Más en
+        <a href="sobre.html#palabras">Acerca de</a>.
+      </p>
+    </main>
+    <script type="module" src="/src/juego.ts"></script>
+  </body>
+</html>
