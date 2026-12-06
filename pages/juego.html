@@ -6,7 +6,7 @@
     <title>Reparte tú los escaños · ¿Y si…?</title>
     <meta
       name="description"
-      content="Un minijuego para entender D'Hondt, Sainte-Laguë y «el ganador se lo lleva todo»: reparte tú los escaños de una provincia, uno a uno."
+      content="Un minijuego para entender D'Hondt, Sainte-Laguë, el resto mayor y «el ganador se lo lleva todo»: reparte tú los escaños de una provincia, uno a uno."
     />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_ES" />
@@ -14,7 +14,7 @@
     <meta property="og:title" content="Reparte tú los escaños · ¿Y si…?" />
     <meta
       property="og:description"
-      content="Un minijuego para entender D'Hondt, Sainte-Laguë y «el ganador se lo lleva todo»: reparte tú los escaños de una provincia, uno a uno."
+      content="Un minijuego para entender D'Hondt, Sainte-Laguë, el resto mayor y «el ganador se lo lleva todo»: reparte tú los escaños de una provincia, uno a uno."
     />
     <meta property="og:url" content="%VITE_SITE_URL%/juego.html" />
     <meta property="og:image" content="%VITE_SITE_URL%/og.png" />
@@ -55,7 +55,8 @@
       <h1 class="about-title">Reparte tú los escaños</h1>
       <p class="game-lede">
         Una provincia inventada elige <b id="g-seats-n">6</b> diputados entre cuatro partidos inventados. Cada escaño es
-        para el partido con <b>el número más alto</b>, y quien gana uno ve su número dividido.
+        para el partido con <b>el número más alto</b>, y quien gana uno ve su número bajar: dividido o, con resto mayor,
+        menos una cuota.
         <mark>Toca el partido que se lleva el siguiente escaño.</mark>
       </p>
 
@@ -66,6 +67,12 @@
           </button>
           <button type="button" role="radio" data-method="sainte-lague" aria-checked="false">
             Sainte-Laguë <span class="seg-hint">÷ 1, 3, 5…</span>
+          </button>
+          <button type="button" role="radio" data-method="hare" aria-checked="false">
+            Hare <span class="seg-hint">− cuota</span>
+          </button>
+          <button type="button" role="radio" data-method="droop" aria-checked="false">
+            Droop <span class="seg-hint">− cuota</span>
           </button>
           <button type="button" role="radio" data-method="winner-takes-all" aria-checked="false">
             Todo al ganador <span class="seg-hint">÷ 1 siempre</span>
