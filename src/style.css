@@ -1326,6 +1326,76 @@ td .bar {
 .foot a {
   color: var(--ink-2);
 }
+.foot .credit {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.foot .credit:last-child {
+  margin-bottom: 0;
+}
+/* Wide screens: the small print sits beside the credit */
+@media (min-width: 760px) {
+  .foot:has(.credit + p) {
+    display: flex;
+    align-items: flex-start;
+    gap: 48px;
+  }
+  .foot .credit {
+    flex: none;
+    margin-bottom: 0;
+  }
+  .foot .credit + p {
+    flex: 1;
+    max-width: 80ch;
+  }
+}
+.foot .credit-by {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.credit-pre {
+  font-size: 0.85rem;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: var(--ink-3);
+}
+.credit-name {
+  font: 700 1.75rem/1 var(--display);
+  letter-spacing: -0.02em;
+  transition: color 0.15s;
+}
+.foot .credit-by:hover .credit-name,
+.foot .credit-by:focus-visible .credit-name {
+  color: var(--accent);
+}
+.foot .credit-gh {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--paper-2);
+  color: var(--ink-2);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    color 0.15s,
+    border-color 0.15s;
+}
+.foot .credit-gh:hover,
+.foot .credit-gh:focus-visible {
+  color: var(--ink);
+  border-color: var(--ink-3);
+}
 
 @media (prefers-reduced-motion: reduce) {
   *,
