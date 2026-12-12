@@ -24,12 +24,12 @@ repos:
     hooks:
       - id: prettier
         name: prettier
-        entry: npx --no-install prettier --write --ignore-unknown
+        entry: pnpm exec prettier --write --ignore-unknown
         language: system
         types_or: [ts, javascript, css, html, json, yaml, markdown]
       - id: tsc
         name: typecheck (tsc)
-        entry: npx --no-install tsc --noEmit
+        entry: pnpm exec tsc --noEmit
         language: system
         types: [ts]
         pass_filenames: false
