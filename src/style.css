@@ -1340,16 +1340,16 @@ td .bar {
 @media (min-width: 760px) {
   .foot:has(.credit + p) {
     display: flex;
+    justify-content: center;
     align-items: flex-start;
-    gap: 48px;
+    gap: 64px;
   }
   .foot .credit {
     flex: none;
     margin-bottom: 0;
   }
   .foot .credit + p {
-    flex: 1;
-    max-width: 80ch;
+    flex: 0 1 110ch;
   }
 }
 .foot .credit-by {
