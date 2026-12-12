@@ -1,8 +1,14 @@
 # ¿Y si…? Mismos votos, otras reglas
 
+![The simulator showing the 2023 Congreso under the current rules](docs/screenshot.png)
+
 Re-count every Spanish general election since 1977 with other electoral rules (D'Hondt, Sainte-Laguë, largest
 remainder, winner-takes-all, national district, German-style mixed…) and see what Congreso would have come out. Plus a
 minigame to share out a province's seats yourself, one at a time.
+
+## It includes a minigame to understand seats repartition
+
+![The minigame: share out a made-up province's seats with D'Hondt](docs/minigame.png)
 
 ## Run
 
