@@ -13,7 +13,7 @@ Every change follows red → green → refactor:
 - Each bug gets a regression test before the fix (e.g. the 2015 "Unidad Popular en Común" misclassification).
 - Expected values come from an independent source (textbook examples, official results, hand-computed cases), never from the code's own output.
 - Occasionally break the code on purpose to check that a test catches it.
-- Suites that must stay green: `uv run pytest` (Python pipeline + data) and `npm test` (TS engine + UI logic, from phase 3).
+- Suites that must stay green: `uv run pytest` (Python pipeline + data) and `pnpm test` (TS engine + UI logic, from phase 3).
 
 ## Decisions
 
@@ -68,7 +68,7 @@ Original plan:
 
 ### 3. Allocation engine (TS, `src/engine/`): TDD with vitest — DONE 2026-11-29
 
-- `methods.ts` (`allocate`, `applyThreshold`, `winnerTakesAll`) and `scenario.ts` (`runScenario`, `officialSeats`, `gallagher`, `CURRENT_SYSTEM`). `npm test`: 47 tests, including all 16 real elections reproduced province by province. Mutation-checked (threshold `>=`→`>`, D'Hondt divisors).
+- `methods.ts` (`allocate`, `applyThreshold`, `winnerTakesAll`) and `scenario.ts` (`runScenario`, `officialSeats`, `gallagher`, `CURRENT_SYSTEM`). `pnpm test`: 47 tests, including all 16 real elections reproduced province by province. Mutation-checked (threshold `>=`→`>`, D'Hondt divisors).
 - Grouping by family pools a family's lists within each district _before_ the threshold (as if they ran as one list).
 
 Tests are written before the code, in this order:
@@ -86,7 +86,7 @@ Tests are written before the code, in this order:
 
 ### 4. UI MVP — DONE 2026-11-29
 
-- `npm run dev` → http://localhost:5173. Vanilla TS + Vite, `data/` served as static files. Spanish UI, public/playful design (context in `.impeccable.md`).
+- `pnpm dev` → http://localhost:5173. Vanilla TS + Vite, `data/` served as static files. Spanish UI, public/playful design (context in `.impeccable.md`).
 - Tested logic (`src/app/`, written test-first): majority, minimal winning coalitions, seat rows + biggest swings (headline), hemicycle geometry (count, half-ring, left→right, no overlap), seat order by left–right position, era labels (AP 1977 → PP 1989…), shareable URL state. 81 vitest + 150 pytest.
 - UI: election chips, 4 presets (actual / "un voto, un voto" / proporcional 5 % / ganador se lo lleva todo) + manual controls, animated hemicycle with legend and tooltip, seat table (the table view), coalitions, Gallagher, share button. Checked by screenshots at 1366 px and 360/390 px: no console errors, no horizontal scroll.
 - Families now have `lr` (left–right 0–10) and `era` names in `parties.yaml`.

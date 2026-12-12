@@ -13,10 +13,10 @@ minigame to share out a province's seats yourself, one at a time.
 ## Run
 
 ```sh
-npm install
-npm run dev      # http://localhost:5173
-npm test         # engine and UI logic (vitest)
-npm run build    # static site in dist/
+pnpm install
+pnpm dev         # http://localhost:5173
+pnpm test        # engine and UI logic (vitest)
+pnpm build       # static site in dist/
 ```
 
 Pages live in `pages/`, code in `src/`, and the data is served from `data/`.
